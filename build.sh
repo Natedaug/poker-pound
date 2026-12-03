@@ -124,6 +124,7 @@ python3 pct121.py
 python3 pct122.py
 python3 pct123.py
 python3 pct124.py
+python3 pct125.py
 python3 pct112.py
 python3 pct100.py
 python3 mkversion.py

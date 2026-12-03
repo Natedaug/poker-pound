@@ -701,6 +701,13 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Desktop (>=900 px): two-column menu, side nav rail, fluid Town/Compete/Collection/Profile; mobile pixel-identical to pp-v112.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
+## pp-v115 (round 30, menuorg)
+- Table: more room above the action pills; Leave asks first ("Leave table?", Stay is the default; Esc and Back = Stay); the settings gear moved to the right of the header; tap your own seat to open your profile (flat table; the 3D table is not wired yet).
+- Menu: Play now + Friends/private tables are one card at the top, Campaign right under it, then the rest; Lilly is gone from the menu (cameo, card, tile, toast; she stays in Town; Settings row says "Town animals"); Mini Games and Arcade are one Arcade card.
+- Campaign sync: the menu Campaign card shows the story chapter, next goal, the five towns (alive/rotting) and Skeet's Run, with Continue in Town; the Town tab lists the campaign stage and links back to it.
+- Known: not tested on a real iPhone; the 3D table's own-seat tap is not done; Continue in Town opens Town (at the next objective's town when known), not a specific spot.
+- Rebuilt after an environment reset: late_split.js, late_match.js, cast_lib.py, h.py were recreated (output byte-identical to pp-v114); cast_sync.py is still missing.
+
 ## pp-v114
 - Leave/back button on every table (one tap, no confirm; Esc and browser Back also leave); "Leave table" row at the top of Settings.
 - Settings rebuilt as one grouped sheet (TABLE, TABLE HELPERS folded, SOUND, DISPLAY, HELP, ACCOUNT & DATA, ADVANCED folded) with visible X, Esc, tap-outside and swipe-down close; centered panel on desktop; opaque so nothing shows through.

@@ -11,30 +11,56 @@ html.pp-pend #acct .cxt{visibility:hidden}
 html.pp-hold #menu .mbox>*:not(.logo):not(#acct):not(#namerow):not(#progcard):not(#hero){visibility:hidden}
 /* the visual order of the menu cards is fixed by CSS, not by where a late chunk happened to insert its node: nothing above a card ever jumps when another card arrives */
 #menu .mbox>*{order:9}
-#menu .mbox>.logo{order:0}#menu .mbox>#acct{order:1}#menu .mbox>#namerow{order:2}#menu .mbox>#progcard{order:3}#menu .mbox>#hero{order:4}#menu .mbox>#d1town{order:5}#menu .mbox>#nextup{order:6}#menu .mbox>#lillycard{order:7}#menu .mbox>#mgames{order:8}
-
-/* ---- DESKTOP (from 900 px): fluid menu. The phone column is untouched below 900. Left rail instead of the bottom bar, a comfortable 1040 px content width in two columns,
-   panels (Profile, Collection, Leaderboards) wide, nothing under a bar, the helper bubble parked in the right margin that the content never enters. ---- */
+#menu .mbox>.logo{order:0}#menu .mbox>#acct{order:1}#menu .mbox>#namerow{order:2}#menu .mbox>#progcard{order:3}html body:not(.ps-poker) #menu .mbox>#hero{order:4}#menu .mbox>#d1town{order:5}#menu .mbox>#nextup{order:6}#menu .mbox>#lillycard{order:7}#menu .mbox>#mgames{order:8}
+html body:not(.ps-poker) 
+html body:not(.ps-poker) /* ---- DESKTOP (from 900 px): fluid menu. The phone column is untouched below 900. Left rail instead of the bottom bar, a comfortable 1040 px content width in two columns,
+html body:not(.ps-poker)    panels (Profile, Collection, Leaderboards) wide, nothing under a bar, the helper bubble parked in the right margin that the content never enters. ---- */
+html body:not(.ps-poker) @media(min-width:900px){
+html body:not(.ps-poker)  html body #tabbar{top:0;right:auto;bottom:0;width:92px;flex-direction:column;justify-content:center;gap:6px;padding:12px 8px;border-top:0;border-right:1px solid #ffffff1c}
+html body:not(.ps-poker)  html body #tabbar button{flex:0 0 auto;width:100%;min-height:68px;font-size:12px}
+html body:not(.ps-poker)  html body.tbon #menu{padding:24px 76px 24px 116px}
+html body:not(.ps-poker)  html body #menu .mbox{max-width:min(1040px,100%);width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row dense;gap:12px 16px;align-items:start;padding-bottom:40px;text-align:left}
+html body:not(.ps-poker)  html body #menu .mbox>.logo{grid-column:1/-1;text-align:center}
+html body:not(.ps-poker)  html body #menu .mbox>#hero{grid-column:1;grid-row:span 2}
+html body:not(.ps-poker)  html body #menu .mbox>:is(#d1town,.d1fr,#d1frb,#err){grid-column:2}
+html body:not(.ps-poker)  html body #menu .mbox>:is(.d1fr,#d1frb){grid-column:1/-1}
+html body:not(.ps-poker)  html body #menu .mbox>#err:empty{display:none}
+html body:not(.ps-poker)  html body #menu .mbox>*{min-width:0}
+html body:not(.ps-poker)  html body #menu #hero{padding:20px}
+html body:not(.ps-poker)  html body #pphb{left:auto!important;top:auto!important;right:16px!important;bottom:16px!important}
+html body:not(.ps-poker)  html body.tbon :is(#hpanel,#progpanel,#shoppanel,#lbpanel,#hotdpanel,#cmsheet,#gpick,#twpanel){bottom:0;left:92px}
+html body:not(.ps-poker)  html body :is(#progpanel,#shoppanel,#lbpanel,#hotdpanel) .pbox{max-width:min(920px,100%)}
+html body:not(.ps-poker)  html body :is(#progpanel,#shoppanel,#lbpanel,#hotdpanel) :is(.pbox,.abox){padding-bottom:40px}
+html body:not(.ps-poker)  html body #ppbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;align-items:start}
+html body:not(.ps-poker)  html body #ppbody>:is(.pphero,.ppstats,.sec){grid-column:1/-1}
+html body:not(.ps-poker) }
+html body:not(.ps-poker) 
+html body:not(.ps-poker) /* r29: Pip tip bubbles never sit over the menu cards (the helper button and its pulsing dot stay as the cue) */
+html body:not(.ps-poker) html body.tbon #phxn{display:none!important}
+html body:not(.ps-poker) html body #menu #mset{z-index:3}html body #menu .logo{pointer-events:none}
+html body:not(.ps-poker) 
+/* ===== r30 menuorg: PLAY card (Play now + Friends/private) -> Campaign -> the rest; one Arcade card; no Lilly in the menu (Full only; Poker only keeps its own order) ===== */
+html body:not(.ps-poker) #menu .mbox>#hero{order:4}
+html body:not(.ps-poker) #menu .mbox>:is(#d1frb,.d1fr){order:5}
+html body:not(.ps-poker) #menu .mbox>#campcard{order:6}
+html body:not(.ps-poker) #menu .mbox>#d1town{order:7}
+html body:not(.ps-poker) #menu .mbox>#nextup{order:8}
+html body:not(.ps-poker) #menu .mbox>#mgames{order:9}
+html body:not(.ps-poker) #menu .mbox>#ccmenu{order:10}
+html body:not(.ps-poker) #menu .mbox>#hotdcard{order:11}
+#menu #lillycard,#menu #arcrow{display:none!important}
+html body:not(.ps-poker) #menu #hero{border-bottom-left-radius:0;border-bottom-right-radius:0;margin-bottom:-12px}
+html body:not(.ps-poker) #menu #d1frb{border-radius:0 0 16px 16px;border-top:1px solid #ffffff1c;background:#ffffff10;min-height:48px;margin-top:0}
+html body:not(.ps-poker):not(.u-h3) #menu #campcard:not(.tbh){display:block!important}
+#ccsync{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+#ccsync .cs-l{font-size:13px;color:var(--cream);opacity:.9}
+#ccsync .cs-c{display:flex;flex-wrap:wrap;gap:6px}
+#ccsync .cs-c i{font-style:normal;font-size:12px;padding:4px 8px;border-radius:99px;background:#ffffff12;border:1px solid #ffffff1c;min-height:20px;display:inline-flex;align-items:center}
+#ccsync .cs-c i.r{border-color:#c0504866;color:#f0b0a8}
+#ccsync .cs-c i.a{border-color:#4aa57866}
+#ccsync button{align-self:flex-start;min-height:44px;padding:0 14px;border-radius:12px;font-weight:700}
 @media(min-width:900px){
- html body #tabbar{top:0;right:auto;bottom:0;width:92px;flex-direction:column;justify-content:center;gap:6px;padding:12px 8px;border-top:0;border-right:1px solid #ffffff1c}
- html body #tabbar button{flex:0 0 auto;width:100%;min-height:68px;font-size:12px}
- html body.tbon #menu{padding:24px 76px 24px 116px}
- html body #menu .mbox{max-width:min(1040px,100%);width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row dense;gap:12px 16px;align-items:start;padding-bottom:40px;text-align:left}
- html body #menu .mbox>.logo{grid-column:1/-1;text-align:center}
- html body #menu .mbox>#hero{grid-column:1;grid-row:span 2}
- html body #menu .mbox>:is(#d1town,.d1fr,#d1frb,#err){grid-column:2}
- html body #menu .mbox>:is(.d1fr,#d1frb){grid-column:1/-1}
- html body #menu .mbox>#err:empty{display:none}
- html body #menu .mbox>*{min-width:0}
- html body #menu #hero{padding:20px}
- html body #pphb{left:auto!important;top:auto!important;right:16px!important;bottom:16px!important}
- html body.tbon :is(#hpanel,#progpanel,#shoppanel,#lbpanel,#hotdpanel,#cmsheet,#gpick,#twpanel){bottom:0;left:92px}
- html body :is(#progpanel,#shoppanel,#lbpanel,#hotdpanel) .pbox{max-width:min(920px,100%)}
- html body :is(#progpanel,#shoppanel,#lbpanel,#hotdpanel) :is(.pbox,.abox){padding-bottom:40px}
- html body #ppbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;align-items:start}
- html body #ppbody>:is(.pphero,.ppstats,.sec){grid-column:1/-1}
+ html body #menu .mbox>:is(#hero,#d1frb){grid-column:1/-1;grid-row:auto}
+ html body #menu .mbox>#campcard{grid-column:1;grid-row:auto}
 }
-
-/* r29: Pip tip bubbles never sit over the menu cards (the helper button and its pulsing dot stay as the cue) */
-html body.tbon #phxn{display:none!important}
-html body #menu #mset{z-index:3}html body #menu .logo{pointer-events:none}
+#campcard button,#hotdcard button{min-height:44px}

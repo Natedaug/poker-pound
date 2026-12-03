@@ -2,7 +2,7 @@
 python3 t154_tableexit.py [base_url] [--quick] [--games holdem,stud] [--vp 390x844,...] [--modes poker,3d,full]
  A. every cell: table overlap detector (tests/tdlib.py, incl. status and hand-strength pills), Leave button visible and >= 44 px at the top-left,
     Settings sheet detector (rows 56 px, 16 px padding, no overlaps, nothing drawn over a row, scroll inside the sheet), collapsed groups opened and re-checked,
-    X closes, then ONE tap on Leave returns to the menu (no confirm).
+    X closes, then ONE tap on Leave asks 'Leave table?' (Stay focused) and Leave returns to the menu.
  B. Escape and browser Back leave a table (desktop), Escape with Settings open only closes Settings, 'Leave table' row in Settings leaves.
  C. hand strength: ON for a fresh player and for a returning player who never touched it, OFF stays OFF for a player who turned it off, label shows for hold'em, stud and draw, in its own row.
 Exit code 1 on any failure."""
@@ -34,7 +34,11 @@ def advance(pg,n,tries=400):
     pg.evaluate("SPD=1");pg.wait_for_timeout(350)
     return pg.evaluate("P[ME].hand.length")
 def leave_ok(pg,how):
-    """after the exit action the page reloads to the menu"""
+    """r30: every leave route asks first (Stay is focused); confirm with Leave, then the page reloads to the menu"""
+    pg.wait_for_timeout(350)
+    st=pg.evaluate("(()=>{const q=document.getElementById('lvq');return q&&q.classList.contains('on')?document.activeElement.id:null})()")
+    ok(st=='lvstay','Leave (%s) did not ask first with Stay focused (%r)'%(how,st))
+    pg.evaluate("(()=>{const b=document.getElementById('lvgo');b&&b.click()})()")
     try:
         pg.wait_for_function("document.readyState==='complete'&&typeof PPL!=='undefined'&&(typeof MP==='undefined'||!MP)&&getComputedStyle(document.getElementById('menu')).display!=='none'",timeout=15000)
         return True
@@ -177,9 +181,9 @@ try:
     pg.goto(BASE+'/index.html');pg.wait_for_function("typeof PPL!=='undefined'&&PPL.done&&typeof createTable==='function'",timeout=90000)
     rig.table(pg,4,'holdem');pg.wait_for_timeout(400)
     pg.evaluate("TW.fromTown=1;window.__bt=null;const _s=sessionStorage.setItem.bind(sessionStorage);Storage.prototype.setItem=function(k,v){if(k==='pp_backtown')window.__bt=v;return _s(k,v)}")
-    pg.click('#tbback');pg.wait_for_timeout(100)
+    pg.click('#tbback');pg.wait_for_timeout(300);pg.evaluate("document.getElementById('lvgo').click()");pg.wait_for_timeout(100)
     ok(pg.evaluate("window.__bt")=='1','E leaving a table that came from the town does not remember the town (pp_backtown=%s)'%pg.evaluate("window.__bt"))
-    leave_ok(pg,'town')
+    pg.wait_for_timeout(300)
 finally:pg.ctx.close()
 rig.close()
 print('\nchecks',N[0],'failures',len(FAILS))

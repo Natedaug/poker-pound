@@ -109,7 +109,7 @@ try:
     run_load(rig,390,780,'snap',cpu=4,tag='_cpu4')
     for vw,vh in ([(390,780),(1280,800)] if QUICK else [(390,780),(360,640),(1280,800),(1920,1080)]):
         for style in('full','poker'):
-            run_table(rig,vw,vh,style)
+            print("table",vw,vh,style,flush=True);run_table(rig,vw,vh,style)
     run_table(rig,1280,800,'full',cpu=4)
     mobile_baseline(rig,[(390,780),(360,640)] if QUICK else [(390,780),(360,640),(320,568),(430,932)])
     VPS=[(390,844),(1024,768),(1440,900)] if QUICK else tdlib.VIEWPORTS

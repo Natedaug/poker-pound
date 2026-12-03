@@ -21,7 +21,7 @@ with sync_playwright() as p:
         ok(t+'no second onboarding sheet after the chooser',pg.evaluate("getComputedStyle(document.getElementById('welcome')).display==='none'&&!document.querySelector('#welcome.on')&&!document.querySelector('.pfov')"))
         ok(t+'day one shows Profile, Quick Seat, Town, one Next up row',all(shown(pg,s) for s in['#progcard','#hero','#heroplay','#d1town','#nextup']))
         ok(t+'one primary Next up row (rest hidden)',pg.evaluate("document.querySelectorAll('#nextup .nr:not(.nx2)').length===1"))
-        ok(t+'day one hides Hand Coach, Pound, Lilly, Mini Games, Tournaments, story card, Discover, campaign list',all(not shown(pg,s) for s in['#ccmenu','#poundcard','#lillycard','#mgames','#tourhub','#storycard','#disco','#campcard','#arcrow','#hotdcard']))
+        ok(t+'day one hides Hand Coach, Pound, Lilly (never in the menu), Arcade, Tournaments, story card, Discover (r30: the Campaign card is on day one)',all(not shown(pg,s) for s in['#ccmenu','#poundcard','#lillycard','#mgames','#tourhub','#storycard','#disco','#arcrow','#hotdcard'])and shown(pg,'#campcard'))
         ok(t+'Quick Seat wording',pg.evaluate("document.getElementById('heroplay').textContent.indexOf('Quick Seat')>=0"))
         ok(t+'next-step label stable and names the match',pg.evaluate("/Match 1 of 7/.test(document.getElementById('pcdc').textContent)&&/Match 1 of 7/.test(document.querySelector('#nxp').textContent)"),pg.evaluate("document.getElementById('pcdc').textContent"))
         ok(t+'tab is called Compete',pg.evaluate("document.querySelector('#tabbar [data-t=weekly]').textContent.indexOf('Compete')>=0"))
@@ -37,7 +37,7 @@ with sync_playwright() as p:
         ok(t+'back on Menu: Tournaments card gone',not shown(pg,'#tourhub'))
         # progress unlocks
         pg.evaluate("PROG.hands=12;PROG.camp=1;PROG.xp=lvlBase(3)+5;saveProg(false)");pg.wait_for_timeout(2500)
-        ok(t+'unlocks by progress: Hand Coach, Mini Games, campaign card, Lilly (lvl 3)',all(shown(pg,s) for s in['#ccmenu','#mgames','#campcard','#lillycard']))
+        ok(t+'unlocks by progress: Hand Coach, Arcade card, campaign card; Lilly never (r30)',all(shown(pg,s) for s in['#ccmenu','#mgames','#campcard'])and not shown(pg,'#lillycard'))
         ok(t+'Pound still hidden before the Chapter 1 decision',not shown(pg,'#poundcard'))
         pg.evaluate("ST.invite&&0");
         # table: no mascot cameo

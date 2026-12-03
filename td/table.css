@@ -245,3 +245,22 @@ html body #app #table .bt .pp,html body #app #table .bt .pp b{font-size:var(--fs
 /* r29: no perspective tilt on the DOM table (it skewed the reserved zones: seats touched the hero cards in Full mode at 768 px) */
 html body.tdt #app #table{transform:none!important}
 @media (max-height:620px) and (max-width:700px){html body #app{--dock:156px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--sp-2))}html body #app>#ctl{height:152px}html body #app>#pre,html body #app>#ctl,html body #app>#drawb,html body #app>#showb,html body #app>#next{margin-top:var(--sp-1)!important}html body #app.limg{--dock:60px}html body #app.limg>#ctl{height:52px}}
+
+/* ===== r30: top margin above the action pills; Leave confirmation ===== */
+@media(min-height:621px){
+html body #app{grid-template-rows:var(--hdr) 16px minmax(0,1fr) var(--msgh) auto calc(var(--dock) + var(--sp-1))}
+html body #app>#pre,html body #app>#ctl,html body #app>#drawb,html body #app>#showb,html body #app>#next{margin-top:var(--sp-3)!important}
+}
+#lvq{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;background:#000a;padding:var(--sp-4)}
+#lvq.on{display:flex}
+#lvq .lvb{width:100%;max-width:340px;box-sizing:border-box;background:#14231c;border:1px solid #ffffff26;border-radius:var(--r-lg);padding:var(--sp-5);box-shadow:var(--e-3);text-align:center;display:flex;flex-direction:column;gap:var(--sp-2)}
+#lvq b{font-size:var(--fs-xl);color:var(--cream)}
+#lvq p{margin:0;font-size:var(--fs-md);color:var(--c-dim,#cfd8d2)}
+#lvq .lvr{display:flex;gap:var(--sp-2);margin-top:var(--sp-3)}
+#lvq .lvr button{flex:1;height:52px;border-radius:var(--r-md);font-size:var(--fs-lg);font-weight:800;border:0;cursor:pointer}
+#lvq #lvstay{background:#e3b23c;color:#111}
+#lvq #lvgo{background:#ffffff14;color:var(--cream);border:1px solid #ffffff26}
+/* r30: the gear joined the right-hand group (3 buttons): the title takes what is left; centred again when there is room */
+html body #app>header{grid-template-columns:auto minmax(0,1fr) auto}
+html body #app>header .ht{justify-self:center}
+@media(min-width:430px){html body #app>header{grid-template-columns:minmax(132px,1fr) auto minmax(132px,1fr)}}
