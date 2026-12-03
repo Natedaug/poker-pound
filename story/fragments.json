@@ -1,0 +1,584 @@
+{
+ "v": 1,
+ "speakers": {
+  "pip": {
+   "n": "Pip",
+   "e": "🪙",
+   "c": "#c8202d"
+  },
+  "pop": {
+   "n": "Pop",
+   "e": "🥸",
+   "c": "#3b3b46"
+  },
+  "you": {
+   "n": "You",
+   "e": "🙂",
+   "c": "#ed4073"
+  }
+ },
+ "plaque": {
+  "lines": [
+   {
+    "big": 1,
+    "words": [
+     {
+      "w": "NAITE",
+      "by": "frag:f_plaque"
+     }
+    ]
+   },
+   {
+    "words": [
+     {
+      "w": "TAKE",
+      "by": "frag:f_port"
+     },
+     {
+      "w": "WHAT",
+      "by": "frag:f_port"
+     },
+     {
+      "w": "YOU",
+      "by": "frag:f_port"
+     },
+     {
+      "w": "NEED.",
+      "by": "frag:f_port"
+     }
+    ]
+   },
+   {
+    "words": [
+     {
+      "w": "LEAVE",
+      "by": "frag:f_fair"
+     },
+     {
+      "w": "WHAT",
+      "by": "frag:f_fair"
+     },
+     {
+      "w": "YOU",
+      "by": "frag:f_fair"
+     },
+     {
+      "w": "CAN.",
+      "by": "frag:f_fair"
+     }
+    ]
+   },
+   {
+    "words": [
+     {
+      "w": "NOBODY",
+      "by": "frag:f_shack"
+     },
+     {
+      "w": "PLAYS",
+      "by": "frag:f_bay"
+     },
+     {
+      "w": "ALONE.",
+      "by": "frag:f_bay"
+     }
+    ]
+   },
+   {
+    "small": 1,
+    "words": [
+     {
+      "w": "THE",
+      "by": "pound:15"
+     },
+     {
+      "w": "POUND",
+      "by": "pound:35"
+     },
+     {
+      "w": "IS",
+      "by": "pound:55"
+     },
+     {
+      "w": "EVERYONE'S",
+      "by": "pound:75"
+     }
+    ]
+   }
+  ]
+ },
+ "fragments": [
+  {
+   "id": "f_plaque",
+   "town": "town",
+   "act": 1,
+   "lvl": "light",
+   "title": "The Worn Plaque",
+   "by": "Pop",
+   "text": "The plaque under the statue is worn smooth. Pop says it used to say something. Pip says it comes back one word at a time as people find the real stories about Naite.",
+   "giver": "",
+   "nudge": "It used to say something.",
+   "script": [
+    {
+     "s": "pop",
+     "t": "It used to say something."
+    },
+    {
+     "s": "pip",
+     "t": "It says NAITE! ...Okay. It says N, and then a smudge."
+    },
+    {
+     "s": "pop",
+     "t": "Forty winters of pigeons. That's not a smudge, that's a review."
+    },
+    {
+     "s": "pip",
+     "t": "Naite wrote every word himself, you know. Chiselled it. Probably."
+    },
+    {
+     "s": "pop",
+     "t": "Probably. Folks say he never picked up a chisel. Folks say he never left the bar."
+    },
+    {
+     "s": "pip",
+     "t": "Folks say lots of things!"
+    },
+    {
+     "s": "pop",
+     "t": "That's what I said."
+    },
+    {
+     "s": "pip",
+     "t": "I think it comes back. A word at a time, as people find the real stories about him."
+    },
+    {
+     "s": "pop",
+     "t": "Kid, I'm not stopping you. I'm only saying the pigeons got there first."
+    },
+    {
+     "ch": [
+      {
+       "t": "I'll help look.",
+       "then": [
+        {
+         "s": "pip",
+         "t": "YES. Okay. Notebook. Where's my notebook."
+        },
+        {
+         "s": "pop",
+         "t": "Pip. That's your boater."
+        },
+        {
+         "s": "pip",
+         "t": "Notebook-shaped boater."
+        }
+       ]
+      },
+      {
+       "t": "Not today.",
+       "then": [
+        {
+         "s": "pop",
+         "t": "Fair enough."
+        },
+        {
+         "s": "pip",
+         "t": "Fair! Completely fair! (Pop, say it's fair.)"
+        },
+        {
+         "s": "pop",
+         "t": "I said it's fair."
+        },
+        {
+         "s": "pip",
+         "t": "Say it nicer."
+        },
+        {
+         "s": "pop",
+         "t": "It's a... fair fair."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "after": [
+    "Pip: The plaque has an N now. A real one!",
+    "Pop: It had that already. You just can't see it."
+   ]
+  },
+  {
+   "id": "f_port",
+   "title": "The Hat on the Barrel",
+   "giver": "teodor",
+   "after": [
+    "Pop: A hat. Hm.",
+    "Pip: The plaque has words again! 'TAKE WHAT YOU NEED.'"
+   ],
+   "script": [
+    {
+     "s": "teodor",
+     "t": "Docks cut the shifts the winter I was nine. Half the crew went home with half a week."
+    },
+    {
+     "s": "teodor",
+     "t": "Naite was a dockhand then. Not a big man. Big mouth, though, when it counted."
+    },
+    {
+     "s": "pip",
+     "t": "Here we go. Here comes the heroic part."
+    },
+    {
+     "s": "teodor",
+     "t": "Friday. He puts his cap on a barrel and splits his envelope on top of it. Doesn't say a word."
+    },
+    {
+     "s": "pop",
+     "t": "A hat. Of course there was a hat."
+    },
+    {
+     "s": "pip",
+     "t": "A boater!"
+    },
+    {
+     "s": "teodor",
+     "t": "Flat cap. Hole in it. Where'd you get boater?"
+    },
+    {
+     "s": "pip",
+     "t": "...Atmosphere."
+    },
+    {
+     "s": "teodor",
+     "t": "By the end of the shift there was more in it than he'd put in. Next Friday, same. Folks took what they needed. Nobody counted."
+    },
+    {
+     "s": "pop",
+     "t": "Somebody always counts."
+    },
+    {
+     "s": "teodor",
+     "t": "Naite did. Not coins. He watched who looked at the barrel and then looked away. Those were the ones he walked home with."
+    },
+    {
+     "s": "pip",
+     "t": "He could tell who needed it? Just by looking?"
+    },
+    {
+     "s": "teodor",
+     "t": "Said you read a dock the way you read a table. Who's hungry. Who's too proud to say."
+    },
+    {
+     "s": "pop",
+     "t": "...Huh."
+    },
+    {
+     "s": "pip",
+     "t": "Pop. Pop, you said 'huh'."
+    },
+    {
+     "s": "pop",
+     "t": "I have a cough."
+    },
+    {
+     "s": "teodor",
+     "t": "I ate three Fridays out of that cap. Never did learn who kept it topped up."
+    },
+    {
+     "s": "teodor",
+     "t": "I think it was everybody. That's the trick of a hat."
+    }
+   ],
+   "town": "port",
+   "act": 2,
+   "lvl": "light",
+   "text": "Naite worked the docks when shifts were cut. On pay day he put his cap on a barrel and left half his envelope in it. Within weeks the whole quay was adding to it and drawing from it. It was the first pound.",
+   "by": "Trent"
+  },
+  {
+   "id": "f_fair",
+   "title": "Everybody Staffed a Stall",
+   "giver": "pepper",
+   "after": [
+    "Pip: 'LEAVE WHAT YOU CAN.' I love it.",
+    "Pop: He ran the ring toss badly. Write that down too."
+   ],
+   "script": [
+    {
+     "s": "pepper",
+     "t": "Okay, so everybody thinks Naite built the wheel. He didn't. Forty people built the wheel. He held the ladder."
+    },
+    {
+     "s": "pip",
+     "t": "Held the ladder?!"
+    },
+    {
+     "s": "pepper",
+     "t": "Badly. My nan says he was scared of heights."
+    },
+    {
+     "s": "pop",
+     "t": "A man afraid of heights starts a Ferris wheel."
+    },
+    {
+     "s": "pepper",
+     "t": "It was a co-op. Every stall on the row. You run a booth, you pay into the big pot, you eat from the big pot. Even Naite. He ran the ring toss."
+    },
+    {
+     "s": "pip",
+     "t": "Was he good?"
+    },
+    {
+     "s": "pepper",
+     "t": "Terrible! Nobody ever won. His booth lost money every single week."
+    },
+    {
+     "s": "pop",
+     "t": "Ah. The scandal. A rigged ring toss."
+    },
+    {
+     "s": "pepper",
+     "t": "Pop, it's not rigged if the rings are square."
+    },
+    {
+     "s": "pop",
+     "t": "..."
+    },
+    {
+     "s": "pepper",
+     "t": "The booths that made money covered the ones that didn't. Next week it'd flip. Except the ring toss. That never flipped. Nobody minded."
+    },
+    {
+     "s": "pip",
+     "t": "Why not?"
+    },
+    {
+     "s": "pepper",
+     "t": "Because by the time you got to his booth he'd already worked out whether you needed a prize more than you needed a win."
+    },
+    {
+     "s": "pop",
+     "t": "That's not a booth. That's a bar tab with a mascot."
+    },
+    {
+     "s": "pepper",
+     "t": "...Yeah. Kind of."
+    },
+    {
+     "s": "pip",
+     "t": "Everybody ran a stall and everybody ate!"
+    },
+    {
+     "s": "pepper",
+     "t": "That's the whole story. I'm writing it on my hand."
+    }
+   ],
+   "town": "fair",
+   "act": 2,
+   "lvl": "light",
+   "text": "The Carnival Row wheel and booths were run as a co-op. Every stall paid into one pot and every stall ate from it, Naite's included. Booths that made money covered the ones that didn't, and the following week it might flip.",
+   "by": "Toosha"
+  },
+  {
+   "id": "f_shack",
+   "title": "The Town With Good Locks",
+   "giver": "lou",
+   "after": [
+    "Pop: ...Poor planning.",
+    "Pip: 'NOBODY' is back on the plaque. Just 'NOBODY'. Hm. That's a bit ominous on its own."
+   ],
+   "script": [
+    {
+     "s": "lou",
+     "t": "You want a Naite story? I've got one. It's the one where he doesn't do anything."
+    },
+    {
+     "s": "pop",
+     "t": "I like it already."
+    },
+    {
+     "s": "lou",
+     "t": "He came through once. Back when every stilt-house had its own dock. Every door had a lock. Every lock had a dog."
+    },
+    {
+     "s": "pip",
+     "t": "Why so many locks?"
+    },
+    {
+     "s": "lou",
+     "t": "Every house had a stack. Their own, kept their own. Sensible folk."
+    },
+    {
+     "s": "pop",
+     "t": "Sensible. Good. I approve."
+    },
+    {
+     "s": "lou",
+     "t": "Naite sits in at the evening game. Ten people. Not one of them talks. Everybody's counting their own chips and everybody else's."
+    },
+    {
+     "s": "pip",
+     "t": "That sounds tense."
+    },
+    {
+     "s": "lou",
+     "t": "He stays one hand. Folds. Gets up. Tells the dealer: you've got a table of ten and nobody playing together."
+    },
+    {
+     "s": "pop",
+     "t": "That's it? He judges them and leaves?"
+    },
+    {
+     "s": "lou",
+     "t": "He offered. A cap on the table. Anyone could add, anyone could take. Said it'd be a waste of a good cap otherwise. Nobody touched it."
+    },
+    {
+     "s": "pip",
+     "t": "They said no?!"
+    },
+    {
+     "s": "lou",
+     "t": "Sensible folk."
+    },
+    {
+     "s": "lou",
+     "t": "Flood came the year after. Every house had enough to rebuild itself. Slowly. Not one had enough to rebuild next door. Half the street's gone. The other half has very good locks."
+    },
+    {
+     "s": "pop",
+     "t": "...Poor planning."
+    },
+    {
+     "s": "lou",
+     "t": "Poor something."
+    },
+    {
+     "s": "pop",
+     "t": "I used to think that was the smart town."
+    },
+    {
+     "s": "pip",
+     "t": "Used to?"
+    },
+    {
+     "s": "pop",
+     "t": "It's a figure of speech."
+    }
+   ],
+   "town": "shack",
+   "act": 2,
+   "lvl": "light",
+   "text": "The stilt-house town in the swamp never had a pound. Each household kept its own stack. Naite passed through once, offered a hat for the table, and was turned down. When the flood came, every house could rebuild itself and none could rebuild next door.",
+   "by": "Virgil"
+  },
+  {
+   "id": "f_bay",
+   "title": "The Night Nobody Dealt",
+   "giver": "nell",
+   "after": [
+    "Pip: 'PLAYS ALONE.' So the whole line is 'NOBODY PLAYS ALONE.' Oh.",
+    "Pop: Don't say 'oh' like you invented it."
+   ],
+   "script": [
+    {
+     "s": "nell",
+     "t": "Bay tables, back then. House took a cut off every pot. Dealers took what was left. Which was tips. Which the house also took a cut of."
+    },
+    {
+     "s": "pip",
+     "t": "Can they do that?"
+    },
+    {
+     "s": "nell",
+     "t": "They did. Naite had a seat at the end table. Never won big. Watched a lot."
+    },
+    {
+     "s": "pop",
+     "t": "Everybody in these stories watches a lot."
+    },
+    {
+     "s": "nell",
+     "t": "So one Saturday the dealers just stop. Put the cards down. Hands flat on the felt. Nobody deals."
+    },
+    {
+     "s": "pip",
+     "t": "Why didn't someone pick up the deck and deal?"
+    },
+    {
+     "s": "nell",
+     "t": "Because every player in that room knew a dealer. Somebody's sister. Somebody's landlord."
+    },
+    {
+     "s": "pop",
+     "t": "So the house loses a night."
+    },
+    {
+     "s": "nell",
+     "t": "Three. Biggest crowd the Bay ever saw and not a hand played. Everybody just stood around talking."
+    },
+    {
+     "s": "pip",
+     "t": "Did Naite make a speech?"
+    },
+    {
+     "s": "nell",
+     "t": "He made sandwiches. Stood at the back handing them out. Counted heads, not chips. Said if you can count the room, you know who's winning."
+    },
+    {
+     "s": "pop",
+     "t": "And who was?"
+    },
+    {
+     "s": "nell",
+     "t": "Not the house."
+    },
+    {
+     "s": "pip",
+     "t": "So the first strike was won by refusing to deal!"
+    },
+    {
+     "s": "pop",
+     "t": "By refusing to play. Different thing."
+    },
+    {
+     "s": "nell",
+     "t": "Both. That's the thing. Both."
+    },
+    {
+     "s": "pop",
+     "t": "Hm."
+    }
+   ],
+   "town": "bay",
+   "act": 2,
+   "lvl": "light",
+   "text": "At the Bay tables the house took a cut of every pot and a cut of the dealers' tips. Naite helped the crews organize. One Saturday the dealers laid the cards down and nobody dealt. The tables stayed silent for three nights, and the crowd stayed too.",
+   "by": "Nick"
+  },
+  {
+   "id": "f_sov",
+   "town": "sov",
+   "act": 2,
+   "lvl": "light",
+   "title": "The Top Table",
+   "by": "Jermimah",
+   "text": "Jermimah holds the door and does not discuss who owns the building. He will say that the top table has one empty chair, and that it has never once been filled by the same person twice.",
+   "when": {
+    "pilg": "sov"
+   }
+  },
+  {
+   "id": "f_plaque_deep",
+   "town": "town",
+   "act": 1,
+   "lvl": "deep",
+   "title": "Pop's Letter, Unsent",
+   "by": "Pop",
+   "text": "Dear Naite. I stopped hoping because I was afraid of being let down again. I told Pip it was good sense. Pip believed me, which was worse. If you are out there, you owe me an explanation and a decent hat. If you are not, I would like to know who has been topping up the pound. Yours, tired, Pop.",
+   "when": {
+    "pilg": "town",
+    "sol": 1
+   }
+  }
+ ]
+}

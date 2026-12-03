@@ -1,0 +1,1 @@
+import*as THREE from"three";const GOLD=new THREE.MeshStandardMaterial({color:16762938,metalness:.85,roughness:.28,emissive:4861952,emissiveIntensity:.6}),glowMat=(c,op)=>new THREE.MeshBasicMaterial({color:c,transparent:!0,opacity:op,blending:THREE.AdditiveBlending,depthWrite:!1,side:THREE.DoubleSide,forceSinglePass:!0,fog:!1});export{GOLD,glowMat};

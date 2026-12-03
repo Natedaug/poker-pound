@@ -1,0 +1,80 @@
+{
+ "version": 1,
+ "note": "Table Tells. Data for the optional read-the-table minigame (ct85). Rewards are XP and story lines only, never bankroll. Characters talk; the narrator does not argue. {n} is the opponent's name. Strong = wins the showdown, weak = loses quietly, bluff = bets after the flop and loses.",
+ "rules": { "rel": 0.72, "relBySkill": { "rock": 0.82, "nit": 0.82, "timid": 0.85, "station": 0.85, "wildman": 0.85, "lag": 0.5, "gambler": 0.5, "marty": 0.5, "raymond": 0.6, "bluff": 0.35, "trap": 0.38, "tag": 0.6, "bal": 0.6 },
+  "fire": 0.6, "idle": 0.18, "xpRight": 6, "xpBluff": 10, "xpStreak": 2, "streakCap": 3, "dayCap": 12, "trust": 3, "trustSteps": [3, 6, 9], "naiteAt": 6, "naiteWho": 3 },
+ "classes": {
+  "strong": { "label": "Strong", "icon": "💪", "hint": "wins at showdown" },
+  "weak": { "label": "Weak", "icon": "😓", "hint": "loses quietly" },
+  "bluff": { "label": "Bluff", "icon": "🎭", "hint": "bets, then loses" }
+ },
+ "gestures": {
+  "strong": [
+   { "g": "😌", "s": "sits still", "t": "{n} sits very still, eyes on the board." },
+   { "g": "☕", "s": "sips", "t": "{n} takes a slow, unhurried sip." },
+   { "g": "🧊", "s": "goes calm", "t": "{n} stops fidgeting entirely." },
+   { "g": "🪙", "s": "squares chips", "t": "{n} squares up the chips, neat as a pin." }
+  ],
+  "weak": [
+   { "g": "😮‍💨", "s": "sighs", "t": "{n} lets out a small sigh." },
+   { "g": "🫳", "s": "rubs neck", "t": "{n} rubs the back of their neck." },
+   { "g": "👀", "s": "looks away", "t": "{n} looks anywhere but the pot." },
+   { "g": "🥤", "s": "gulps", "t": "{n} takes a quick, nervous gulp." }
+  ],
+  "bluff": [
+   { "g": "😁", "s": "grins", "t": "{n} grins a beat too wide." },
+   { "g": "🗣️", "s": "chatters", "t": "{n} suddenly talks twice as fast." },
+   { "g": "🤏", "s": "taps chips", "t": "{n} taps the chips a little too loudly." },
+   { "g": "💺", "s": "sits tall", "t": "{n} sits up tall, much too casually." }
+  ],
+  "idle": [
+   { "g": "😓", "s": "shifts", "t": "{n} shifts in the seat. Probably nothing." },
+   { "g": "🥜", "s": "snacks", "t": "{n} reaches for the peanuts. Possibly just hungry." },
+   { "g": "🪑", "s": "creaks", "t": "{n}'s chair creaks. Nobody knows why." }
+  ]
+ },
+ "regulars": {
+  "Dennis": { "rel": 0.88, "sig": { "strong": { "g": "🥃", "s": "swirls", "t": "Dennis gives his glass a slow quarter turn." }, "weak": { "g": "💍", "s": "turns ring", "t": "Dennis turns his ring, twice." }, "bluff": { "g": "🥂", "s": "toasts", "t": "Dennis offers the table a warm toast." } },
+   "lines": { "3": ["Dennis", "You saw the glass. Most people see the watch. Do keep it to yourself, I have a reputation for being unreadable."], "6": ["Dennis", "Now you read me better than my accountant does. Does that make us friends or just well informed?"], "9": ["Dennis", "Naite read tables like menus, they say. I would have liked to eat with him."] },
+   "deep": "Dennis admits the glass is a habit from his father's bar, where a quarter turn meant 'the good bottle'." },
+  "Ronnie": { "rel": 0.9, "sig": { "strong": { "g": "🎶", "s": "hums", "t": "Ronnie hums a few bars under his breath." }, "weak": { "g": "🤠", "s": "tugs hat", "t": "Ronnie tugs his hat brim down." }, "bluff": { "g": "👂", "s": "scratches ear", "t": "Ronnie scratches his ear and studies the ceiling." } },
+   "lines": { "3": ["Ronnie", "Well butter my biscuit, you caught the humming. Ain't gonna lie, I never knew I did it."], "6": ["Ronnie", "Reckon you know me better than my brother does. Don't tell him, he'd sulk."], "9": ["Ronnie", "Folks who pay attention are rarer than aces, friend. Sit. I'm buying."] },
+   "deep": "Ronnie says he hummed his late wife's favourite song whenever the cards were kind, and never noticed until you did." },
+  "Sady": { "rel": 0.62, "sig": { "strong": { "g": "🛹", "s": "flicks nail", "t": "Sady flicks a thumbnail against the table edge." }, "weak": { "g": "😶", "s": "blank face", "t": "Sady goes perfectly blank." }, "bluff": { "g": "🙄", "s": "rolls eyes", "t": "Sady rolls her eyes at nobody." } },
+   "lines": { "3": ["Sady", "Hm. You noticed the thumbnail. Don't make a thing of it."], "6": ["Sady", "Fine. You pay attention. That's rarer than you think, around here."], "9": ["Sady", "Okay. You can sit on my side of the table. Just the one chair."] },
+   "deep": "Sady learned to hide her tells at this very table, and says the thumbnail is the one she keeps on purpose: a loose thread for people she trusts." },
+  "Wildman": { "rel": 0.8, "sig": { "strong": { "g": "😄", "s": "wildman!", "t": "Wildman chuckles 'wildman' once, quietly." }, "weak": { "g": "🍺", "s": "drinks", "t": "Wildman lifts his drink and forgets to drink it." }, "bluff": { "g": "🤪", "s": "wildman! wildman!", "t": "Wildman says 'wildman' three times in a row." } },
+   "lines": { "3": ["Wildman", "You counted the wildmans! Nobody counts the wildmans, wildman."], "6": ["Wildman", "I lose on purpose some days, you know. Just to see who notices. You noticed."], "9": ["Wildman", "Best bad beat I ever took was from somebody who was paying attention, wildman."] },
+   "deep": "Wildman confesses he talks so much so nobody notices he is the quietest person in the room." },
+  "Marty": { "rel": 0.7, "sig": { "strong": { "g": "😈", "s": "cackles", "t": "Marty cackles at his own cards." }, "weak": { "g": "📣", "s": "goes loud", "t": "Marty gets suddenly, defensively loud." }, "bluff": { "g": "🤝", "s": "shakes hands", "t": "Marty offers to shake hands on the pot." } },
+   "lines": { "3": ["Marty", "Hey! That handshake was a one-time offer. Fine, you win this one."], "6": ["Marty", "Nobody reads me. Except you. This is a problem."], "9": ["Marty", "Okay, you're in. Teach me not to do that."] } },
+  "Raymond": { "rel": 0.85, "sig": { "strong": { "g": "👔", "s": "straightens tie", "t": "Raymond straightens his tie by one millimetre." }, "weak": { "g": "⌚", "s": "checks watch", "t": "Raymond checks a watch he is not wearing." }, "bluff": { "g": "🧐", "s": "polishes glasses", "t": "Raymond polishes glasses that were already clean." } },
+   "lines": { "3": ["Raymond", "The tie. Yes. I have been told. I choose to keep it."], "6": ["Raymond", "I am a man of procedure, and you have found the procedure. Congratulations, and also stop."], "9": ["Raymond", "There is no rule against being read by a friend. I checked."] } },
+  "Gramps": { "rel": 0.92, "sig": { "strong": { "g": "🍵", "s": "sips tea", "t": "Gramps blows on his tea, unbothered." }, "weak": { "g": "🧓", "s": "mutters", "t": "Gramps mutters about the good old days." }, "bluff": { "g": "🦴", "s": "cracks knuckles", "t": "Gramps cracks his knuckles, one at a time." } },
+   "lines": { "3": ["Gramps", "Took me thirty years to learn I do the tea thing. Took you three evenings. Hmph."], "6": ["Gramps", "Sit by me, kid. We'll watch the others together."], "9": ["Gramps", "Naite sat at a table like this. Said the cards were the small part. I thought he was being modest."] } },
+  "Ivey": { "rel": 0.58, "sig": { "strong": { "g": "😏", "s": "smirks", "t": "Ivey lets a smirk out and puts it back." }, "weak": { "g": "🧥", "s": "straightens cuff", "t": "Ivey straightens his cuff with great interest." }, "bluff": { "g": "🎲", "s": "shuffles chips", "t": "Ivey riffles his chips, fast and bright." } },
+   "lines": { "3": ["Ivey", "Okay. You caught the nails. I'm annoyed, and a little impressed. Mostly annoyed."], "6": ["Ivey", "You read me, I read you. Feels like we're finally playing the same game."], "9": ["Ivey", "Tell you what. I'll stop faking the smirk if you stop pretending you can't see it."] } }
+ },
+ "pip": {
+  "first": "Pip: Did you see that? People give themselves away without meaning to. Tap 👀 Read before the showdown and guess what they are holding.",
+  "open": ["Pip: Everybody has a tell, even Pop. Especially Pop. What did you notice?", "Pip: Don't overthink it. What did they do right before they bet?", "Pip: No pressure. A wrong read costs nothing, and the table gets to know you."],
+  "right": ["Pip: Yes! You were watching the person, not just the cards.", "Pip: Spot on. You saw them before they showed anything.", "Pip: That's the whole trick. Pay attention, then trust what you saw."],
+  "wrong": ["Pip: Close. People surprise us, that's what makes them people.", "Pip: Not this time. Now you know a bit more about them.", "Pip: Nothing lost. Write it down and try again."],
+  "none": ["Pip: No showdown, so your read stays a secret between us."],
+  "deep": ["Pip: Naite wrote that the table remembers who paid attention. I think it still does."]
+ },
+ "pop": {
+  "open": ["Pop: Tells are for people who can't count. ...Fine, tell me what you see.", "Pop: I read people for forty years. It mostly taught me to buy my own drinks."],
+  "right": ["Pop: Hm. Lucky, or good. I never could tell the difference either.", "Pop: Fair. Don't let it go to your head."],
+  "wrong": ["Pop: See? Nobody can read everyone. Keep counting too.", "Pop: People lie with their hands as well as their mouths."],
+  "deep": ["Pop: The best reader I knew mostly just noticed when somebody looked tired. Took me a decade to understand that was the whole skill."]
+ },
+ "naite": {
+  "title": "How Naite Read the Table",
+  "by": "Trent",
+  "text": "Everybody says Naite never lost a read. Trent says he lost plenty and noticed anyway. What he watched was who looked tired, who skipped lunch, who stopped talking. The cards were the small half of the table, and the people were the rest. The legend never cheated; he just paid attention to everyone sitting there.",
+  "line": "Pip: So that's it. Reading the table meant reading everybody at it, not just the cards.",
+  "pop": "Pop: I told you the legend was a lot of attention. I didn't say it was a small thing."
+ },
+ "notebookHint": "Your notebook fills as you read people. Regulars open up after a few good reads."
+}

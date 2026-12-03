@@ -1,0 +1,679 @@
+{
+ "version": 1,
+ "note": "The second Rival ladder (ct101): three recurring opponents with their own bot personality (ct97), a tell to learn (ct85), a short defeat/respect arc and cosmetic titles. Data only, tune freely. XP and cosmetics only, never bankroll. Rivals use the same bot code as every other opponent: they never see hole cards and the shuffle is never steered. Seeded rematches pick the table mood and the two fillers from a seed; difficulty only changes how noisy and leaky the rival's own judgement is. {hand} {pot} {you} are filled in by the game. Characters argue, the narrator does not.",
+ "rules": {
+  "seats": 4,
+  "bb": 20,
+  "stack": 2000,
+  "hands": [
+   20,
+   22,
+   24,
+   26,
+   28,
+   30
+  ],
+  "levels": [
+   2,
+   3,
+   3,
+   4,
+   4,
+   5
+  ],
+  "base": {
+   "hester": 0,
+   "dex": 1,
+   "verity": 2
+  },
+  "tierMax": 5,
+  "easeAfter": 2,
+  "tellRel": {
+   "drop": 0.02,
+   "floor": 0.55
+  },
+  "unlockHands": 30,
+  "respectWins": 3,
+  "memBB": 6,
+  "xp": {
+   "first": 80,
+   "respect": 120,
+   "win": 25,
+   "loss": 6,
+   "dayCap": 5
+  }
+ },
+ "fillers": [
+  {
+   "n": "Lampe",
+   "e": "🤪",
+   "sk": "station",
+   "cast": "lampe"
+  },
+  {
+   "n": "Franky",
+   "e": "🥴",
+   "sk": "timid",
+   "cast": "franky"
+  },
+  {
+   "n": "Dickherber",
+   "e": "🗣️",
+   "sk": "station",
+   "cast": "dickherber"
+  },
+  {
+   "n": "Skeet",
+   "e": "😏",
+   "sk": "bluff",
+   "cast": "skeet"
+  },
+  {
+   "n": "Toodles",
+   "e": "😎",
+   "sk": "tag",
+   "cast": "toodles"
+  },
+  {
+   "n": "Gramps",
+   "e": "🧓",
+   "sk": "rock"
+  },
+  {
+   "n": "Dr. Odds",
+   "e": "🧮",
+   "sk": "tag"
+  },
+  {
+   "n": "Maverick",
+   "e": "🤠",
+   "sk": "lag"
+  }
+ ],
+ "quirks": [
+  {
+   "id": "steady",
+   "n": "steady",
+   "d": {},
+   "say": "Same as last time. No surprises, which is its own kind of surprise."
+  },
+  {
+   "id": "tilted",
+   "n": "still thinking about the last hand",
+   "d": {
+    "a": 0.05,
+    "b": 0.05,
+    "f": -0.06,
+    "t": -0.03
+   },
+   "say": "Looser and louder than usual. Somebody is still thinking about the last hand."
+  },
+  {
+   "id": "cautious",
+   "n": "careful tonight",
+   "d": {
+    "a": -0.05,
+    "b": -0.03,
+    "f": 0.06,
+    "t": 0.03
+   },
+   "say": "Careful tonight. Fewer hands, smaller bets, more staring."
+  },
+  {
+   "id": "hungry",
+   "n": "hasn't eaten",
+   "d": {
+    "a": 0.04,
+    "t": -0.02
+   },
+   "say": "Hasn't eaten, wants to be home, and is playing like it."
+  },
+  {
+   "id": "showboat",
+   "n": "feeling theatrical",
+   "d": {
+    "b": 0.06,
+    "a": 0.03
+   },
+   "say": "Feeling theatrical. Expect a few big bets that do not mean much."
+  },
+  {
+   "id": "sleepy",
+   "n": "a bit sleepy",
+   "d": {
+    "a": -0.03,
+    "f": -0.03,
+    "t": 0.02
+   },
+   "say": "A little sleepy and a little generous with the calls."
+  }
+ ],
+ "rivals": [
+  {
+   "id": "hester",
+   "n": "Tooshi",
+   "e": "😌",
+   "role": "The Calm One",
+   "arch": "rock",
+   "sk": "rv_hester",
+   "style": {
+    "t": 0.84,
+    "a": 0.55,
+    "b": 0.03,
+    "f": 1.22,
+    "c": 0,
+    "k": 0.04,
+    "z": 0.78,
+    "x": 5,
+    "d": 1250,
+    "desc": "Calm and precise: plays few hands, always the right way, and pours the tea while you think"
+   },
+   "blurb": "Very, very good at poker and entirely unbothered about it. Plays few hands, plays them right, and pours the tea while you work out what just happened.",
+   "tip": "When Tooshi bets, believe her. Steal her blinds, let go of your middling hands when she raises, and stop paying her off with second best.",
+   "pip": "She plays hardly any hands! So when she puts chips in, it's because she has something. Listen to the bet, not the tea.",
+   "pop": "Skilled is skilled, kid. You don't out-calm her. You out-wait her, or you go home.",
+   "tell": {
+    "rel": 0.86,
+    "sig": {
+     "strong": {
+      "g": "🍵",
+      "s": "sets down her cup",
+      "t": "Tooshi sets her cup down in its saucer. Perfect silence."
+     },
+     "weak": {
+      "g": "🫖",
+      "s": "refills",
+      "t": "Tooshi pours herself another cup. This hand is dull."
+     },
+     "bluff": {
+      "g": "🎴",
+      "s": "squares her cards",
+      "t": "Tooshi squares her cards perfectly. Too perfectly."
+     }
+    },
+    "lines": {
+     "3": [
+      "Tooshi",
+      "Hm. You noticed the cup. Nine years, and nobody did. I'll take that as a compliment."
+     ],
+     "6": [
+      "Tooshi",
+      "The cup and the cards. Soon you'll know me better than my sister does. Which is a low bar, but well done."
+     ],
+     "9": [
+      "Tooshi",
+      "Fine. The secret is that I like the sound of the saucer. It means I've decided. Sit down, I'll pour."
+     ]
+    }
+   },
+   "say": {
+    "w": [
+     "Thank you.",
+     "As expected. Sorry.",
+     "Well played, nonetheless."
+    ],
+    "l": [
+     "Nicely done.",
+     "Hm. Noted.",
+     "Another, please."
+    ],
+    "b": [
+     "I think you should fold.",
+     "This is a good bet.",
+     "Mm."
+    ]
+   },
+   "intro": [
+    [
+     "Tooshi",
+     "Sit. Take your time. I have all night and a very large pot of tea."
+    ],
+    [
+     "Tooshi",
+     "I'm Tooshi. I play the hands I should and fold the rest. It's not complicated. It's just rare."
+    ],
+    [
+     "Pip",
+     "She plays hardly any hands! But when she bets, believe her."
+    ],
+    [
+     "Pop",
+     "And watch the cup. Everybody does something small before the truth comes out."
+    ]
+   ],
+   "mem": {
+    "sl": [
+     "Last time you showed {hand} and still paid me. I thought: brave. Then I thought: expensive."
+    ],
+    "sw": [
+     "You beat me with {hand} for {pot} big blinds. I've thought about it since. Twice, over tea."
+    ],
+    "fb": [
+     "You folded {hand} to me once. Correctly, I suspect. Hm."
+    ],
+    "rf": [
+     "I folded to you once. A pot of {pot}. I'm told I looked pained. I don't look pained."
+    ],
+    "none": [
+     "I have nothing on you yet. Make an impression. A small one will do."
+    ]
+   },
+   "win": [
+    "Struck from the record. I'll make more tea.",
+    "You finished ahead. I shall pretend that was the plan.",
+    "A fair result. Don't let it go to your head."
+   ],
+   "lose": [
+    "Another page for me. Thank you.",
+    "Close. Tea?",
+    "Again, if you like. I have all night and several biscuits."
+   ],
+   "defeat": [
+    [
+     "Tooshi",
+     "Well. That was precise. I do not enjoy being out-precised."
+    ],
+    [
+     "Tooshi",
+     "I'd like to say I let you win, but the saucer would disagree."
+    ],
+    [
+     "Pip",
+     "She's smiling! Is that a smile? It's the corner of a smile!"
+    ],
+    [
+     "Pop",
+     "That's how she frowns when she's pleased. Take the compliment, kid."
+    ]
+   ],
+   "respect": [
+    [
+     "Tooshi",
+     "Three times. The first is luck and the second is variance. The third is handwriting I recognise."
+    ],
+    [
+     "Tooshi",
+     "Consider yourself poured for. For life."
+    ],
+    [
+     "Pop",
+     "Nine years I've been trying to get a second cup out of her."
+    ],
+    [
+     "Pip",
+     "You got the second cup!"
+    ]
+   ],
+   "peer": [
+    "Again? Of course. The kettle's on.",
+    "You have a good hand. I've noted that in my head, where I keep the important things."
+   ],
+   "titles": [
+    {
+     "id": "rv2_hester_1",
+     "n": "Cup in Its Saucer",
+     "r": "rare"
+    },
+    {
+     "id": "rv2_hester_2",
+     "n": "Tea With Tooshi",
+     "r": "epic"
+    }
+   ],
+   "cast": "tooshi"
+  },
+  {
+   "id": "dex",
+   "n": "Lucy",
+   "e": "😤",
+   "role": "The Rebel",
+   "arch": "maniac",
+   "sk": "rv_dex",
+   "style": {
+    "t": 0.5,
+    "a": 0.9,
+    "b": 0.28,
+    "f": 0.62,
+    "c": 0.04,
+    "k": 0.4,
+    "z": 1.45,
+    "x": 22,
+    "d": 650,
+    "desc": "Young and fearless: bets like the lights are green forever and finds folding boring"
+   },
+   "blurb": "Young, loud and allergic to rules. Raises with half the deck, bluffs like it's a hobby, and is usually right. Her little sister is better, which she will never admit.",
+   "tip": "Let Lucy do the betting. Call down with real hands, don't take it personally, and don't fold your strong hands to her third raise just to be polite.",
+   "pip": "She bets at almost everything! You don't have to chase her. Wait for a good hand and let her bet into it.",
+   "pop": "Everybody has a bluff in them. Lucy has about forty. Count them.",
+   "tell": {
+    "rel": 0.74,
+    "sig": {
+     "strong": {
+      "g": "🎧",
+      "s": "pulls an earbud",
+      "t": "Lucy pulls out an earbud. This is her listening face."
+     },
+     "weak": {
+      "g": "💿",
+      "s": "skips the song",
+      "t": "Lucy skips her song. She's bored, and so is the hand."
+     },
+     "bluff": {
+      "g": "🛹",
+      "s": "scuffs a sneaker",
+      "t": "Lucy scuffs her sneaker on the floor, much too casually."
+     }
+    },
+    "lines": {
+     "3": [
+      "Lucy",
+      "Oh. You spotted the earbud. Fine. Okay. You're less dumb than you look."
+     ],
+     "6": [
+      "Lucy",
+      "The earbud AND the skip? Annoying. Evie's going to love you."
+     ],
+     "9": [
+      "Lucy",
+      "Right. You know me. Secret: I'm not better than Evie. Don't tell her. She'll get a big head and a bigger stack."
+     ]
+    }
+   },
+   "say": {
+    "w": [
+     "Easy.",
+     "Pay up.",
+     "Cry about it."
+    ],
+    "l": [
+     "Whatever.",
+     "Lucky.",
+     "Next."
+    ],
+    "b": [
+     "Raise. Obviously.",
+     "Prove it.",
+     "Come on."
+    ]
+   },
+   "intro": [
+    [
+     "Lucy",
+     "Whatever. Sit. Don't touch the playlist."
+    ],
+    [
+     "Lucy",
+     "Rules are simple: I bet, you panic, and we both pretend it was a plan."
+    ],
+    [
+     "Pip",
+     "She plays loads of hands and bets at nearly everything. Let her bet, and call with the good ones."
+    ],
+    [
+     "Pop",
+     "Notice when she goes quiet. A Maniac with nothing to say has something to say."
+    ]
+   ],
+   "mem": {
+    "sl": [
+     "Remember when you showed {hand} and still called? I told Evie. She said 'that's not a thing'. It's a thing."
+    ],
+    "sw": [
+     "You took {pot} big blinds off me with {hand}. Evie won't stop bringing it up."
+    ],
+    "fb": [
+     "You folded {hand} to me once. I screamed in the car park. Nobody knew why."
+    ],
+    "rf": [
+     "I folded to you once. I know. I KNOW. It felt like backing out of a skate park."
+    ],
+    "none": [
+     "Don't remember a thing about you. Blank slate. Exciting."
+    ]
+   },
+   "win": [
+    "Okay! Fine. You beat me. Rematch? Rematch.",
+    "The pot's yours. Enjoy it. It expires.",
+    "Good game. I mean that, and I'm not even rolling my eyes."
+   ],
+   "lose": [
+    "Mine. Next.",
+    "Better luck next time. Want to borrow my playlist? It'll help.",
+    "Keep calling. It's working great for me."
+   ],
+   "defeat": [
+    [
+     "Lucy",
+     "You beat me. Okay. Okay! Say something nice about my play so I can feel better."
+    ],
+    [
+     "Pip",
+     "She's not even upset. She looks delighted!"
+    ],
+    [
+     "Pop",
+     "Some people are only sad when nobody will play with them."
+    ]
+   ],
+   "respect": [
+    [
+     "Lucy",
+     "Three wins. You're the only person who plays me like it's a conversation and not a drag race."
+    ],
+    [
+     "Lucy",
+     "I'm giving you a pin. Not THE pin, a pin. I have a drawer."
+    ],
+    [
+     "Pip",
+     "That's really sweet!"
+    ],
+    [
+     "Pop",
+     "Check it isn't a sharp one."
+    ]
+   ],
+   "peer": [
+    "Again?! Yes. Obviously yes.",
+    "You're getting scary good at this. Keep it away from me. Actually, no, bring it here."
+   ],
+   "titles": [
+    {
+     "id": "rv2_dex_1",
+     "n": "Earbuds Out",
+     "r": "rare"
+    },
+    {
+     "id": "rv2_dex_2",
+     "n": "Lucy's Pin",
+     "r": "epic"
+    }
+   ],
+   "cast": "lucy"
+  },
+  {
+   "id": "verity",
+   "n": "Evie",
+   "e": "🧑‍🦰",
+   "role": "The Little Sister",
+   "arch": "trickster",
+   "lvOff": -1,
+   "sk": "rv_verity",
+   "style": {
+    "t": 0.76,
+    "a": 0.58,
+    "b": 0.18,
+    "f": 1.1,
+    "c": 0,
+    "k": 0.14,
+    "z": 1.1,
+    "x": 10,
+    "d": 900,
+    "desc": "Quiet and tricky: slow-plays the big ones, check-raises the thin ones, lets you doubt yourself"
+   },
+   "blurb": "Lucy's younger sister, a red head with a poker face you could file taxes on. Slow-plays the big hands, check-raises when you think it's safe, and lets her sister do the shouting.",
+   "tip": "Believe her checks less than her chat. Do not bet thin hands into her when she checks twice, and watch her hair, not her mouth.",
+   "pip": "She slow-plays her best hands and sometimes bets with nothing! It's all calm, so watch for the little things.",
+   "pop": "Lucy's the loud one. Evie's the dangerous one. Look at what she does, not what she says.",
+   "tell": {
+    "rel": 0.68,
+    "sig": {
+     "strong": {
+      "g": "🧶",
+      "s": "twirls her hair",
+      "t": "Evie twirls a lock of red hair round her finger. Thinking about how to stack you."
+     },
+     "weak": {
+      "g": "📱",
+      "s": "checks her phone",
+      "t": "Evie checks her phone. She'd rather be anywhere."
+     },
+     "bluff": {
+      "g": "🍬",
+      "s": "unwraps a candy",
+      "t": "Evie unwraps a candy, very slowly, daring you."
+     }
+    },
+    "lines": {
+     "3": [
+      "Evie",
+      "Ha. You saw the hair thing. Lucy never did. You're ahead of her, which is saying something."
+     ],
+     "6": [
+      "Evie",
+      "The hair and the candy. You're going to get me in trouble with my own table."
+     ],
+     "9": [
+      "Evie",
+      "The hair twirl stops when I mean it. There. Now you know. Please don't tell Lucy, she'd make it a drinking game."
+     ]
+    }
+   },
+   "say": {
+    "w": [
+     "Thanks.",
+     "Mm-hm.",
+     "Too easy."
+    ],
+    "l": [
+     "Okay. Fine.",
+     "You got me.",
+     "Again."
+    ],
+    "b": [
+     "Hmm. I like this.",
+     "Are you sure?",
+     "Interesting."
+    ]
+   },
+   "intro": [
+    [
+     "Evie",
+     "Sit. Hi. Lucy's the loud one. I'm Evie."
+    ],
+    [
+     "Evie",
+     "Every time somebody underestimates me, I take the stack. It's a habit now."
+    ],
+    [
+     "Pip",
+     "She slow-plays her strong hands and sometimes bets with nothing! It's all calm."
+    ],
+    [
+     "Pop",
+     "She is not performing. That's the problem. Look at what she does."
+    ]
+   ],
+   "mem": {
+    "sl": [
+     "You showed {hand} and called me anyway. I didn't say anything. I wrote it down in my head under 'brave'."
+    ],
+    "sw": [
+     "You beat me with {hand} for {pot} big blinds. Lucy wants a rematch on my behalf. I said no. I want it myself."
+    ],
+    "fb": [
+     "You laid down {hand}. I wanted to nod at you. You didn't give me the call."
+    ],
+    "rf": [
+     "I folded to you once. It's in my notes under 'Remarkable events'."
+    ],
+    "none": [
+     "I haven't seen you play. I look forward to it."
+    ]
+   },
+   "win": [
+    "You watched the cards, not the chat. Noted.",
+    "A clean finish. I'd applaud, but I'm told it puts people off.",
+    "Take your win. I'll have it back by the weekend."
+   ],
+   "lose": [
+    "Thanks for playing. Sincerely.",
+    "Tomorrow's yours. Tonight is mine.",
+    "You looked at my hair again. Lovely."
+   ],
+   "defeat": [
+    [
+     "Evie",
+     "You didn't flinch. Not once. I've never been so thoroughly un-rattled. It was bracing."
+    ],
+    [
+     "Evie",
+     "Lucy's going to be insufferable. She's wanted somebody to beat me for years."
+    ],
+    [
+     "Pip",
+     "She sounds happy."
+    ],
+    [
+     "Pop",
+     "She is. Players like being beaten by someone who's paying attention."
+    ]
+   ],
+   "respect": [
+    [
+     "Evie",
+     "Three times you've beaten me by watching the cards and not the show. I'm retiring the hair twirl at this table."
+    ],
+    [
+     "Evie",
+     "Observe: nothing. No twirl, no candy. A girl and her cards. It's the best trick I know."
+    ],
+    [
+     "Pop",
+     "She has not done that for anyone."
+    ],
+    [
+     "Pip",
+     "Standing ovation!"
+    ]
+   ],
+   "peer": [
+    "No tells tonight. Only cards. Dreadful, isn't it?",
+    "I'll admit the twirl was a crutch. Please don't tell my hair."
+   ],
+   "titles": [
+    {
+     "id": "rv2_verity_1",
+     "n": "Behind the Hair",
+     "r": "rare"
+    },
+    {
+     "id": "rv2_verity_2",
+     "n": "Little Sister, Big Stack",
+     "r": "epic"
+    }
+   ],
+   "cast": "evie"
+  }
+ ],
+ "ui": {
+  "head": "Rivals",
+  "plain": "Rival table",
+  "sub": "Three regulars who remember you. Beat them to climb the ladder.",
+  "locked": "Beat {n} first",
+  "after": "Mood and fillers change every rematch; the cards never do.",
+  "unreadTell": "Tell: not yet known. Tap 👀 Read after the flop and call it right twice to learn it.",
+  "tellOff": "Tell: switch Table Tells on in Settings to learn it.",
+  "fair": "Fair play: rivals only see what a player in their seat could see. Nothing is rigged, and the stakes are practice chips."
+ }
+}

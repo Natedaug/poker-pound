@@ -1,0 +1,112 @@
+{
+ "version": 1,
+ "note": "The Long Table: the endless layer. Everything here is data; the generator (ct88.js) combines these pools with a seeded random generator so seasons never run out. XP and cosmetics only. Placeholders: {who} {town} {n} {season}.",
+ "unlockAct": 3,
+ "goalsPerSeason": 3,
+ "seasons": [
+  {"id": "thaw", "n": "The Thaw", "e": "🌱", "line": "Ice off the quay, chairs back out on the pavement."},
+  {"id": "fair", "n": "Midsummer Fair", "e": "🎡", "line": "Every stall open, every lamp lit, nobody counting."},
+  {"id": "harvest", "n": "The Harvest Table", "e": "🍂", "line": "Long tables, short days, a bowl passed hand to hand."},
+  {"id": "night", "n": "The Long Night", "e": "🕯️", "line": "Early dark, late games, a candle on every table."}
+ ],
+ "adj": ["Brass", "Quiet", "Crooked", "Golden", "Borrowed", "Patient", "Lantern", "Salt", "Open", "Second-hand", "Rainy", "Stubborn"],
+ "noun": ["Ladle", "Hat", "Ledger", "Stool", "Kettle", "Lantern", "Deck", "Chair", "Barrel", "Penny", "Bell", "Ribbon"],
+ "fallbackRegulars": [
+  {"id": "Roy", "town": "town"}, {"id": "Trent", "town": "port"}, {"id": "Toosha", "town": "fair"},
+  {"id": "Virgil", "town": "shack"}, {"id": "Nick", "town": "bay"}, {"id": "Jermimah", "town": "sov"}
+ ],
+ "templates": {
+  "request": [
+   {"m": "hands", "n": [8, 12], "grow": 0.9, "t": "Keep {who} company", "s": "{who} in {town} is short a player. Sit in on {n} hands, anywhere.", "w": 4},
+   {"m": "wins", "n": [2, 3], "grow": 0.35, "t": "A win for {who}", "s": "{who} told everyone in {town} you were good for it. Win {n} hands, gently.", "w": 4},
+   {"m": "given", "n": [25, 25], "grow": 0, "t": "Pass the hat for {who}", "s": "{who} in {town} is collecting. Put {n} XP into the Pound, if you like.", "w": 1}
+  ],
+  "read": [
+   {"m": "sd", "n": [2, 3], "grow": 0.3, "t": "Read it, then show it", "s": "Win {n} hands at showdown. Somebody had to read the table, and it had better be you.", "w": 3},
+   {"m": "fb", "n": [2, 3], "grow": 0.25, "t": "Let it go", "s": "Fold {n} hands that turn into big pots. Living with it is the skill.", "w": 3},
+   {"m": "bl", "n": [2, 3], "grow": 0.25, "t": "Quiet pots", "s": "Take {n} pots with nobody showing a card. Everybody folded, nobody got hurt.", "w": 2},
+   {"m": "streak", "n": [2, 2], "grow": 0.2, "t": "On a roll", "s": "Win {n} hands in a row. Pop says it is luck. Pip says it is reading. Prove one of them wrong.", "w": 2},
+   {"m": "reads", "n": [1, 2], "grow": 0.2, "t": "Call the tell", "s": "Read {n} opponents correctly before showdown, if the Table Tells are on.", "w": 0, "needs": "tells"}
+  ],
+  "collect": [
+   {"m": "towns", "n": [2, 3], "grow": 0.2, "cap": 5, "t": "The {season} postmarks", "s": "A set of postmarks: spend time in {n} different towns this season.", "w": 3},
+   {"m": "met", "n": [3, 4], "grow": 0.3, "cap": 7, "t": "Faces at the table", "s": "Sit down with {n} different regulars at the tables this season.", "w": 3}
+  ]
+ },
+ "kindIcon": {"request": "🤝", "read": "👁️", "collect": "🧺", "rival": "😏"},
+ "rival": {
+  "who": "Ivey",
+  "names": ["The Rematch", "Double Or Nothing", "Home Table", "The Long Game", "Cold Open", "One Chair Up", "The Quiet Rung", "Last Orders"],
+  "roman": ["", " II", " III", " IV", " V", " VI", " VII", " VIII", " IX", " X"],
+  "base": 12, "addHands": 1, "baseRate": 0.18, "addRate": 0.012, "maxRate": 0.34,
+  "intro": [
+   "Ivey: One chair up, as ever. {hands} hands. Win {need} of them and the rung is yours. I will be watching, and I will be insufferable either way.",
+   "Ivey: Rematch. {hands} hands, {need} wins. I am not saying I have been practising, I am saying I have been practising.",
+   "Ivey: New rung, same chair. {need} wins in {hands} hands. Try to look surprised when you manage it."
+  ],
+  "miss": [
+   "Ivey: Close. I would say better luck next time, but I do not believe in it. Again?",
+   "Ivey: Not this time. The chair is still warm though. Try again whenever.",
+   "Ivey: So near. I counted. Do not make me say it twice."
+  ],
+  "won": [
+   "Ivey: Fine. {need} wins. You earned it, and I hate that I enjoyed watching.",
+   "Ivey: Well played. I want that on the record, and I want it off the record by tomorrow.",
+   "Ivey: The rung is yours. What are you going to do with it?"
+  ],
+  "take": {"label": "Take his chair", "xp": 60, "reply": "Ivey: Fine, fine. Sit in it. It is mine on Fridays."},
+  "share": {"label": "Pull up a chair for Ivey", "xp": 35, "sol": 1, "friend": 1, "reply": "Ivey: You are giving me a seat at your table? ... I will bring a better joke next time."}
+ },
+ "stakes": [
+  {"n": "The Lean Winter", "sol": 0, "pound": 15, "blurb": "Every town is a little short this year. Every top-up counts, every shortcut is louder, and the offers on the table are back."},
+  {"n": "The Crowded Square", "sol": 1, "pound": 30, "blurb": "More people than chairs. The Pound has a head start and somebody always wants to talk. The old offers have returned."},
+  {"n": "The Quiet Season", "sol": -1, "pound": 5, "blurb": "Fewer lamps on, fewer voices. Nobody is angry, everybody is tired. Small kindnesses will carry a long way."},
+  {"n": "The Open Door", "sol": 0, "pound": 40, "blurb": "A good year, mostly. The question is who gets let in, and what the offers will cost this time."}
+ ],
+ "beginLines": [
+  ["Pip", "A whole new chapter! Same table, new chairs. I brought snacks."],
+  ["Pop", "Same table, same cards, same people arguing about it. I find that a comfort, to be honest."]
+ ],
+ "beginDeep": [
+  ["Pop", "Last time I decided what the table was for before I sat down. I am trying not to do that again."],
+  ["Pip", "You are doing great. Do not tell anybody I said it."]
+ ],
+ "seasonLines": [
+  ["Pip", "Season done! I would like it noted that I never doubted you."],
+  ["Pop", "Noted. I doubted, and I was wrong. That is two things in one day."],
+  ["Pip", "The plaque has a new name on it. Go and look, it is a good one."],
+  ["Pop", "Somebody new pulled up a chair. Mind the draught from the door."],
+  ["Pip", "Another season, another bowl passed down the table."],
+  ["Pop", "Let us not make a ceremony of it. ... A small ceremony."]
+ ],
+ "tokens": ["🪑", "🕯️", "🍲", "🎻", "🧣", "🔔", "🍞", "🎲", "🪙", "🧵", "🍯", "🔑"],
+ "titles": [
+  {"id": "lt_guest", "n": "Guest of the Table", "r": "common", "seasons": 1},
+  {"id": "lt_keeper", "n": "Chair-Keeper", "r": "rare", "seasons": 3},
+  {"id": "lt_warden", "n": "Pound Warden", "r": "rare", "seasons": 6},
+  {"id": "lt_longhaul", "n": "Long Haul", "r": "epic", "seasons": 12},
+  {"id": "lt_regular", "n": "Regular Forever", "r": "epic", "seasons": 24},
+  {"id": "lt_second", "n": "Second Helping", "r": "rare", "chapter": 2},
+  {"id": "lt_third", "n": "Third Chair", "r": "epic", "chapter": 3}
+ ],
+ "guests": ["Odalys", "Wren", "Tobiah", "Marisol", "Ilkka", "Dolores", "Jun", "Fenwick", "Amara", "Bertil", "Kiri", "Hollis", "Sunniva", "Rafa", "Peony", "Gideon", "Yusra", "Alder", "Cosima", "Dov", "Ines", "Lark", "Mattias", "Noor", "Orla", "Pavel", "Quill", "Rosalind", "Saul", "Tamsin"],
+ "notes": [
+  ["The Hat on the Barrel", "On the back of a beer mat, in Naite's hand: a hat is only a pot with manners. Put something in, take something out, and do not count out loud."],
+  ["Seat Four", "Naite always kept seat four empty. Not for a ghost. For whoever was standing at the bar pretending not to want a game."],
+  ["Reading Hands", "You cannot read a hand without reading the person holding it. This is why Naite was bad at bluffing friends and brilliant at noticing who had had a rough week."],
+  ["The Long Fold", "Folding a good hand so a tired player can win one is not charity, said Naite. It is just a long game with more people in it."],
+  ["Bad Soup", "A note pinned to the diner wall: whoever cooked this is welcome at my table anyway. Signed N."],
+  ["The Ledger Nobody Kept", "There was a ledger once, but nobody wrote in it. Everybody remembered, which turned out to be sturdier."],
+  ["Two Ways to Win", "You can take the pot, or you can make sure there is a game tomorrow. Naite, annoyingly, usually managed both."],
+  ["The Rain Rule", "On wet nights the stakes dropped and the soup went up. Nobody ever voted on it. It was just what you did."],
+  ["Tells", "Everyone has one. Naite's was tapping the table twice before saying something kind, which made the unkind things easy to spot by their absence."],
+  ["Chair Maths", "A table of six has seven chairs. If you have ever wondered why, you have not been new in town."],
+  ["The Argument", "Pip and Pop were not the first to argue about whether the pound was a good idea. The first argument is on the underside of the bar, in pencil."],
+  ["Last Orders", "Naite, on closing time: finish your drink, keep your seat, and tell the next person that it is theirs."],
+  ["Small Change", "The pound never held much. It held enough, which is a different and better thing."],
+  ["The Bluff", "Naite bluffed exactly once in public, to buy a stranger an extra hand. It did not work. They have never admitted how much they enjoyed that."],
+  ["Door Policy", "There was a sign on the door. It said OPEN, and underneath, in smaller letters, MOSTLY. Everyone has forgotten the joke and kept the sign."],
+  ["Warm Hands", "Cold hands drop cards, said Naite, and handed round the mugs before the first deal."]
+ ],
+ "cassTier": 0
+}

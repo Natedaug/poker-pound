@@ -1,0 +1,42 @@
+name: ci
+on:
+  schedule:
+    - cron: "17 8 * * *"
+  workflow_dispatch:
+  push:
+  pull_request:
+jobs:
+  fast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install playwright pillow && python -m playwright install --with-deps chromium webkit
+      - run: bash tools/setup_paths.sh
+      - name: Size budget
+        run: python3 check_budget.py
+      - name: Version stamp matches sw.js
+        run: |
+          N=$(grep -oE "pp-v[0-9]+" pkg/sw.js | head -1)
+          grep -q "\"build\": \"$N\"" pkg/version.json || { echo "version.json != $N"; exit 1; }
+      - name: Fast gate (Chromium)
+        run: bash tests/run_fast.sh
+      - name: Real-hand smoke in Safari's engine (WebKit)
+        run: |
+          (python3 -m http.server 8130 --bind 127.0.0.1 -d pkg &) ; sleep 1
+          BROWSER=webkit python3 tests/smoke_hands.py http://localhost:8130
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: smoke-screens, path: shots_smoke/ }
+  full:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install playwright pillow && python -m playwright install --with-deps chromium
+      - run: bash tools/setup_paths.sh && bash tests/run_full.sh

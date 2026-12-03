@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Poker Pound self-test</title><meta name="robots" content="noindex">
+<style>
+:root{--bg:#0A1F1A;--card:#102c25;--gold:#E3B23C;--cream:#F5EBD0;--pass:#46d37a;--warn:#f0b43c;--fail:#ff6b6b;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--cream);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:560px;margin:0 auto;padding:16px 16px calc(24px + env(safe-area-inset-bottom,0px))}
+h1{font-size:20px;margin:4px 0 2px;color:var(--gold)}.sub{opacity:.8;font-size:13px;margin:0 0 12px}
+#big{border-radius:16px;padding:18px 12px;text-align:center;font-size:34px;font-weight:900;letter-spacing:1px;background:#ffffff14;border:2px solid #ffffff30}
+#big small{display:block;font-size:13px;font-weight:600;letter-spacing:0;opacity:.85;margin-top:2px}
+#big.PASS{color:var(--pass);border-color:var(--pass)}#big.WARN{color:var(--warn);border-color:var(--warn)}#big.FAIL{color:var(--fail);border-color:var(--fail)}
+.row{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}
+button,a.btn{font:inherit;font-weight:800;min-height:48px;padding:10px 14px;border:0;border-radius:12px;background:var(--gold);color:#111;cursor:pointer;flex:1 1 140px;text-align:center;text-decoration:none;display:flex;align-items:center;justify-content:center}
+button.alt,a.btn{background:#ffffff1f;color:var(--cream)}button:disabled{opacity:.5}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+li{background:var(--card);border-radius:12px;padding:10px 12px;display:grid;grid-template-columns:62px 1fr;gap:4px 10px;align-items:start}
+.tag{font-weight:900;font-size:13px;border-radius:8px;padding:3px 0;text-align:center;align-self:start}
+.tag.PASS{background:#46d37a22;color:var(--pass)}.tag.WARN{background:#f0b43c22;color:var(--warn)}.tag.FAIL{background:#ff6b6b22;color:var(--fail)}.tag.RUN{background:#ffffff18;color:var(--cream)}.tag.SKIP{background:#ffffff18;color:#bbb}
+.nm{font-weight:700}.dt{grid-column:2;font-size:13px;opacity:.8;word-break:break-word}
+#iframebox{position:absolute;left:-9999px;top:0;width:390px;height:700px;overflow:hidden;visibility:hidden}
+iframe{width:390px;height:700px;border:0}
+</style></head><body><main>
+<h1>Poker Pound self-test</h1>
+<p class="sub" id="ver">Checking this device…</p>
+<div id="big" class="RUN" aria-live="polite">RUNNING<small>about 10 to 20 seconds</small></div>
+<div class="row"><button id="copy" disabled>Copy report</button><button id="snd" class="alt">Test sound</button><button id="again" class="alt">Run again</button></div>
+<div class="row"><a class="btn" href="../">Back to the game</a></div>
+<ul id="list" aria-label="Test results"></ul>
+<div id="iframebox" aria-hidden="true"></div>
+</main>
+<script>
+(function(){
+'use strict';
+var BASE=new URL('../',location.href).href,R=[],list=document.getElementById('list'),big=document.getElementById('big');
+var ORDER=['version','sw','storage','persist','story','scenes','webgl','game','prog','hand','audio'];
+var NAMES={version:'Build matches service worker',sw:'Service worker controlling this page',storage:'Local storage works',persist:'Storage estimate',story:'Story files load',scenes:'Town scene files load',webgl:'WebGL available',game:'Game loads and reaches the menu',prog:'Progress data looks sane',hand:'Hand evaluator check',audio:'Sound can start (tap Test sound)'};
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function set(id,st,msg){var r=R.filter(function(x){return x.id===id})[0];if(!r){r={id:id};R.push(r)}r.st=st;r.msg=msg||'';draw()}
+function worst(){var w='PASS';R.forEach(function(r){if(r.st==='FAIL')w='FAIL';else if((r.st==='WARN'||r.st==='SKIP')&&w!=='FAIL')w='WARN'});return w}
+var done=false;
+function draw(){
+ var rows=ORDER.map(function(id){var r=R.filter(function(x){return x.id===id})[0]||{id:id,st:'RUN',msg:'waiting'};return r});
+ list.innerHTML=rows.map(function(r){return '<li data-id="'+r.id+'" data-st="'+r.st+'"><span class="tag '+r.st+'">'+r.st+'</span><span class="nm">'+esc(NAMES[r.id])+'</span><span class="dt">'+esc(r.msg)+'</span></li>'}).join('');
+ var pend=rows.filter(function(r){return r.st==='RUN'}).length;
+ if(!pend||done){var w=worst();big.className=w;big.innerHTML=w+'<small>'+rows.filter(function(r){return r.st==='PASS'}).length+' of '+rows.length+' checks passed</small>';document.getElementById('copy').disabled=false;document.body.setAttribute('data-result',w);document.body.setAttribute('data-finished','1')}
+}
+function T(p,ms,what){return Promise.race([p,new Promise(function(_,rj){setTimeout(function(){rj(new Error(what+' timed out'))},ms)})])}
+function J(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(u+' HTTP '+r.status);return r})}
+var VER=null,SWC=null;
+function tVersion(){
+ return J(BASE+'version.json').then(function(r){return r.json()}).then(function(v){VER=v;
+  return J(BASE+'sw.js').then(function(r){return r.text()}).then(function(t){var m=/const\s+C\s*=\s*'([^']+)'/.exec(t);SWC=m&&m[1];
+   document.getElementById('ver').textContent='Version '+v.build+' · '+v.date+' · '+v.hash;
+   if(!m)set('version','FAIL','Could not read the cache name from sw.js');
+   else if(m[1]!==v.build)set('version','FAIL','version.json says '+v.build+' but sw.js says '+m[1]);
+   else set('version','PASS',v.build+' ('+v.date+', hash '+v.hash+')')})})
+ .catch(function(e){set('version','FAIL',e.message)});
+}
+function tSW(){
+ if(!('serviceWorker' in navigator))return Promise.resolve(set('sw','WARN','This browser has no service worker support (no offline mode)'));
+ return T(navigator.serviceWorker.getRegistration(BASE),3000,'service worker lookup').then(function(reg){
+  if(!reg)return set('sw','WARN','Not registered yet. Open the game once, then run this again.');
+  var c=!!navigator.serviceWorker.controller;
+  return (window.caches?caches.keys():Promise.resolve([])).then(function(keys){
+   var has=SWC&&keys.indexOf(SWC)>=0;
+   if(c&&has)set('sw','PASS','Registered and controlling; cache '+SWC+' present');
+   else if(c)set('sw','WARN','Controlling, but cache '+SWC+' not found (found: '+keys.join(', ')+')');
+   else set('sw','WARN','Registered but not controlling this page yet. Reload once.')})
+ }).catch(function(e){set('sw','WARN',e.message)});
+}
+function tStorage(){
+ try{var k='pp_selftest_'+Date.now();localStorage.setItem(k,'1');var ok=localStorage.getItem(k)==='1';localStorage.removeItem(k);set('storage',ok?'PASS':'FAIL',ok?'Read and write OK':'Wrote a value but could not read it back')}
+ catch(e){set('storage','FAIL','Blocked: '+e.message+' (private window? progress will not be kept)')}
+}
+function tPersist(){
+ if(!(navigator.storage&&navigator.storage.estimate))return set('persist','WARN','Storage estimate not supported here');
+ return T(navigator.storage.estimate(),3000,'storage estimate').then(function(e){
+  var mb=function(n){return (n/1048576).toFixed(1)+' MB'};
+  var p=navigator.storage.persisted?navigator.storage.persisted():Promise.resolve(null);
+  return p.then(function(pp){set('persist','PASS','Using '+mb(e.usage||0)+' of '+mb(e.quota||0)+(pp===true?'; persistent':pp===false?'; not marked persistent (the browser may clear it if space runs low)':''))})
+ }).catch(function(e){set('persist','WARN',e.message)});
+}
+function tStory(){
+ var files=(VER&&VER.story&&VER.story.length)?VER.story:['story/fragments.json','story/regulars.json'];
+ return Promise.all(files.map(function(f){return J(BASE+f).then(function(r){return r.json()}).then(function(j){if(!j||typeof j!=='object')throw new Error(f+' is not an object');return f})}))
+ .then(function(){set('story','PASS',files.length+' files parsed')}).catch(function(e){set('story','FAIL',e.message)});
+}
+function tScenes(){
+ var files=(VER&&VER.scenes&&VER.scenes.length)?VER.scenes:['town','bay','port','fair','sov','shack'].map(function(s){return 'lab3d/'+s+'.json'});
+ files=files.concat(['lab3d/town3.html','lab3d/t3/main.js']);
+ return Promise.all(files.map(function(f){return J(BASE+f).then(function(r){return f.slice(-5)==='.json'?r.json():r.text()}).then(function(j){if(f.slice(-5)==='.json'&&(!j||typeof j!=='object'))throw new Error(f+' did not parse');return 1})}))
+ .then(function(){set('scenes','PASS',files.length+' files fetched ('+files.filter(function(f){return /\.json$/.test(f)}).length+' scenes)')}).catch(function(e){set('scenes','FAIL',e.message)});
+}
+function tWebgl(){
+ try{var c=document.createElement('canvas'),g=c.getContext('webgl2')||c.getContext('webgl');
+  if(!g)return set('webgl','FAIL','No WebGL: the 3D town cannot run (poker still works)');
+  var mt=g.getParameter(g.MAX_TEXTURE_SIZE),dbg=g.getExtension('WEBGL_debug_renderer_info'),rn=dbg?g.getParameter(dbg.UNMASKED_RENDERER_WEBGL):'';
+  set('webgl',mt>=4096?'PASS':'WARN','Max texture '+mt+'px'+(mt<4096?' (low: some ground textures will be downscaled)':'')+(rn?'; '+rn:''))}
+ catch(e){set('webgl','FAIL',e.message)}
+}
+function tGame(){
+ var box=document.getElementById('iframebox'),ifr=document.createElement('iframe'),errs=[],attached=false,cw;
+ ifr.setAttribute('title','game');
+ function hook(){try{cw=ifr.contentWindow;if(attached||!cw||!cw.location||cw.location.href==='about:blank'||!/\/(index\.html)?(\?.*)?$/.test(cw.location.pathname+cw.location.search))return;
+  attached=true;cw.addEventListener('error',function(e){errs.push(String(e.message||'error').slice(0,160))});cw.addEventListener('unhandledrejection',function(e){errs.push('rejection: '+String((e.reason&&e.reason.message)||e.reason).slice(0,140))});
+  var ce=cw.console.error;cw.console.error=function(){try{errs.push('console.error: '+Array.prototype.join.call(arguments,' ').slice(0,140))}catch(x){}return ce.apply(this,arguments)}}catch(x){}}
+ var hi=setInterval(hook,2);
+ ifr.src=BASE+'index.html?selftest=1';box.appendChild(ifr);
+ var t0=Date.now();
+ return new Promise(function(res){
+  (function poll(){
+   hook();var m=null,vis=false;
+   try{m=cw&&cw.document&&cw.document.getElementById('menu');vis=!!m&&cw.getComputedStyle(m).display!=='none'}catch(e){}
+   if(vis||Date.now()-t0>25000){clearInterval(hi);res({vis:vis,ms:Date.now()-t0})}else setTimeout(poll,150)})()
+ }).then(function(r){
+  if(!r.vis)set('game','FAIL','Menu not visible after '+(r.ms/1000).toFixed(0)+'s'+(errs.length?'; errors: '+errs.slice(0,2).join(' | '):''));
+  else if(errs.length)set('game','FAIL',errs.length+' script error(s): '+errs.slice(0,2).join(' | '));
+  else set('game','PASS','Menu visible in '+(r.ms/1000).toFixed(1)+'s, no script errors');
+  return new Promise(function(res){var t1=Date.now();(function w(){try{if(cw&&cw.PPL&&!cw.PPL.done&&Date.now()-t1<20000)return setTimeout(w,100)}catch(e){}setTimeout(res,1200)})()}).then(function(){if(!errs.length||r.vis)return;});
+ }).then(function(){return cw}).then(function(w){
+  tProg(w);tHand(w);
+  /* late errors seen while the checks ran */
+  return new Promise(function(res){setTimeout(function(){var g=R.filter(function(x){return x.id==='game'})[0];if(g&&g.st==='PASS'&&errs.length)set('game','FAIL',errs.length+' script error(s) after load: '+errs.slice(0,2).join(' | '));try{ifr.remove()}catch(e){}res()},300)})
+ }).catch(function(e){set('game','FAIL',e.message);set('prog','SKIP','game did not load');set('hand','SKIP','game did not load')});
+}
+function tProg(w){
+ try{var S=(w.ST&&w.ST.get)?w.ST.get():w.eval('PROG.story');
+  if(!S||typeof S!=='object')return set('prog','FAIL','PROG.story missing');
+  var bad=[];
+  if(typeof S.act!=='number'||S.act<1)bad.push('act');
+  ['frags','deals'].forEach(function(k){if(!Array.isArray(S[k]))bad.push(k)});
+  ['solidarity','pound'].forEach(function(k){if(typeof S[k]!=='number'||isNaN(S[k]))bad.push(k)});
+  ['friends','rival'].forEach(function(k){if(!S[k]||typeof S[k]!=='object')bad.push(k)});
+  if(['light','standard','deep'].indexOf(S.intensity)<0)bad.push('intensity');
+  if(S.ending!==null&&S.ending!==undefined&&typeof S.ending!=='string'&&typeof S.ending!=='object')bad.push('ending');
+  set('prog',bad.length?'FAIL':'PASS',bad.length?'Bad fields: '+bad.join(', '):'act '+S.act+', '+S.frags.length+' fragments, intensity '+S.intensity)}
+ catch(e){set('prog','FAIL',e.message)}
+}
+function tHand(w){
+ try{
+  var f=w.eval('(function(){var c=function(r,s){return{r:r,s:s}};var cat=function(a){return cat_(score5(a))};var cat_=function(s){return Math.floor(s/759375)};'+
+  'var t={sf:[c(14,0),c(13,0),c(12,0),c(11,0),c(10,0)],quads:[c(9,0),c(9,1),c(9,2),c(9,3),c(2,0)],full:[c(8,0),c(8,1),c(8,2),c(4,0),c(4,1)],flush:[c(14,2),c(9,2),c(7,2),c(4,2),c(2,2)],straight:[c(9,0),c(8,1),c(7,2),c(6,3),c(5,0)],wheel:[c(14,0),c(2,1),c(3,2),c(4,3),c(5,0)],trips:[c(7,0),c(7,1),c(7,2),c(13,0),c(2,1)],two:[c(10,0),c(10,1),c(4,2),c(4,3),c(13,0)],pair:[c(12,0),c(12,1),c(9,2),c(5,3),c(2,0)],high:[c(14,0),c(11,1),c(9,2),c(5,3),c(3,0)]};'+
+  'var o={};for(var k in t)o[k]=score5(t[k]);o.catSF=cat(t.sf);o.catHigh=cat(t.high);o.catWheel=cat(t.wheel);o.catTwo=cat(t.two);'+
+  'o.kick=score5([c(14,0),c(14,1),c(9,2),c(5,3),c(3,0)])>score5([c(14,2),c(14,3),c(8,2),c(7,3),c(6,0)]);o.tie=score5([c(10,0),c(9,1),c(8,2),c(7,3),c(6,0)])===score5([c(10,1),c(9,2),c(8,3),c(7,0),c(6,1)]);o.wheelLow=score5(t.wheel)<score5(t.straight);return o})()');
+  var order=['high','pair','two','trips','straight','flush','full','quads','sf'],bad=[];
+  for(var i=1;i<order.length;i++)if(!(f[order[i]]>f[order[i-1]]))bad.push(order[i]+'>'+order[i-1]);
+  if(f.catSF!==8)bad.push('straight flush category '+f.catSF);if(f.catHigh!==0)bad.push('high card category');if(f.catTwo!==2)bad.push('two pair category');if(f.catWheel!==4)bad.push('wheel is a straight');
+  if(!f.wheelLow)bad.push('wheel should lose to a 9-high straight');if(!f.kick)bad.push('kicker order');if(!f.tie)bad.push('equal hands should tie');
+  set('hand',bad.length?'FAIL':'PASS',bad.length?'Wrong: '+bad.join('; '):'All 9 categories ordered, wheel, kicker and tie checked')}
+ catch(e){set('hand','FAIL',e.message)}
+}
+var actx=null;
+function tAudio(){
+ var AC=window.AudioContext||window.webkitAudioContext;
+ if(!AC)return set('audio','WARN','No Web Audio support');
+ try{actx=actx||new AC();var go=function(){if(actx.state!=='running')return set('audio','WARN','Context is '+actx.state+'. Check the silent switch or browser sound settings.');
+   var o=actx.createOscillator(),g=actx.createGain();o.type='sine';o.frequency.value=660;g.gain.value=.0001;g.gain.exponentialRampToValueAtTime(.12,actx.currentTime+.03);g.gain.exponentialRampToValueAtTime(.0001,actx.currentTime+.35);o.connect(g);g.connect(actx.destination);o.start();o.stop(actx.currentTime+.4);
+   set('audio','PASS','Audio context running at '+actx.sampleRate+' Hz; you should hear a short beep')};
+  if(actx.state==='suspended')actx.resume().then(go).catch(function(e){set('audio','WARN',e.message)});else go()}
+ catch(e){set('audio','FAIL',e.message)}
+}
+function report(){
+ var l=['Poker Pound self-test','Result: '+worst(),'Build: '+(VER?VER.build+' · '+VER.date+' · '+VER.hash:'unknown'),'Page: '+BASE,'Time: '+new Date().toISOString(),'UA: '+navigator.userAgent,''];
+ ORDER.forEach(function(id){var r=R.filter(function(x){return x.id===id})[0]||{st:'RUN',msg:''};l.push(r.st+'  '+NAMES[id]+(r.msg?' - '+r.msg:''))});return l.join('\n');
+}
+document.getElementById('copy').onclick=function(){var t=report(),b=this;
+ function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy report'},1800)}
+ function fb(){var a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){b.textContent='Copy failed'}a.remove()}
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,fb);else fb()};
+document.getElementById('snd').onclick=tAudio;
+document.getElementById('again').onclick=function(){location.reload()};
+window.__selftest={report:report,results:function(){return R.map(function(r){return{id:r.id,st:r.st,msg:r.msg}})}};
+draw();set('audio','SKIP','Tap "Test sound" to check');
+/* run in order; the heavy game check goes last so the cheap ones show immediately */
+tStorage();tWebgl();
+tVersion().then(function(){return Promise.all([tSW(),tPersist(),tStory(),tScenes()])}).then(tGame).then(function(){done=true;draw()});
+})();
+</script></body></html>

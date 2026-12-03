@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-126 -126 252 252">
+  <defs>
+    <radialGradient id="chipFace" cx="35%" cy="28%" r="85%"><stop offset="0" stop-color="#EE4A55"/><stop offset="0.55" stop-color="#C8202D"/><stop offset="1" stop-color="#8A111B"/></radialGradient>
+    <linearGradient id="dashFace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFBEA"/><stop offset="1" stop-color="#D8C9A0"/></linearGradient>
+    <linearGradient id="goldRing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBE49A"/><stop offset="0.5" stop-color="#E3B23C"/><stop offset="1" stop-color="#A87A16"/></linearGradient>
+    <linearGradient id="goldFace" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE49A"/><stop offset="0.5" stop-color="#E3B23C"/><stop offset="1" stop-color="#B68518"/></linearGradient>
+    <radialGradient id="well" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#15453A"/><stop offset="1" stop-color="#07140F"/></radialGradient>
+    <radialGradient id="gloss" cx="32%" cy="22%" r="70%"><stop offset="0" stop-color="#FFF" stop-opacity="0.38"/><stop offset="0.6" stop-color="#FFF" stop-opacity="0.06"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></radialGradient>
+  </defs>
+  
+  <g transform="translate(0,-4) scale(1.0)"><g>
+    <circle cy="9" r="118" fill="#6B0E17"/>
+    <circle r="118" fill="url(#chipFace)"/>
+    <circle cy="3" r="104" fill="none" stroke="#5E0B13" stroke-opacity="0.7" stroke-width="22" stroke-dasharray="52 29.68"/>
+    <circle r="104" fill="none" stroke="url(#dashFace)" stroke-width="22" stroke-dasharray="52 29.68"/>
+    <circle r="80" fill="url(#well)"/>
+    <circle r="82" fill="none" stroke="url(#goldRing)" stroke-width="7"/>
+    <path transform="translate(0,5) scale(1.2)" fill="#000" fill-opacity="0.55" d="M0,-52 C0,-52 -45,-17 -45,8 C-45,26 -25,34 -10,24 C-12,36 -17,44 -25,50 L25,50 C17,44 12,36 10,24 C25,34 45,26 45,8 C45,-17 0,-52 0,-52 Z"/>
+    <path transform="scale(1.2)" fill="url(#goldFace)" d="M0,-52 C0,-52 -45,-17 -45,8 C-45,26 -25,34 -10,24 C-12,36 -17,44 -25,50 L25,50 C17,44 12,36 10,24 C25,34 45,26 45,8 C45,-17 0,-52 0,-52 Z"/>
+    <circle r="118" fill="url(#gloss)"/>
+  </g></g>
+</svg>

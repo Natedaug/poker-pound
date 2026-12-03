@@ -1,0 +1,94 @@
+{
+ "lessons": [
+  {
+   "id": "position", "icon": "🪑", "title": "Seat matters", "concept": "Position",
+   "blurb": "Acting later means you see what everyone else does first.",
+   "when": {"hands": 0},
+   "steps": [
+    {"ev": "pos_early_fold", "n": 1, "label": "Fold a weak hand from an early seat"},
+    {"ev": "pos_late_win", "n": 1, "label": "Win a pot from the button or one seat before it"}
+   ],
+   "for": "Sady",
+   "why": "Sady grew up at these tables and still sits wherever there is a free chair. Show her what the late seat is worth.",
+   "why_deep": "She learned to play by watching the regulars from the doorway. Nobody ever told her the seat was half the game.",
+   "hints": [
+    {"ctx": "early", "p": "You act first here! That is the hardest seat. Be picky, friend!", "o": "First to speak, last to know. Fold the weak ones and nobody can say you wasted chips."},
+    {"ctx": "late", "p": "Last to act! You get to watch everyone else decide. It is like peeking at the answers!", "o": "It is not peeking. It is just being on time. Use it."}
+   ],
+   "win": {"p": "That is the late seat working for you! Everybody else had to go first!", "o": "Information is cheaper than chips. Remember it."},
+   "done": {"p": "You are reading the table by where you sit now. I am so proud I could pop!", "o": "Do not. Position helps, it does not play the hand for you."},
+   "pass": {"label": "Tell Sady what the late seat is worth", "p": "Sady, the seat is half the hand! Here, sit by me!", "o": "She will pretend she knew. Let her.", "toast": "You told Sady about position"}
+  },
+  {
+   "id": "odds", "icon": "🧮", "title": "What does it cost?", "concept": "Pot odds",
+   "blurb": "Compare the price of a call with your chance of winning the pot.",
+   "when": {"hands": 6},
+   "steps": [
+    {"ev": "odds_call_ok", "n": 2, "label": "Call a bet when your chance is better than the price (flop or later)"},
+    {"ev": "odds_fold_ok", "n": 1, "label": "Fold when the price is worse than your chance (flop or later)"}
+   ],
+   "for": "Ronnie",
+   "why": "Ronnie plays on a shoestring and cannot afford a bad call. A little arithmetic stretches his stack a long way.",
+   "why_deep": "He once drove two hours on a tip that was nothing but a feeling. He still keeps the receipt, folded very small.",
+   "hints": [
+    {"ctx": "facing", "p": "A bet! Ask the table: how much to call, and how big is the pot? That is the price!", "o": "Price first, feelings second. If it costs a lot and you rarely win, you know the answer."}
+   ],
+   "win": {"p": "A fair price AND you knew it! Your brain is doing sums!", "o": "Fine. The odds were on your side. That is all it ever means."},
+   "done": {"p": "Price against chance, every time! You are basically a calculator with a lovely smile!", "o": "A calculator with feelings. Dangerous, but fine. Do not forget the feelings sometimes win anyway."},
+   "pass": {"label": "Show Ronnie how you price a call", "p": "Ronnie, count the pot, then count the bet! It is easy!", "o": "He does not need easy. He needs to stop paying for hope.", "toast": "You showed Ronnie the maths"}
+  },
+  {
+   "id": "fold", "icon": "🛑", "title": "The brave fold", "concept": "Folding a good hand",
+   "blurb": "Sometimes a pair is the right thing to throw away.",
+   "when": {"hands": 12},
+   "steps": [
+    {"ev": "fold_strong", "n": 1, "label": "Fold a pair or better when a big bet makes the price too high"}
+   ],
+   "for": "Wildman",
+   "why": "Wildman, as ever, calls everything and smiles about it. He has never once folded a pair, and his stack knows it.",
+   "why_deep": "Folding feels like quitting to him. Somebody should tell him that Naite folded more hands than anyone.",
+   "hints": [
+    {"ctx": "bigbet", "p": "A big bet into your pair. It hurts, but a pair is only a pair!", "o": "Strong is a feeling. Winning is a number. Check the number before you pay."}
+   ],
+   "win": {"p": "You let it go! Chips saved are chips earned!", "o": "That one took more nerve than the call would have. Noted."},
+   "done": {"p": "You can fold a good hand and still feel like a champion! Is that allowed?", "o": "It is the only way to stay in the game long enough to enjoy it."},
+   "pass": {"label": "Tell Wildman it is all right to fold", "p": "Wildman, folding is not losing! It is saving!", "o": "Wildman, nobody is judging. Pass the peanuts.", "toast": "You told Wildman it is all right to fold"}
+  },
+  {
+   "id": "bluff", "icon": "🎭", "title": "A story worth telling", "concept": "Bluffing",
+   "blurb": "A bluff is a story. It only works when it fits the board and the people.",
+   "when": {"hands": 20},
+   "steps": [
+    {"ev": "bluff_win", "n": 1, "label": "Bet or raise with a weak hand on the flop or later and take it when everyone folds"}
+   ],
+   "for": "Nick",
+   "why": "Nick's crew only gets a fair hearing when someone is brave enough to say a thing first. Practise the nerve at the table.",
+   "why_deep": "The first strike was won by refusing to deal. It was the greatest bluff the port ever saw, and everyone was in on it.",
+   "hints": [
+    {"ctx": "weak", "p": "Nobody has bet. Is there a story you could tell with this board?", "o": "Bluff the right table, not the wrong people. Calling stations will not believe your story and will pay to say so."}
+   ],
+   "win": {"p": "They believed you! Is that lying? It feels like acting!", "o": "It is acting. Do not do it every hand and the audience stays honest."},
+   "done": {"p": "A bluff well chosen! I am still a bit nervous!", "o": "Good. The day you stop being nervous is the day you do it too often."},
+   "pass": {"label": "Tell Nick about the nerve it takes", "p": "Nick, you can do it too. Just pick your moment!", "o": "And pick your table. Keep the crew with you.", "toast": "You encouraged Nick"}
+  },
+  {
+   "id": "tells", "icon": "👀", "title": "Read the room", "concept": "Reading opponents",
+   "blurb": "Different players bet for different reasons. Learn who is who.",
+   "when": {"hands": 30},
+   "steps": [
+    {"ev": "read_tight_fold", "n": 1, "label": "Fold a weak hand to a bet from a tight player"},
+    {"ev": "read_loose_call", "n": 1, "label": "Call a loose player's bet when you hold a real hand"}
+   ],
+   "for": "Virgil",
+   "why": "Virgil keeps the marsh lamps and notices everything. He says the table is the same as the marsh: the signs are all there.",
+   "why_deep": "Naite read the table, and the table included everyone sitting at it. This is the same skill, only with fewer lamps.",
+   "hints": [
+    {"ctx": "tight", "p": "That player almost never bets without a reason!", "o": "Tight players bet when it is real. Believe them more than you want to."},
+    {"ctx": "loose", "p": "This one bets on everything! Fun to watch!", "o": "Loose players bet air all the time. A real hand can call them down."}
+   ],
+   "win": {"p": "You read them! You are practically a mind reader!", "o": "Not a mind reader. An observer. That counts for more."},
+   "done": {"p": "You know who is who at the table now!", "o": "That is the same skill as caring who is sitting there. Do not tell anyone I said that."},
+   "pass": {"label": "Share what you noticed with Virgil", "p": "Virgil, we both look carefully. Let us compare notes!", "o": "He has been reading you for hours. Compare gently.", "toast": "You swapped notes with Virgil"}
+  }
+ ]
+}

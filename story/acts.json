@@ -1,0 +1,598 @@
+{
+ "acts": [
+  {
+   "id": 1,
+   "title": "The Blank Plaque",
+   "town": "town",
+   "scene": "town",
+   "finale": 7,
+   "blurb": "The statue's plaque is worn blank, and the corner of town where the regulars sit has gone quiet.",
+   "arrive": [
+    [
+     "Narrator",
+     "Poker Town. One main street, one statue, and a diner with its lights off at lunchtime."
+    ],
+    [
+     "Pop",
+     "The plaque used to say something. Everybody knows it did. Nobody can say what."
+    ],
+    [
+     "Pip",
+     "And the regulars! Look at them, they are all being brave about something. Roy, Sady, Ronnie, Wildman, Dennis. Let us say hello and find out what."
+    ],
+    [
+     "Pop",
+     "Say hello first. Questions second. That is how you get an honest answer in this town."
+    ]
+   ],
+   "brief": [
+    "Poker Town is a friendly place that has quietly stopped being one. The diner is dark, the back room is behind on its rent, and the statue's plaque is blank.",
+    "The regulars (Roy, Sady, Ronnie, Wildman and Dennis) play at the Corner table. Win the Home Games finale, Raymond's Game, and they will want a word.",
+    "What you do with that win is your first decision. Nothing else is required."
+   ],
+   "tasks": [
+    "c1_meet",
+    "c1_help",
+    "c1_plaque"
+   ],
+   "piece": "f_plaque",
+   "opens": "The Home Games are done. Neon Bay is waiting at the end of Old Pine Road.",
+   "beats": [
+    {
+     "id": "c1_meet",
+     "t": "Say hello to the four regulars",
+     "hint": "Tap Wildman, Sady, Dennis and Ronnie in Poker Town.",
+     "when": {
+      "met": [
+       "Wildman",
+       "Sady",
+       "Dennis",
+       "Ronnie"
+      ]
+     },
+     "opt": true,
+     "go": {
+      "sc": "town",
+      "npc": "Sady"
+     }
+    },
+    {
+     "id": "c1_help",
+     "t": "Help Roy with his yarn",
+     "hint": "Roy is by the shut diner. A small errand, no cards involved.",
+     "when": {
+      "friend": {
+       "Roy": 2
+      }
+     },
+     "opt": true,
+     "go": {
+      "sc": "town",
+      "npc": "Roy"
+     }
+    },
+    {
+     "id": "c1_plaque",
+     "t": "Walk up to the statue and read the plaque",
+     "hint": "Pop mutters that it used to say something.",
+     "when": {
+      "frag": "f_plaque"
+     },
+     "opt": true,
+     "go": {
+      "sc": "town",
+      "poi": "statue"
+     }
+    },
+    {
+     "id": "c1_finale",
+     "t": "Win the Home Games finale: Raymond's Game",
+     "hint": "Stage 7. Raymond plays few hands and means all of them.",
+     "when": {
+      "stage": 7
+     },
+     "go": {
+      "sc": "town",
+      "poi": "lodge"
+     }
+    },
+    {
+     "id": "c1_decide",
+     "t": "Decide what to do with the win",
+     "hint": "A short scene, then a choice. Both sides cost something.",
+     "when": {
+      "dec": "c1"
+     }
+    }
+   ],
+   "done": {
+    "act": 2
+   },
+   "arriveShort": [
+    [
+     "Pip",
+     "Poker Town. The plaque's gone blank and the regulars have gone quiet."
+    ],
+    [
+     "Pop",
+     "Say hello first. Questions second."
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "The Boardwalk",
+   "town": "bay",
+   "scene": "bay",
+   "finale": 14,
+   "blurb": "Neon Bay's stalls and crews are being squeezed, and two people have very different ideas about what to do.",
+   "arrive": [
+    [
+     "Narrator",
+     "Neon Bay at dusk. The boardwalk is all neon and noodle steam, and every second stall has a new sign about rent."
+    ],
+    [
+     "Dennis",
+     "You must be the new face. Do sit. The stallholders have a problem, you see, and I have a solution. A small, elegant one. Money likes me, and I am happy to introduce it to them."
+    ],
+    [
+     "Wildman",
+     "Hey there, wildman! Don't listen to the fancy man. Nobody here has to go it alone. If we all call the same bet at once, nobody gets pushed out of the pot. Easy, wildman!"
+    ],
+    [
+     "Pop",
+     "They are both right about something. That is going to be annoying."
+    ],
+    [
+     "Pip",
+     "You get to back one of them. It is a real choice, not a test!"
+    ]
+   ],
+   "brief": [
+    "Neon Bay's boardwalk stalls and the dock crews are being squeezed on rent and shifts. Two people have a plan.",
+    "Dennis (smooth, wealthy, good at it) offers to sort it all out for them. Wildman (old, skinny, cheerful) says the stalls should stand together and call as one.",
+    "Pick a side below. Then win the Casino Circuit finale (stage 14). Whoever you back, a tempter takes an interest in you."
+   ],
+   "tasks": [
+    "c2_walk",
+    "c2_heard",
+    "c2_side"
+   ],
+   "piece": "f_bay",
+   "opens": "The Casino Circuit is done. Port Meridian's docks are next.",
+   "beats": [
+    {
+     "id": "c2_walk",
+     "t": "Walk the boardwalk",
+     "hint": "Neon Bay is the second town on the road south.",
+     "when": {
+      "visit": "bay"
+     },
+     "opt": true,
+     "go": {
+      "sc": "bay",
+      "poi": "diner"
+     }
+    },
+    {
+     "id": "c2_heard",
+     "t": "Hear Dennis and Wildman out",
+     "hint": "They each make their case when you arrive.",
+     "when": {
+      "flag": "c2_heard"
+     },
+     "opt": true,
+     "go": {
+      "sc": "bay",
+      "npc": "Wildman"
+     }
+    },
+    {
+     "id": "c2_side",
+     "t": "Pick whose side to back",
+     "hint": "Dennis or Wildman. Neither is the wrong one.",
+     "when": {
+      "side": 1
+     },
+     "opt": true,
+     "go": {
+      "sc": "bay",
+      "npc": "Wildman"
+     }
+    },
+    {
+     "id": "c2_finale",
+     "t": "Win the Casino Circuit finale: Gordo’s Big Tank",
+     "hint": "Stage 14. The big table at the end of the boardwalk.",
+     "when": {
+      "stage": 14
+     },
+     "go": {
+      "sc": "bay",
+      "poi": "cboard"
+     }
+    },
+    {
+     "id": "c2_decide",
+     "t": "Decide how to use the win",
+     "hint": "A short scene, then a choice. Both sides cost something.",
+     "when": {
+      "dec": "c2"
+     }
+    }
+   ],
+   "done": {
+    "act": 3
+   },
+   "arriveShort": [
+    [
+     "Pip",
+     "Neon Bay. Every stall has a new rent sign, and two people have two very different plans."
+    ],
+    [
+     "Pop",
+     "They are both right about something. That is going to be annoying."
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Short Shifts",
+   "town": "port",
+   "scene": "port",
+   "finale": 21,
+   "blurb": "Port Meridian's dock crew has had its pay cut and its shifts shortened, and nobody is saying who decided.",
+   "arrive": [
+    [
+     "Narrator",
+     "Port Meridian. Cranes stand with their arms folded and the quay bell is lying in a crate."
+    ],
+    [
+     "Pop",
+     "I know this quay. The crews used to sing on pay day. Listen. Nobody is singing."
+    ],
+    [
+     "Pip",
+     "Trent will know! He keeps the nets! If anybody knows why the pay got cut, it is somebody holding a net."
+    ],
+    [
+     "Pop",
+     "Go and ask. And do not take the first answer. The first answer is always the shortest one."
+    ]
+   ],
+   "brief": [
+    "Port Meridian's dock crew had its pay cut and its shifts shortened. Trent, who mends the nets, can tell you the rest.",
+    "The World Tour finale (stage 21) is a big-money table, bigger than anything on the docks.",
+    "After the win, you decide what the purse is for."
+   ],
+   "tasks": [
+    "c3_meet",
+    "c3_bell",
+    "c3_statue"
+   ],
+   "piece": "f_port",
+   "opens": "The World Tour is done. Carnival Row has lit its lamps.",
+   "beats": [
+    {
+     "id": "c3_meet",
+     "t": "Meet Trent at the quay",
+     "hint": "Tap Trent near the nets.",
+     "when": {
+      "friend": {
+       "Trent": 1
+      }
+     },
+     "opt": true,
+     "go": {
+      "sc": "port",
+      "npc": "Trent"
+     }
+    },
+    {
+     "id": "c3_bell",
+     "t": "Find the quay bell for Trent",
+     "hint": "He cannot mend a net without it.",
+     "when": {
+      "friend": {
+       "Trent": 2
+      }
+     },
+     "opt": true,
+     "go": {
+      "sc": "port",
+      "npc": "Trent"
+     }
+    },
+    {
+     "id": "c3_statue",
+     "t": "Walk the docks to Naite's statue",
+     "hint": "The statue stands where the cargo is weighed.",
+     "when": {
+      "pilg": "port"
+     },
+     "opt": true,
+     "go": {
+      "sc": "port",
+      "poi": "statue"
+     }
+    },
+    {
+     "id": "c3_finale",
+     "t": "Win the World Tour finale: The Grand Final",
+     "hint": "Stage 21. Everyone who is anyone is there.",
+     "when": {
+      "stage": 21
+     },
+     "go": {
+      "sc": "port",
+      "poi": "cboard"
+     }
+    },
+    {
+     "id": "c3_decide",
+     "t": "Decide what the purse is for",
+     "hint": "A short scene, then a choice. Both sides cost something.",
+     "when": {
+      "dec": "c3"
+     }
+    }
+   ],
+   "done": {
+    "act": 4
+   },
+   "arriveShort": [
+    [
+     "Pip",
+     "Port Meridian. The pay got cut and nobody will say who did it."
+    ],
+    [
+     "Pop",
+     "Ask Trent. And never take the first answer: it is always the shortest."
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "title": "The Co-op Wheel",
+   "town": "fair",
+   "scene": "fair",
+   "finale": 28,
+   "blurb": "Carnival Row's stalls run as a co-op, and a big operator has come with an offer to buy the whole thing.",
+   "arrive": [
+    [
+     "Narrator",
+     "Carnival Row. Every booth has a different colour, a different smell, and a different person asleep behind the counter."
+    ],
+    [
+     "Toosha",
+     "Welcome, welcome! Mind the bear. Well. The bear is missing. Mind the space where the bear was."
+    ],
+    [
+     "Marguerite Vale",
+     "I would not dream of taking your wheel from you. I would simply like to own the part that costs money and leave you the part that is fun. Generous, no? Think about it. I will wait. I am good at it."
+    ],
+    [
+     "Pip",
+     "The wheel is everybody's! Everybody staffs a stall, and everybody gets fed!"
+    ],
+    [
+     "Pop",
+     "And Marguerite is right that the wheel has a leaky roof. That is the sort of thing I would keep to myself, if I were a better person."
+    ]
+   ],
+   "brief": [
+    "Carnival Row's stalls run as a co-op: everyone staffs a booth and everyone eats. A big operator wants to buy the lot.",
+    "Marguerite Vale's offer is polite, generous on paper, and has no committee in it. Toosha would like you to meet the stalls first.",
+    "Win the Mixed Games finale (stage 28). Then decide whether the co-op stays together."
+   ],
+   "tasks": [
+    "c4_meet",
+    "c4_bear",
+    "c4_offer"
+   ],
+   "piece": "f_fair",
+   "opens": "The Mixed Games are done. Sovereign City is a long climb up, and the lift is running.",
+   "beats": [
+    {
+     "id": "c4_meet",
+     "t": "Meet Toosha at the ticket booth",
+     "hint": "She runs the top prize shelf.",
+     "when": {
+      "friend": {
+       "Toosha": 1
+      }
+     },
+     "opt": true,
+     "go": {
+      "sc": "fair",
+      "npc": "Toosha"
+     }
+    },
+    {
+     "id": "c4_bear",
+     "t": "Find Sir Reginald the bear",
+     "hint": "Toosha's top prize has wandered off.",
+     "when": {
+      "friend": {
+       "Toosha": 2
+      }
+     },
+     "opt": true,
+     "go": {
+      "sc": "fair",
+      "npc": "Toosha"
+     }
+    },
+    {
+     "id": "c4_offer",
+     "t": "Hear the operator's offer",
+     "hint": "It is delivered to you when you arrive.",
+     "when": {
+      "flag": "c4_offer"
+     },
+     "opt": true,
+     "go": {
+      "sc": "fair",
+      "poi": "wheel"
+     }
+    },
+    {
+     "id": "c4_finale",
+     "t": "Win the Mixed Games finale: The Mixed Games Final",
+     "hint": "Stage 28. Every game, one table.",
+     "when": {
+      "stage": 28
+     },
+     "go": {
+      "sc": "fair",
+      "poi": "cboard"
+     }
+    },
+    {
+     "id": "c4_decide",
+     "t": "Decide: keep the co-op, or sell",
+     "hint": "A short scene, then a choice. Both sides cost something.",
+     "when": {
+      "dec": "c4"
+     }
+    }
+   ],
+   "done": {
+    "act": 5
+   },
+   "arriveShort": [
+    [
+     "Pip",
+     "Carnival Row. A big operator wants to buy the whole co-op wheel."
+    ],
+    [
+     "Pop",
+     "The wheel does have a leaky roof. Keep that to yourself."
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "title": "The Skyline",
+   "town": "sov",
+   "scene": "sov",
+   "finale": 35,
+   "blurb": "Sovereign City: the top table, the last offers, the statue, and Ivey in the next chair.",
+   "arrive": [
+    [
+     "Narrator",
+     "Sovereign City does not whisper. It announces. Gold underfoot, glass overhead, and a lobby fern conspicuously missing."
+    ],
+    [
+     "Ivey",
+     "Look who made it up the lift. I have been sitting in this chair for an hour pretending I am not waiting. How are you? Do not answer, I am enjoying the suspense."
+    ],
+    [
+     "Pop",
+     "Everybody you have met on the way is up here. That is either a very good sign or a very bad one."
+    ],
+    [
+     "Pip",
+     "Both! I think both!"
+    ]
+   ],
+   "brief": [
+    "Sovereign City is the top table. Everybody you have met on the road is here, and so are the tempters' last offers.",
+    "Ivey sits one chair up from you. Beat him or do not; he shapes how the last question is worded, not how it ends.",
+    "Win the Main Event (the H.O.R.S.E. Final, stage 35). Then make the last decision, the one at the statue."
+   ],
+   "tasks": [
+    "c5_meet",
+    "c5_offers",
+    "c5_statue"
+   ],
+   "piece": "f_sov",
+   "opens": "That is the whole road. What is left is the ending.",
+   "beats": [
+    {
+     "id": "c5_meet",
+     "t": "Say hello to Jermimah at the lobby door",
+     "hint": "He is looking for his fern.",
+     "when": {
+      "friend": {
+       "Jermimah": 1
+      }
+     },
+     "opt": true,
+     "go": {
+      "sc": "sov",
+      "npc": "Jermimah"
+     }
+    },
+    {
+     "id": "c5_offers",
+     "t": "Hear the last offers",
+     "hint": "They are made when you arrive.",
+     "when": {
+      "flag": "c5_offers"
+     },
+     "opt": true,
+     "go": {
+      "sc": "sov",
+      "poi": "grand"
+     }
+    },
+    {
+     "id": "c5_statue",
+     "t": "Visit the statue",
+     "hint": "The Skyline statue keeps a piece of Naite's story.",
+     "when": {
+      "pilg": "sov"
+     },
+     "opt": true,
+     "go": {
+      "sc": "sov",
+      "poi": "statue"
+     }
+    },
+    {
+     "id": "c5_finale",
+     "t": "Win the Main Event: the H.O.R.S.E. Final",
+     "hint": "Stage 35. Five games. One champion.",
+     "when": {
+      "stage": 35
+     },
+     "go": {
+      "sc": "sov",
+      "poi": "arena"
+     }
+    },
+    {
+     "id": "c5_decide",
+     "t": "Make the last decision, at the statue",
+     "hint": "A short scene, then a choice. Both sides cost something.",
+     "when": {
+      "dec": "c5"
+     }
+    },
+    {
+     "id": "c5_end",
+     "t": "Take the final seat at the Skyline statue",
+     "hint": "Your five decisions shape what happens.",
+     "when": {
+      "ending": 1
+     },
+     "go": {
+      "sc": "sov",
+      "poi": "statue"
+     }
+    }
+   ],
+   "arriveShort": [
+    [
+     "Pip",
+     "Sovereign City. The top table, the last offers, and Ivey in the next chair."
+    ],
+    [
+     "Pop",
+     "Everyone you met on the way is up here. Good sign or bad, I cannot tell."
+    ]
+   ]
+  }
+ ]
+}

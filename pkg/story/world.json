@@ -1,0 +1,95 @@
+{
+ "note": "World state data (round 21, worldstate). Lazy-loaded by the game page (ct116). Edit freely; no code needs touching. rot.people holds one or two worn lines for the key people of a ROTTING town (anyone else draws from rot.default, picked by name so a person always says the same thing); runs holds the greetings that change with the run counter (run 2, run 3, run 4 and up); offers are the returning tempter's better deal in a town that is still alive on a later run, and revive is the line added to the shared option in a town that has rotted. Everything is R-rated fiction, funny-warm, never preachy.",
+ "tempters": {"gilded": "Marguerite", "iron": "Edda"},
+ "rot": {
+  "default": [
+   "Used to be a crowd here. Somebody was in charge of that.",
+   "Nothing to see. I've checked. Twice.",
+   "Mm. Hm. Yes. Mm.",
+   "I had a thing I was going to say. It went.",
+   "Quiet today. Quiet yesterday. Quiet.",
+   "Do you hear music? No. Nobody does.",
+   "Lights are off. Always off. It's fine.",
+   "I think I'm waiting for somebody. Not you."
+  ],
+  "people": {
+   "Roy": ["Kettle's cold, love. Been cold a while.", "Sit down. There's... there was room."],
+   "Sady": ["Dad's corner is a car park now. Isn't that funny. Isn't that fucking funny."],
+   "Ronnie": ["I'd tell a joke but the punchline left town."],
+   "Val": ["Wildman used to bring me a sandwich. I don't know why I remember that."],
+   "Liz": ["Dennis said it would pay off. It's paying off. Somebody's paid."],
+   "Tori": ["I keep dealing. No one comes. The cards are very patient."],
+   "Butch": ["Chip on the floor. Another one. Left them there. Nobody's hungry."],
+   "Dennis": ["Everything is exactly as efficient as I promised."],
+   "Wildman": ["If we all call together... who's we, again?"],
+   "Pat": ["The boardwalk is quiet. I used to hate the noise."],
+   "Nick": ["Last sign flickered out Tuesday. I clapped. Alone."],
+   "Gordo": ["Shift's over. Shift's always over. They shrank it."],
+   "Trent": ["Man is condemned to be free. Also to be bored. Mostly bored."],
+   "Dirt": ["The crane's stuck. Like me. We've bonded."],
+   "Tina": ["Pay's the same as yesterday. Which is nothing. Consistent, at least."],
+   "Lisa": ["Coffee's gone cold and so have we."],
+   "Ship it Steve": ["Ship it. ...Ship what? Where?"],
+   "Bingo": ["B... nine. N... nothing. G... nothing."],
+   "JB": ["The wheel stopped mid-turn. I said hold on. It did."],
+   "Bomber": ["Barker's voice is gone. Barely a whisper. Step right up, I guess."],
+   "Toosha": ["Nobody's buying tickets. I keep selling them anyway."],
+   "Jermimah": ["Nice view. Nobody left to look at it."],
+   "Penny": ["We have everything. It is so very quiet."],
+   "Sparks": ["I've been trying to get a laugh out of the room since Friday."],
+   "Theresa": ["Sparks is stuck on a joke. I let him."],
+   "Vance": ["Old money, new money, no money. Same silence."],
+   "Jerri": ["I used to want to win. What was it for?"]
+  }
+ },
+ "runs": {
+  "2": [
+   "Back so soon?",
+   "Oh good, you're back. I only just stopped talking about you.",
+   "Back so soon? The chairs are still warm.",
+   "Look who's back. Again. The sequel is always worse, you know.",
+   "You've got the walk of someone who's done this before. Bad news: so have I.",
+   "Back? Already? I haven't even had time to gossip properly."
+  ],
+  "3": [
+   "You again?",
+   "You again. Do you have a home?",
+   "Third time. I'm starting to think you like us.",
+   "You again? Sit. I'll tell the others you're back. They'll groan, but warmly.",
+   "Same face, new chips. I'm telling nobody. Everybody knows.",
+   "Ah, you again. The universe has a type, and it's you."
+  ],
+  "4": [
+   "We should get you a chair with your name on it.",
+   "A chair with your name on it. A tiny plaque. Tasteful.",
+   "At this point you're furniture. Welcome. Sit.",
+   "I've stopped counting your runs. Everyone else hasn't. They have a pool.",
+   "You again. We've named the draught from the door after you.",
+   "Back again. I'll put the kettle on. And a bet on how this one ends."
+  ]
+ },
+ "offers": {
+  "1": {"g": ["Marguerite is back at the diner window. “Last time I was careless. I'm not careless now.”", "Take Marguerite's better offer", "Last time she was careless. This time the private table pays twice and the diner keeps the lights on, for now."], "i": ["Edda is back at the diner window. “Last time I was soft on you.”", "Take Edda's better offer", "A cleaner, quieter corner for the regulars. The old ways, finally enforced."]},
+  "2": {"g": ["Marguerite is back, and she brought a bigger envelope. “I was greedy last time. Not today.”", "Take Marguerite's better offer", "A bigger cut, a bigger sign, a boardwalk nobody else gets near. It looks wonderful from here."], "i": ["Edda is back on the boardwalk. “Let me make it simple this time.”", "Take Edda's better offer", "A gate, a fee and a nice clean line. The stalls would be safe. Mostly from each other."]},
+  "3": {"g": ["Marguerite is back at the docks, heels clicking. “Last time I was careless. Let's not be.”", "Take Marguerite's better offer", "Keep the whole purse and a little extra on top. Nobody will mind. Nobody will see."], "i": ["Edda is back at the docks. “The crew needs a firmer hand than yours.”", "Take Edda's better offer", "A tidy rota, a clipboard and the whole purse safe in the office. The cranes would run on time. For a while."]},
+  "4": {"g": ["Marguerite is back between the stalls. “They said no last time. I asked a different way.”", "Take Marguerite's better offer", "Sell your share of the future and take the money today, with a better number than before."], "i": ["Edda is back on the Row. “Wheels, ribbons, noise. Let's calm it down.”", "Take Edda's better offer", "A fenced fair, a short list of approved stalls and absolute order. Quiet as a church. Cold as one."]},
+  "5": {"g": ["Marguerite is back at the statue, a hand on the plaque. “You've won it all before. Why share?”", "Take Marguerite's better offer", "Keep your biggest win. This time the table is yours alone and the skyline stays lit. You'd bet on that, wouldn't you?"], "i": ["Edda is back at the statue, polishing the gate key. “Isn't it nicer when it's quiet?”", "Take Edda's better offer", "Lock the gate, keep the win, keep the peace. It's very orderly in the dark."]}
+ },
+ "revive": {
+  "town": "Poker Town is dark right now. Sharing the table could bring the lights back.",
+  "bay": "Neon Bay has gone grey. Sharing the table could bring the neon back.",
+  "port": "Port Meridian's cranes are stuck. Sharing the table could get them moving.",
+  "fair": "Carnival Row stands still. Sharing the table could get the wheel turning.",
+  "sov": "Sovereign City is dim. Sharing the table could relight the skyline."
+ },
+ "ripple": "Your choice carries back down the road. {town} is coming back to life.",
+ "newrun": {
+  "title": "Another run?",
+  "text": "The towns stay exactly as you left them, lit or dark. Your outfits, XP and friendships come with you. The campaign, the decisions and the chapter tasks start over. Rotting towns can be brought back. Thriving ones can be talked into trouble. You can do this as many times as you like.",
+  "go": "Start run {n}",
+  "later": "Not yet",
+  "row": "Run {n} awaits",
+  "sub": "The world stays as you left it. Everything else starts again.",
+  "began": "Run {n} begins."
+ }
+}

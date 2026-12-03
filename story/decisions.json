@@ -1,0 +1,618 @@
+{
+ "version": 1,
+ "note": "Five decisions, one per chapter, each with a shared-table option and a tempter's shortcut. Characters argue, the narrator does not. Costs are shown by the town, never told.",
+ "solFloor": -50,
+ "ending": {
+  "weights": [
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "tie": "last",
+  "solWeight": 0.5,
+  "solCap": 10
+ },
+ "tempters": {
+  "dennis": "gilded",
+  "wildman": "iron"
+ },
+ "decisions": [
+  {
+   "id": "c1",
+   "chapter": 1,
+   "title": "Raymond's Corner",
+   "weight": 3,
+   "scene": [
+    [
+     "Narrator",
+     "Raymond pushes his last chips across, tips an imaginary hat, and goes to see about his coffee. The Corner table is yours. For the first time in a long while it is also the loudest table in town."
+    ],
+    [
+     "Sady",
+     "Don't get a big head. I want to tell you something, and I want you to hear it as a fact and not as a favour. The back room is three months behind on its rent. Roy's diner has been dark since the knitting went wrong. If the landlord's lawyer comes on Friday, this table is a car park."
+    ],
+    [
+     "Dennis",
+     "A word, protégé, while the sentiment is warm. A friend of mine keeps a private table upstairs. Real stakes, real company. They would like to meet the person who just beat Raymond, and they pay for the privilege. Come and sit with people who can afford you."
+    ],
+    [
+     "Roy",
+     "Oh, I don't need anything, love. I just miss the sound of the kettle."
+    ]
+   ],
+   "pip": "A pound is just a hat that everybody puts a coin in! You could start one right here. With your winnings. I mean your progress. The hat takes progress, which is a very good deal and I will not hear otherwise.",
+   "pop": "The upstairs table pays better. I will say that out loud so you cannot say I hid it. I will also say that I have sat at that table. It is warm up there. Nobody notices who is not in the room.",
+   "share": {
+    "label": "Start the first Pound",
+    "sub": "Give up to 40 XP of your progress to the Pound. The Corner stays open.",
+    "give": 40,
+    "xp": 15,
+    "sol": 3,
+    "flag": "c1_share",
+    "result": [
+     [
+      "Sady",
+      "Hm. Forty is a lot. Fine. I will put the rent in the hat first so you do not feel silly."
+     ],
+     [
+      "Roy",
+      "The kettle is on, love. Come back at four."
+     ]
+    ],
+    "pip": "A hat on a barrel! That is exactly how it started!",
+    "pop": "Forty. Do not look at me like that, I will put in two.",
+    "piece": "A few words come back on the plaque, as if someone breathed on cold glass: HE PUT THE FIRST COIN IN THE HAT.",
+    "town": "The diner's lights come on. The Corner table has an extra chair."
+   },
+   "short": {
+    "label": "Take the private table",
+    "sub": "A better-paying seat upstairs. +100 XP now. The Corner is on its own.",
+    "xp": 100,
+    "sol": -3,
+    "flag": "c1_short",
+    "result": [
+     [
+      "Dennis",
+      "Splendid. I do enjoy it when a person sees the shape of things. Mind the stairs, they are carpeted, which is how you know."
+     ],
+     [
+      "Sady",
+      "I did not say anything. Look at me not saying anything."
+     ]
+    ],
+    "pip": "Oh. It is a really nice room. It is just very quiet.",
+    "pop": "Nobody blames you for the stairs. They are carpeted.",
+    "piece": "The plaque shows three words, carved deep and hard to read at an angle: HE TOOK THE ROOM. The rest is still blank.",
+    "town": "The diner stays dark. There is a rope across the Corner table and a sign that says reserved."
+   }
+  },
+  {
+   "id": "c2",
+   "chapter": 2,
+   "title": "The Boardwalk Pact",
+   "weight": 3,
+   "scene": [
+    [
+     "Narrator",
+     "The Casino Circuit ends with the Gordo’s Big Tank, and the Gordo’s Big Tank ends with you holding the pot. Out on the boardwalk, the stallholders have stopped pretending to sell noodles and are watching your table through the glass."
+    ],
+    [
+     "Nick",
+     "I am not asking you to fix anything. I am telling you where the night crew sits, in case you wanted to know. Third bench from the pier. We have not had a proper meal there since the rents went up."
+    ]
+   ],
+   "pip": "Your win is the biggest thing on the boardwalk right now! Everyone is looking at it! No pressure!",
+   "pop": "Back your side properly, or take the shortcut. There is a very good reason for each. That is what makes it a choice and not a quiz.",
+   "bySide": {
+    "dennis": {
+     "scene": [
+      [
+       "Dennis",
+       "My plan is simple. The stalls keep their pitches, they pay the new rent, and I put my own money into a pot that smooths out the bad weeks. They hand me a share of each. A quiet little arrangement. Do put your winnings behind it. I will do the arithmetic, you do the nodding."
+      ]
+     ],
+     "share": {
+      "label": "Back Dennis's plan, with the books open",
+      "sub": "Your win backs his plan, and every stall gets a seat and a copy of the deal. 30 XP into the Pound.",
+      "result": [
+       [
+        "Dennis",
+        "Open books. How very unfashionable. Fine. I will have my accountant bring a larger chair."
+       ],
+       [
+        "Nick",
+        "He is signing it where everyone can see. I have waited a long time to see a rich man do that."
+       ]
+      ],
+      "piece": "Naite on the boardwalk, organizing the crews: a ledger left open on a barrel for anybody to read, and the first strike won by refusing to deal until it was."
+     }
+    },
+    "wildman": {
+     "scene": [
+      [
+       "Wildman",
+       "My plan is the stalls call together, wildman! Nobody raises the rent, nobody raises their prices, everybody calls the same bet. If we all hold, nobody has to go all in alone. Put your win behind a little strike fund and the crews will back it. Easy!"
+      ]
+     ],
+     "share": {
+      "label": "Back Wildman's call, as a pooled fund",
+      "sub": "Your win seeds a strike fund the crews run together. 30 XP into the Pound.",
+      "result": [
+       [
+        "Wildman",
+        "Wildman! Look at that, we are doing a thing! Together! I did not even raise!"
+       ],
+       [
+        "Nick",
+        "The night crew voted. Unanimous. I did not think I would live to see that."
+       ]
+      ],
+      "piece": "Naite on the boardwalk, organizing the crews: a fund on a barrel and a vote nobody would break. The first strike was won by refusing to deal, all of them at once."
+     }
+    }
+   },
+   "byTempter": {
+    "gilded": {
+     "scene": [
+      [
+       "Marguerite Vale",
+       "A friend of Dennis's is a friend of mine. I would like to buy the boardwalk leases, all of them, at today's squeezed prices, and put your name on the deed. You would be the landlord. You are a fair person. You would set fair rents. I would never ask you to be anything else. I would only own a small piece of the fair person."
+      ]
+     ],
+     "short": {
+      "label": "Take the Gilded lease",
+      "sub": "Own the boardwalk leases, a landlord's cut. +120 XP. The stalls pay you.",
+      "xp": 120,
+      "sol": -3,
+      "result": [
+       [
+        "Marguerite Vale",
+        "Wonderful. I always say the nicest rent is the one you can forgive. You will be forgiving a great deal of it, I expect."
+       ],
+       [
+        "Nick",
+        "I have been called many things. Tenant is the first one I did not like."
+       ]
+      ],
+      "piece": "Naite on the boardwalk: a note in a different hand on the plaque, 'He asked who held the lease.' The strike story is there but the middle is smudged.",
+      "town": "The boardwalk lights turn gold. Three stalls are boarded up, and a new one sells identical gold-wrapped noodles."
+     }
+    },
+    "iron": {
+     "scene": [
+      [
+       "Brannock Hale",
+       "The Order does not take from anyone. We keep. A pure boardwalk, with the old families' stalls, tidy and safe, no odd little crews coming and going at night. We would put your name on the charter. You would never need to explain the neighbourhood again."
+      ]
+     ],
+     "short": {
+      "label": "Sign the Iron Charter",
+      "sub": "Only the old families keep their stalls. A tidy, safe boardwalk. +120 XP.",
+      "xp": 120,
+      "sol": -3,
+      "result": [
+       [
+        "Brannock Hale",
+        "A sound choice. We remember who helps. We are very good at remembering."
+       ],
+       [
+        "Nick",
+        "The night crew's bench is gone. They say it was in the way of the view."
+       ]
+      ],
+      "piece": "Naite on the boardwalk: the plaque names the strike but not the crews. 'He asked them to stay.' A different hand has scratched out who 'them' was.",
+      "town": "The boardwalk is clean and very quiet. The night crew's bench is gone, and there are no new faces at the noodle stall."
+     }
+    }
+   },
+   "share": {
+    "give": 30,
+    "xp": 15,
+    "sol": 3,
+    "flag": "c2_share",
+    "pip": "Everyone is at the table. I counted. It is all of them!",
+    "pop": "A decent day's work. I will deny saying that.",
+    "town": "The night crew's bench has a hot meal on it. There is a hand-painted sign: THE CALL IS ON.",
+    "label": "Back your side openly",
+    "sub": "30 XP into the Pound.",
+    "result": [],
+    "piece": ""
+   },
+   "short": {
+    "pip": "It is a very shiny deal. I just wish we had talked to Nick first.",
+    "pop": "I know why you did it. I would have been tempted. I was, I just have worse knees.",
+    "result": [],
+    "piece": "",
+    "town": "",
+    "label": "short"
+   }
+  },
+  {
+   "id": "c3",
+   "chapter": 3,
+   "title": "The Purse",
+   "weight": 3,
+   "scene": [
+    [
+     "Narrator",
+     "The Grand Final ends with the purse on the felt, a stack of crisp rolled notes tied with a quay-yard ribbon. It is the biggest thing anybody in Port Meridian has seen since the cranes went up."
+    ],
+    [
+     "Trent",
+     "I do not need it. I would rather say that out loud. We need a week's pay and the right to say who decides shifts. If you want to give a share, we will count it in front of you. The crews like to count."
+    ],
+    [
+     "Pop",
+     "They cut the shifts and the pay because the dockmaster's books say there is not enough to go round. The books were written by a man who has never counted a net."
+    ]
+   ],
+   "pip": "The hat on the barrel! You could put the hat on the barrel!",
+   "pop": "Nobody thinks less of you if you keep it. Everybody will notice. Those are two different things.",
+   "share": {
+    "label": "Split the purse with the crew",
+    "sub": "Half your purse goes into a shared pay pot the crew counts in the open. 40 XP into the Pound.",
+    "give": 40,
+    "xp": 15,
+    "sol": 3,
+    "flag": "c3_share",
+    "result": [
+     [
+      "Trent",
+      "Count it with me, then. We always count it with the one who gave it. That is how it stays a gift and does not become a favour."
+     ],
+     [
+      "Narrator",
+      "The notes go into a chest on the quay, and every crew member puts a hand on the lid."
+     ]
+    ],
+    "pip": "A hat on a barrel. It is the same hat!",
+    "pop": "Forty is a lot. I did not know I had it in me to be moved by arithmetic.",
+    "piece": "The dockhand splitting a week's pay: Naite on the quay with a cap on a barrel, and a note on the plaque that the first pound was exactly that, a hat.",
+    "town": "The cranes are working a full shift. Someone has hung a bell on the barrel, and the crews sing at the changeover."
+   },
+   "short": {
+    "pip": "It is such a lot of money. It is a lot of money for one person.",
+    "pop": "Hm. The cranes are quiet. Somebody should say it.",
+    "xp": 130,
+    "sol": -3,
+    "label": "Keep the purse",
+    "sub": "Keep it all. +130 XP. The dockmaster's schedule stands.",
+    "result": [
+     [
+      "Trent",
+      "No hard feelings. I will tell the others you won it fair, because you did. I will tell them the rest later."
+     ]
+    ],
+    "piece": "The dockhand splitting a week's pay, but the plaque has been scratched where the hat goes. 'It was something on a barrel.'",
+    "town": "Half the cranes are idle. The bell on the quay is still in its crate."
+   },
+   "byTempter": {
+    "gilded": {
+     "scene": [
+      [
+       "Marguerite Vale",
+       "The dockmaster is a dear man, and wholly out of his depth. I could put you in his office. A managerial seat, a share of the efficiency. You would say who works and who rests, and you would never raise your voice. People love a fair boss. People always say 'fair' about a boss they have never seen make a bad call."
+      ]
+     ],
+     "short": {
+      "label": "Take the dockmaster's chair",
+      "sub": "You decide shifts and keep the purse. +140 XP. Efficiency, with your name on it.",
+      "xp": 140,
+      "sol": -3,
+      "result": [
+       [
+        "Marguerite Vale",
+        "Welcome to the part of the quay with the nice windows. The cranes look smaller from here. That is how you know it is working."
+       ],
+       [
+        "Trent",
+        "I will tell the crew you are in the office. I will not tell them what the office said."
+       ]
+      ],
+      "piece": "The dockhand splitting a week's pay: the plaque shows a cap and a barrel, but a gold-leaf line has been pressed over the next sentence. 'Efficiency.'",
+      "town": "The cranes run on a gold schedule, five minutes shorter each shift. A new office window has a view of the quay."
+     }
+    },
+    "iron": {
+     "scene": [
+      [
+       "Edda Strand",
+       "The Order keeps a register of dock hands. Registered, vouched for, trained in the old way. We would put you on the board. You keep the purse. We keep the register. The cranes will run, and the crowd will never change. It is peaceful, you will find."
+      ]
+     ],
+     "short": {
+      "label": "Join the Order's dock board",
+      "sub": "Registered crew only, and you keep the purse. +140 XP.",
+      "xp": 140,
+      "sol": -3,
+      "result": [
+       [
+        "Edda Strand",
+        "You will find the quay quieter. That is not a threat. That is a description."
+       ],
+       [
+        "Trent",
+        "I was not on the register. I am sorry. I did not realise I needed to be."
+       ]
+      ],
+      "piece": "The dockhand splitting a week's pay: the plaque is neat, and every second name has been left off the roll. 'He knew his hands. Mostly.'",
+      "town": "The quay is tidy and half empty. A register board by the gate lists names, and Trent's is not on it."
+     }
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "chapter": 4,
+   "title": "The Wheel",
+   "weight": 3,
+   "scene": [
+    [
+     "Narrator",
+     "The Mixed Games Final ends the way Mixed Games always end: nobody remembers what the last hand was, only who left with the chips. You do. Out in the Row, the big wheel is turning slowly, with no one in the cars."
+    ],
+    [
+     "Toosha",
+     "Marguerite asked if she could buy the wheel. I said she would have to ask the stalls. She said, how many stalls. I said, all of them. She went very quiet and then very polite."
+    ],
+    [
+     "Pop",
+     "Everybody here staffs a stall. Everybody eats. It is not efficient. I like it more every time I look at it."
+    ]
+   ],
+   "pip": "A co-op wheel! Everybody staffs a stall and everybody eats! I cannot say how much I love that sentence!",
+   "pop": "Your share is the one that tips it. That is not flattery. It is arithmetic. Pip has done the sums, ask her.",
+   "share": {
+    "label": "Keep the co-op together",
+    "sub": "Put your share into the wheel's shared pot, voted on by every stall. 40 XP into the Pound.",
+    "give": 40,
+    "xp": 15,
+    "sol": 3,
+    "flag": "c4_share",
+    "result": [
+     [
+      "Toosha",
+      "Every stall has a vote and a roof. The roof is leaking. We voted on the roof. The roof won."
+     ],
+     [
+      "Narrator",
+      "By evening the wheel is turning, every car lit, and someone has found Sir Reginald asleep in the ticket booth."
+     ]
+    ],
+    "pip": "Everyone staffed a stall! Everyone ate! It is all of the above!",
+    "pop": "I will fix the roof. I am old, not dead.",
+    "piece": "The co-op wheel where everyone staffed a stall and everyone ate: the plaque shows a ring of names, with room at the bottom for more.",
+    "town": "The big wheel runs every evening, every car lit. Every stall has a new painted sign with a different handwriting."
+   },
+   "short": {
+    "pip": "The wheel is still turning. It just feels like it is turning for somebody else.",
+    "pop": "Sold. There. I said it. Do not make me say it twice.",
+    "xp": 140,
+    "sol": -3,
+    "label": "Sell your share",
+    "sub": "Sell your share of the wheel's future. +140 XP. A clean cheque, and the stalls vote without you.",
+    "result": [
+     [
+      "Toosha",
+      "I understand. I do not like it, but I understand. Sir Reginald is still on the shelf if you ever want to see him."
+     ]
+    ],
+    "piece": "The co-op wheel: a faint outline of a ring of names, with a clean stripe through the middle where one name was rubbed out.",
+    "town": "The wheel runs, but half the cars are dark. A new sign on the ticket booth says PREMIUM RIDES."
+   },
+   "byTempter": {
+    "gilded": {
+     "scene": [
+      [
+       "Marguerite Vale",
+       "Here is my offer, and I will say it plainly because you are a person who likes plain things. I buy the wheel and the roof. The stalls keep their booths, at a rent they can afford. You keep the best seat in the house, and a share of every ticket. I would call that a partnership. I would call it a lovely one."
+      ]
+     ],
+     "short": {
+      "label": "Sell your share to Marguerite",
+      "sub": "A cheque and the best seat in the house. +150 XP. The wheel gets a new owner.",
+      "xp": 150,
+      "sol": -3,
+      "result": [
+       [
+        "Marguerite Vale",
+        "Wonderful. A partnership! Please, do not look so grave. You will find I am a very easy person to sell to."
+       ],
+       [
+        "Toosha",
+        "The roof will be fixed. I want that on record. It will be fixed by someone who does not have to climb it."
+       ]
+      ],
+      "piece": "The co-op wheel: the plaque shows the ring of names, but at the bottom there is a small gold stamp where the empty chair used to be.",
+      "town": "The wheel has a gold rim and a ticket price. Some of the stalls have a new chain across the front."
+     }
+    },
+    "iron": {
+     "scene": [
+      [
+       "Edda Strand",
+       "The Order would like to preserve the wheel. A heritage site. Fixed stalls, fixed owners, a plaque that says what it is. No new booths and no new faces on a whim. We will keep it exactly as it is. That is the whole offer. I think you will find it restful."
+      ]
+     ],
+     "short": {
+      "label": "Hand the wheel to the Order",
+      "sub": "The wheel becomes a heritage site, fixed forever. +150 XP.",
+      "xp": 150,
+      "sol": -3,
+      "result": [
+       [
+        "Edda Strand",
+        "It will be the same every year. You will always know where everything is. That is the gift."
+       ],
+       [
+        "Toosha",
+        "They are going to measure the bear. I am not joking. They have a tape."
+       ]
+      ],
+      "piece": "The co-op wheel: the plaque is complete, every name is in, and nobody can add one. 'Preserved.' The empty chair has been bolted down.",
+      "town": "The wheel is spotless and exactly as it was. No new stalls open, and the bear has a little roped-off stage."
+     }
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "chapter": 5,
+   "title": "The Statue",
+   "weight": 3,
+   "scene": [
+    [
+     "Narrator",
+     "The Main Event ends with silence, then a lot of noise, then the lift. At the top of Sovereign City, the statue of Naite stands with its back to the skyline, looking down at the people. You are carrying the biggest win of the whole road."
+    ],
+    [
+     "Ivey",
+     "I would say well done. I am saying it. Do not make me say it twice. So. The biggest purse in the world is in your hands, and I am standing here instead of arguing, which should tell you something about how I feel."
+    ],
+    [
+     "Jermimah",
+     "The top table is a very long table, Miss. It has only ever had one rule. It seats as many as the chairs allow. I am sorry. I did not make that rule. I only hold the door."
+    ]
+   ],
+   "pip": "This is the whole road in one question. I am scared, and I think I am happy.",
+   "pop": "Spend it on the table, or keep it. Nobody has ever had to decide this with the statue looking. Nobody I know of.",
+   "share": {
+    "label": "Put it on the table",
+    "sub": "Your biggest win goes onto the long table, for everyone who sits at it. 60 XP into the Pound.",
+    "give": 60,
+    "xp": 20,
+    "sol": 4,
+    "flag": "c5_share",
+    "result": [
+     [
+      "Ivey",
+      "Oh, you absolute fool. I have never been so impressed. Pull up a chair, I am going to tell the worst joke of my career."
+     ],
+     [
+      "Jermimah",
+      "A chair has been added to the table. I put it in myself."
+     ]
+    ],
+    "pip": "A long table! With an empty chair for whoever comes next!",
+    "pop": "I will say it plainly. I am proud of you. Do not make it weird.",
+    "piece": "The twist: Naite did not cheat, and was not a genius. Naite read the table, and the table included everyone sitting at it. The plaque has room for one more name.",
+    "town": "The skyline's lights come on, one window at a time. The statue's base is covered in hand-written names."
+   },
+   "short": {
+    "pip": "You can still change your mind. I do not mean that in a nice way. I mean you actually can.",
+    "pop": "Hm. Well. I will not say it.",
+    "xp": 160,
+    "sol": -4,
+    "label": "Keep it",
+    "sub": "Keep the biggest win. +160 XP. The table stays as small as it is.",
+    "result": [
+     [
+      "Ivey",
+      "I am sorry. I thought you would. I was going to say something clever about it, and it turns out I do not have one."
+     ]
+    ],
+    "piece": "The twist: Naite did not cheat, and was not a genius. Naite read the table. The plaque stops there. Whatever came after is a clean, empty stone.",
+    "town": "The skyline is dark in places. The statue stands alone, with an empty plinth to one side."
+   },
+   "byTempter": {
+    "gilded": {
+     "scene": [
+      [
+       "Marguerite Vale",
+       "Here is the last of it. Keep every chip. Own the top table outright, the room and the chair and the view. I will arrange the paperwork this evening. You would never need to share a chair with anybody who has not earned it. I am not trying to make you lonely. I am trying to make you free."
+      ]
+     ],
+     "short": {
+      "label": "Own the top table",
+      "sub": "Keep it all and own the room. +160 XP. A very big chair, for one.",
+      "xp": 160,
+      "sol": -4,
+      "result": [
+       [
+        "Marguerite Vale",
+        "Free. That is the word. I am so glad it is the one you chose."
+       ],
+       [
+        "Jermimah",
+        "I will hold the door. It is easy to hold. Nobody is using it."
+       ]
+      ],
+      "town": "The skyline glitters, gold and empty. The statue stands alone, and a single chair sits at the long table."
+     }
+    },
+    "iron": {
+     "scene": [
+      [
+       "Edda Strand",
+       "The Order's last offer is the simplest. Keep it. Close the doors. A table that is only ever full of the right people is a table that never has a bad night. You would be safe. It would be very quiet, and very true to the way things were."
+      ]
+     ],
+     "short": {
+      "label": "Close the doors",
+      "sub": "Keep it all and keep the table pure. +160 XP. Safe, and very quiet.",
+      "xp": 160,
+      "sol": -4,
+      "result": [
+       [
+        "Edda Strand",
+        "Safe. I knew you were sensible. You will not hear a harsh word again."
+       ],
+       [
+        "Jermimah",
+        "I will lock it. I am sorry. I should say it is easy."
+       ]
+      ],
+      "town": "The skyline is tidy and still. The statue stands behind a locked gate, and the long table has fewer chairs than it did."
+     }
+    }
+   }
+  }
+ ],
+ "invites": {
+  "intro": "✉ An invitation",
+  "lines": [
+   [
+    "{boss} sends word from the next table: \"{name} is set. Seat's yours whenever you want it.\"",
+    "{name}"
+   ],
+   [
+    "A note arrives, folded twice: \"{boss} says you have earned a seat at {name}. Do bring your own pen.\"",
+    "{name}"
+   ],
+   [
+    "{boss} catches you at the door: \"You played that last one well. {name}, whenever you are ready.\"",
+    "{name}"
+   ],
+   [
+    "Pip bursts in waving an envelope. \"{boss} wants you at {name}! I was not supposed to open it!\"",
+    "{name}"
+   ],
+   [
+    "Pop slides a card across the bar. \"{boss}, {name}. Wear the good jacket. Or the one you have.\"",
+    "{name}"
+   ],
+   [
+    "A dealer leans over: \"{boss} asked me to ask you. {name}. No pressure.\"",
+    "{name}"
+   ]
+  ]
+ },
+ "sides": {
+  "dennis": {
+   "n": "Dennis",
+   "e": "🤵",
+   "tag": "Dennis's protégé",
+   "pitch": "The whisperer. \"Never raise the table; nudge it.\"",
+   "tempter": "The Gilded Hand finds you."
+  },
+  "wildman": {
+   "n": "Wildman",
+   "e": "👴",
+   "tag": "Wildman's partner",
+   "pitch": "The caller. \"If we all call together, nobody goes broke alone, wildman!\"",
+   "tempter": "The Iron Order finds you."
+  }
+ }
+}

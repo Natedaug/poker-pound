@@ -1,0 +1,430 @@
+{
+ "menu 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "settings 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "welcome 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "signin 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "lb 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "lbbots 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "lbfeed 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "profile 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "bot 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "recap 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "broke 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "table 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [
+   "small[BANKROLL] 9.5"
+  ],
+  "hs": false
+ },
+ "tut 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [
+   "small[BANKROLL] 9.5",
+   "u[D] 9"
+  ],
+  "hs": false
+ },
+ "town 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "arcade 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "foos 320x568 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "menu 390x844 big=0": {
+  "ov": [],
+  "small": [
+   "button[Play] 64x32",
+   "button[Locked] 68x32"
+  ],
+  "tiny": [
+   "span[Home Games] 8.5",
+   "span[Casino Circuit] 8.5",
+   "span[World Tour] 8.5",
+   "span[Mixed Games] 8.5",
+   "span[Stud & H.O.R.S.E.] 8.5"
+  ],
+  "hs": false
+ },
+ "settings 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "welcome 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "signin 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "lb 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "lbbots 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "lbfeed 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "profile 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "bot 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "recap 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "broke 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "table 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [
+   "small[BANKROLL] 9.5"
+  ],
+  "hs": false
+ },
+ "tut 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [
+   "small[BANKROLL] 9.5",
+   "u[D] 9",
+   "b[10] 10",
+   "b[20] 10"
+  ],
+  "hs": false
+ },
+ "town 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "arcade 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "foos 390x844 big=0": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "menu 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "settings 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "welcome 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "signin 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "lb 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "lbbots 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "lbfeed 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "profile 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "bot 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "recap 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "broke 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "table 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [
+   "small[BANKROLL] 9.5"
+  ],
+  "hs": false
+ },
+ "tut 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [
+   "small[BANKROLL] 9.5",
+   "u[D] 9"
+  ],
+  "hs": false
+ },
+ "town 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "arcade 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "foos 320x568 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "menu 390x844 big=1": {
+  "ov": [],
+  "small": [
+   "button[Play] 64x32",
+   "button[Locked] 68x32"
+  ],
+  "tiny": [
+   "span[Home Games] 8.5",
+   "span[Casino Circuit] 8.5",
+   "span[World Tour] 8.5",
+   "span[Mixed Games] 8.5",
+   "span[Stud & H.O.R.S.E.] 8.5"
+  ],
+  "hs": false
+ },
+ "settings 390x844 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "welcome 390x844 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "signin 390x844 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "lb 390x844 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "lbbots 390x844 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "lbfeed 390x844 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "profile 390x844 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "bot 390x844 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "recap 390x844 big=1": {
+  "ov": [],
+  "small": [
+   "button[Locked] 68x32"
+  ],
+  "tiny": [],
+  "hs": false
+ },
+ "broke 390x844 big=1": {
+  "ov": [],
+  "small": [
+   "button[Locked] 68x32"
+  ],
+  "tiny": [],
+  "hs": false
+ },
+ "table 390x844 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [
+   "small[BANKROLL] 9.5"
+  ],
+  "hs": false
+ },
+ "tut 390x844 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [
+   "small[BANKROLL] 9.5",
+   "u[D] 9"
+  ],
+  "hs": false
+ },
+ "town 390x844 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "arcade 390x844 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ },
+ "foos 390x844 big=1": {
+  "ov": [],
+  "small": [],
+  "tiny": [],
+  "hs": false
+ }
+}

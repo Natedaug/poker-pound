@@ -1,0 +1,23 @@
+{
+ "jetLaps": 3,
+ "golfPar": 29,
+ "golfHoles": 9,
+ "secretsPerTown": 5,
+ "maxSeats": 10,
+ "airChipXp": 10,
+ "firstLapXp": 100,
+ "dailyLapXp": 20,
+ "fastBonusXp": 25,
+ "secretXp": 15,
+ "secretAllXp": 60,
+ "towns": [
+  "town",
+  "port",
+  "fair",
+  "bay",
+  "shack",
+  "sov"
+ ],
+ "shuffleFrames": 3,
+ "shufflePucks": 4
+}

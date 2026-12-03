@@ -1,0 +1,415 @@
+{
+ "version": 1,
+ "note": "Exactly two endings, A and B. Solidarity weights the final choice; the outcome is binary. Beats may carry optional 'light' (replaces text on Light) and 'deep' (appended on Deep) strings; closingDeep is appended to the end card on Deep. Edit this file to retune, no code change needed.",
+ "score": {
+  "solCap": 10,
+  "solWeight": 0.5,
+  "toA": 0,
+  "tieBreak": "final"
+ },
+ "finale": {
+  "invite": {
+   "title": "The top table",
+   "text": "The skyline is quiet and the lift is running. Everyone you have met on the way up is at the statue, pretending not to wait for you. One last table.",
+   "go": "Take my seat",
+   "later": "Not yet",
+   "replay": "Revisit the final choice",
+   "replayText": "The last table is still set. Your earlier choices stay as they were; only the final one is reopened. Pop says he will not say anything. He is already saying something."
+  },
+  "intro": [
+   "The chairs are out under the statue, and somebody has found a kettle.",
+   "Nobody here is a villain. Everybody has a reason, and a couple of them are very good."
+  ],
+  "beats": [
+   {
+    "id": "gilded",
+    "minIntensity": "standard",
+    "who": "Marguerite Vale · The Gilded Hand",
+    "e": "🥇",
+    "text": "Marguerite is at the statue before you, coat spotless, as if the rain works for her. She slides a small gold key across the felt. \"Private table, a straight run past Ivey, and every chip you earn stays exactly where you put it. I gave to the hat for years. I gave twice as much the year I stopped, to people I knew by name. Choosing is the whole point of giving. I will not pretend it is warm up there. It will be quiet. Some people call that finished.\"",
+    "choices": [
+     {
+      "id": "take",
+      "label": "Take the key. I earned this.",
+      "sol": -2,
+      "reply": "Pop: She's not wrong that you earned it. That's what makes it hard."
+     },
+     {
+      "id": "hear",
+      "label": "Pocket the key. I still want the long table.",
+      "sol": 0,
+      "reply": "Pip: You can carry it and still decide later! ...Can you? I think you can."
+     },
+     {
+      "id": "decline",
+      "label": "Push it back. I'll sit where everyone sits.",
+      "sol": 2,
+      "reply": "Marguerite: \"Hm. The offer stands. I rather hope you're right.\""
+     }
+    ]
+   },
+   {
+    "id": "iron",
+    "minIntensity": "standard",
+    "who": "Edda Strand · The Iron Order",
+    "e": "🛡️",
+    "text": "Edda sets a heavy gate key beside the gold one, politely, like a woman laying a second fork. \"This city fell apart once. The doors never closed and nobody knew who was in the room. I am not asking you to hate anyone. A table that is for everyone is, in a bad week, a table that is for no one in particular. People pull out a chair for a neighbour. Give them a neighbour. Everyone I love is inside this gate, and I am not wise about the people outside it. I would rather say so.\"",
+    "choices": [
+     {
+      "id": "take",
+      "label": "Take the gate key. Safe is good.",
+      "sol": -2,
+      "reply": "Pop: Safe is good. She's right about that much. Keep one gate unlocked, that's all I ask."
+     },
+     {
+      "id": "hear",
+      "label": "Keep the key. I'll hold the gate open myself.",
+      "sol": 0,
+      "reply": "Pip: That's a job! That's a real job. I'll bring a stool."
+     },
+     {
+      "id": "decline",
+      "label": "Leave it. The door stays open.",
+      "sol": 2,
+      "reply": "Edda: \"I hope the stairs are kinder to you than they were to me.\""
+     }
+    ]
+   },
+   {
+    "id": "rival",
+    "minIntensity": "standard",
+    "who": "Ivey · The Rival",
+    "e": "🃏",
+    "text": "Ivey is short-stacked and grinning anyway. \"Last hand. You folded a monster hand once, and I counted, and I have not slept since. Take the whole pot, shake my hand, and I'll mean it. I'll even be gracious, which will cost me a week of dignity. Or we do something else. I genuinely cannot tell which one you'll pick, and it's the best I've felt in months.\"",
+    "choices": [
+     {
+      "id": "take",
+      "label": "Take the whole pot. Fair and square.",
+      "sol": -1,
+      "reply": "Ivey: Fair and square. I'd have done the same. Mostly."
+     },
+     {
+      "id": "split",
+      "label": "Split it and pull up a chair for him.",
+      "sol": 2,
+      "reply": "Ivey: ...Huh. Okay. I'm in. Don't tell anyone I went pink."
+     }
+    ]
+   },
+   {
+    "id": "pip",
+    "minIntensity": "deep",
+    "who": "Pip",
+    "e": "🪙",
+    "text": "Pip has been very quiet for a chip. \"I have talked about the pound for years. I've never actually put anything in it. I'm a chip. I'm always in the pot, and somehow never the one who pays. What do I even give? Is believing it enough? Be honest. Pop already was, and I did not enjoy it.\"",
+    "choices": [
+     {
+      "id": "chalk",
+      "label": "Hand Pip the chalk. Names are a job.",
+      "sol": 1,
+      "reply": "Pip: I'll do the spelling. I'm GOOD at spelling. Mostly."
+     },
+     {
+      "id": "belief",
+      "label": "Tell Pip that believing counts.",
+      "sol": 0,
+      "reply": "Pop: Counts. Doesn't finish the job. Hand him the chalk anyway."
+     }
+    ]
+   },
+   {
+    "id": "pop",
+    "minIntensity": "deep",
+    "who": "Pop",
+    "e": "🥸",
+    "text": "Pop is holding an envelope that has clearly been unsent for years. \"I wrote it to Naite. I was going to burn it. Then I thought, who burns a letter to somebody who might still have been holding the door? I stopped hoping because I was scared of being let down again. I told Pip it was good sense. Pip believed me, which was worse.\"",
+    "choices": [
+     {
+      "id": "pin",
+      "label": "Pin the letter to the statue.",
+      "sol": 1,
+      "reply": "Pop: ...Fine. Straight, mind. Not crooked, I'll never sleep."
+     },
+     {
+      "id": "keep",
+      "label": "Tell him it's his to keep.",
+      "sol": 0,
+      "reply": "Pop: Hm. Yes. That's fair. I'll keep it. Out of the rain, at least."
+     }
+    ]
+   },
+   {
+    "id": "okafor",
+    "minIntensity": "deep",
+    "who": "Jermimah · The door",
+    "e": "🚪",
+    "text": "Jermimah has left the door for the first time in anyone's memory and is standing next to the one empty chair at the top table. \"Never filled by the same person twice. People assume it's a prize. It isn't. It's a gap in the line, kept for whoever needs it most that night. I do not discuss who owns the building. I will say the chair is comfortable.\"",
+    "choices": [
+     {
+      "id": "sit",
+      "label": "Sit for one hand, then pull up another chair.",
+      "sol": 1,
+      "reply": "Jermimah: \"Ah. Yes. That is the intended use.\""
+     },
+     {
+      "id": "leave",
+      "label": "Leave it empty. Somebody will turn up.",
+      "sol": 0,
+      "reply": "Jermimah: \"Then I will keep the draught off it.\""
+     }
+    ]
+   },
+   {
+    "id": "final",
+    "minIntensity": "light",
+    "who": "The Plaque",
+    "e": "🗿",
+    "weight": "final",
+    "light": "The plaque is still worn blank. Pip and Pop each hold half a stick of chalk and a different opinion. \"It used to say something,\" Pop says. Nobody tells you what to write.",
+    "text": "At the statue the plaque is still worn blank. Pip and Pop are each holding half a stick of chalk, and a different opinion about what to do with it. \"It used to say something,\" Pop says. \"I never could read it. I just liked that it was there.\" Everyone at the table is pretending not to look. Nobody tells you what to write.",
+    "deep": "Behind you, Marguerite is studying her shoes and Edda is studying the sky, and neither of them has left. Interesting. Ivey has put a chair down beside yours.",
+    "choices": [
+     {
+      "id": "names",
+      "label": "Write every name at the table. Mine goes last.",
+      "sol": 4,
+      "reply": "Pip: Oh. Oh, that's all of us."
+     },
+     {
+      "id": "walk",
+      "label": "Leave it blank. Take the biggest stack and walk on.",
+      "sol": -4,
+      "reply": "Pop: Your table. Your call. ...I'll hang on to the chalk."
+     }
+    ]
+   }
+  ]
+ },
+ "A": {
+  "name": "The Commons",
+  "xp": 100,
+  "plaque": {
+   "title": "NAITE",
+   "sub": "Kept by everyone who sat down"
+  },
+  "contributors": [
+   "Pip",
+   "Pop",
+   "Ivey",
+   "Roy",
+   "Trent",
+   "Toosha",
+   "Virgil",
+   "Nick",
+   "Jermimah",
+   "Marguerite",
+   "Edda",
+   "Wildman",
+   "Sady"
+  ],
+  "cast": [
+   {
+    "n": "Pip",
+    "e": "🪙",
+    "c": "#c8202d",
+    "line": "Pip: We did it. Well. Everyone did it. I did the spelling."
+   },
+   {
+    "n": "Pop",
+    "e": "🥸",
+    "c": "#2a2a30",
+    "line": "Pop: I'll say it once. I stopped hoping because I was scared. I was wrong. Don't make it weird."
+   },
+   {
+    "n": "Ivey",
+    "e": "🃏",
+    "c": "#a83a3a",
+    "line": "Ivey: Deal me in. I'll bring the bad jokes, you bring the chips."
+   },
+   {
+    "n": "Roy",
+    "e": "👵",
+    "c": "#7a4a6b",
+    "line": "Roy: Yarn's back. So is the diner. Soup's on."
+   },
+   {
+    "n": "Toosha",
+    "e": "🤡",
+    "c": "#c8602a",
+    "line": "Toosha: Sir Reginald is under the table. He's fine. He's fine!"
+   },
+   {
+    "n": "Nick",
+    "e": "👷",
+    "c": "#4a7a5a"
+   },
+   {
+    "n": "Trent",
+    "e": "👨",
+    "c": "#3a5a7a"
+   },
+   {
+    "n": "Wildman",
+    "e": "👴",
+    "c": "#8a6a3a"
+   },
+   {
+    "n": "Sady",
+    "e": "🤘",
+    "c": "#6a3a8a"
+   }
+  ],
+  "timeline": [
+   {
+    "at": 0.0,
+    "cap": "The pound is full. Somebody has turned every lamp on.",
+    "cam": [
+     0.0,
+     0.62,
+     15
+    ],
+    "act": "gold"
+   },
+   {
+    "at": 3.0,
+    "cap": "The plaque is not blank any more. Pip did the spelling.",
+    "cam": [
+     0.0,
+     0.34,
+     8
+    ],
+    "act": "plaque1"
+   },
+   {
+    "at": 6.5,
+    "cap": "Every name at the table. Yours is on there too.",
+    "cam": [
+     0.0,
+     0.3,
+     6.5
+    ],
+    "act": "plaque2"
+   },
+   {
+    "at": 10.0,
+    "cap": "Nobody handed it down. People kept turning up.",
+    "cam": [
+     0.5,
+     0.55,
+     14
+    ],
+    "act": "fireworks"
+   },
+   {
+    "at": 14.0,
+    "cap": "A long table, and everyone at it. Ivey has already started a bad joke.",
+    "cam": [
+     0.9,
+     0.5,
+     15
+    ],
+    "act": "table"
+   },
+   {
+    "at": 19.0,
+    "cap": "One chair is empty. It is for whoever comes next.",
+    "cam": [
+     -0.4,
+     0.38,
+     9
+    ],
+    "act": "chair"
+   },
+   {
+    "at": 24.0,
+    "cap": "",
+    "cam": [
+     0.1,
+     0.6,
+     20
+    ],
+    "act": "end"
+   }
+  ],
+  "closing": "The Commons. The plaque lists everyone who sat down, in chalk and then in brass, and the kettle is still on. The chair is still empty.",
+  "closingDeep": "Pop's letter is pinned to the statue, straight. Marguerite sends a gift basket every winter and denies it. Edda leaves the stairwell door on the latch."
+ },
+ "B": {
+  "name": "The Dissolve",
+  "xp": 40,
+  "stages": [
+   {
+    "at": 0.0,
+    "label": "The Swamp",
+    "cap": "The Swamp goes first. The lanterns, one by one.",
+    "dis": 0.22,
+    "cam": [
+     0.2,
+     0.7,
+     24
+    ]
+   },
+   {
+    "at": 5.5,
+    "label": "The Fair",
+    "cap": "The Fair. The music keeps playing for a while after the people stop.",
+    "dis": 0.45,
+    "cam": [
+     0.7,
+     0.62,
+     21
+    ]
+   },
+   {
+    "at": 11.0,
+    "label": "The Port",
+    "cap": "The Port. The hat is still on the barrel, and Pip has gone quiet.",
+    "dis": 0.7,
+    "cam": [
+     1.4,
+     0.55,
+     18
+    ]
+   },
+   {
+    "at": 16.5,
+    "label": "The Square",
+    "cap": "The square. A statue with nobody under it.",
+    "dis": 0.95,
+    "cam": [
+     0.0,
+     0.45,
+     12
+    ]
+   },
+   {
+    "at": 22.0,
+    "label": "",
+    "cap": "You have the biggest stack in the skyline. It is very quiet.",
+    "dis": 1.0,
+    "cam": [
+     0.0,
+     0.8,
+     22
+    ],
+    "end": true
+   }
+  ],
+  "closing": "The Dissolve. It was one choice at one table, and everyone you passed was left with a good reason to leave. The chairs are still out.",
+  "persistent": {
+   "shack": 0.8,
+   "fair": 0.6,
+   "port": 0.45,
+   "default": 0.3,
+   "sov": 0.5
+  },
+  "hint": "Pop: Quiet lately, isn't it. I'm not saying anything. The last table is still set, if you want it.",
+  "closingDeep": "Somewhere a kettle is still warm. The table is still set. Pop never did send the letter."
+ },
+ "endCard": {
+  "keep": "Keep playing",
+  "replay": "Try the last choice again",
+  "xp": "+{xp} XP"
+ },
+ "skip": "Skip"
+}

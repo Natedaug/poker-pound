@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Poker Pound Style Directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Rye&family=Roboto+Slab:wght@400;700&family=Outfit:wght@400;600;700&family=Fredoka:wght@400;600;700&family=Orbitron:wght@600;800&family=Rajdhani:wght@500;700&family=Cormorant+Garamond:wght@600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a theme strip on top, two phone previews (menu, table) below, all styled only through the tokens of the active theme. */
+:root{--page:#0e1311;--page-ink:#e9efe9;--page-mut:#9aa8a0;--page-line:#243029}
+*{box-sizing:border-box}html,body{margin:0;background:var(--page);color:var(--page-ink);font-family:Poppins,system-ui,sans-serif}
+body{padding:20px 16px 48px}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+h1{font-size:22px;margin:0;font-weight:700;text-wrap:balance}p.lead{margin:6px 0 0;color:var(--page-mut);font-size:14px;line-height:1.5;max-width:62ch}
+.strip{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.strip button{flex:0 0 auto;border:1px solid var(--page-line);background:#16201b;color:var(--page-ink);padding:10px 14px;border-radius:12px;font:600 13px Poppins;cursor:pointer;text-align:left;min-height:48px}
+.strip button small{display:block;font-weight:400;color:var(--page-mut);font-size:11px}
+.strip button.on{border-color:#e3b23c;background:#222b1d}
+.strip button:focus-visible{outline:2px solid #e3b23c;outline-offset:2px}
+.arc{font-size:12px;color:var(--page-mut)}
+.stage{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.phone{width:340px;height:640px;border-radius:30px;border:6px solid #000;overflow:hidden;position:relative;background:var(--bg);color:var(--text);font-family:var(--body);box-shadow:0 10px 30px #0008;display:flex;flex-direction:column}
+.cap{text-align:center;font-size:12px;color:var(--page-mut);margin-top:8px}
+/* ---- theme tokens ---- */
+.T{--bg:#0f1714;--surf:#17231e;--surf2:#1f2f28;--text:#f2f0e6;--mut:#a9b8b0;--acc:#e3b23c;--ink:#161205;--acc2:#e3b23c;--f1:#1d6b57;--f2:#0d3329;--rail:#2c2a26;--r:14px;--display:Poppins;--body:Poppins;--w:600;--glow:none;--bd:1px solid #ffffff14;--dw:700;--ls:.02em;--tt:none}
+.T[data-t=western]{--bg:#21140b;--surf:#35220f;--surf2:#4a3018;--text:#f4e3c1;--mut:#c9ae85;--acc:#d9822b;--ink:#1c0f04;--acc2:#e8c15a;--f1:#56602d;--f2:#262c11;--rail:#5b3a1e;--r:3px;--display:Rye;--body:'Roboto Slab';--bd:2px solid #7a5230;--dw:400;--tt:uppercase;--ls:.06em}
+.T[data-t=harbor]{--bg:#0a1d29;--surf:#112d3d;--surf2:#18405a;--text:#eaf6f8;--mut:#9cc3cc;--acc:#ff7a59;--ink:#2a0d05;--acc2:#4fd1c5;--f1:#157a8c;--f2:#08303c;--rail:#d8d2c2;--r:16px;--display:Outfit;--body:Outfit;--bd:1px solid #4fd1c533}
+.T[data-t=carnival]{--bg:#2a0f1f;--surf:#3d1730;--surf2:#57213f;--text:#fff4e0;--mut:#f0b9c9;--acc:#ffcc33;--ink:#2a1500;--acc2:#ff3d6e;--f1:#a3254f;--f2:#4a0e26;--rail:#ffcc33;--r:20px;--display:Fredoka;--body:Fredoka;--bd:2px dashed #ff3d6e88;--dw:700}
+.T[data-t=neon]{--bg:#07041a;--surf:#120a33;--surf2:#1c1050;--text:#eaf6ff;--mut:#a79fe0;--acc:#27e6ff;--ink:#021a1f;--acc2:#ff2e9a;--f1:#1a1040;--f2:#07041a;--rail:#27e6ff;--r:12px;--display:Orbitron;--body:Rajdhani;--glow:0 0 14px #27e6ff88;--bd:1px solid #27e6ff55;--dw:800;--tt:uppercase;--ls:.08em}
+.T[data-t=sovereign]{--bg:#0b0b0e;--surf:#16161b;--surf2:#202027;--text:#f3ecd8;--mut:#b3aa90;--acc:#d9b24c;--ink:#1a1405;--acc2:#d9b24c;--f1:#5e0f2c;--f2:#240510;--rail:#d9b24c;--r:3px;--display:'Cormorant Garamond';--body:Jost;--bd:1px solid #d9b24c55;--dw:700;--ls:.1em;--tt:uppercase}
+/* ---- phone content ---- */
+.bar{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 6px}
+.logo{font:var(--dw) 16px var(--display);letter-spacing:var(--ls);color:var(--acc);text-transform:var(--tt);text-shadow:var(--glow)}
+.bank{font:600 13px var(--body);background:var(--surf);border:var(--bd);padding:6px 10px;border-radius:99px}
+.scroll{flex:1;overflow:hidden;padding:6px 16px;display:flex;flex-direction:column;gap:12px}
+.me{display:flex;align-items:center;gap:12px}
+.av{width:44px;height:44px;border-radius:50%;background:var(--surf2);display:flex;align-items:center;justify-content:center;font-size:22px;border:var(--bd)}
+.me b{font:var(--dw) 15px var(--display);display:block;letter-spacing:var(--ls);text-transform:var(--tt)}
+.me small{color:var(--mut);font-size:12px}
+.xp{height:5px;border-radius:9px;background:var(--surf2);margin-top:5px;overflow:hidden}.xp i{display:block;height:100%;width:46%;background:var(--acc2);box-shadow:var(--glow)}
+.hero{background:linear-gradient(135deg,var(--surf2),var(--surf));border:var(--bd);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--glow)}
+.hero h3{margin:0;font:var(--dw) 20px var(--display);letter-spacing:var(--ls);text-transform:var(--tt)}
+.hero p{margin:0;color:var(--mut);font-size:13px;line-height:1.45}
+.btn{background:var(--acc);color:var(--ink);border:0;border-radius:var(--r);padding:14px;font:700 15px var(--body);min-height:48px;box-shadow:var(--glow);text-transform:var(--tt);letter-spacing:var(--ls)}
+.btn.s{background:var(--surf2);color:var(--text);box-shadow:none;border:var(--bd)}
+.row{display:flex;gap:10px}.row>*{flex:1}
+.card{background:var(--surf);border:var(--bd);border-radius:var(--r);padding:12px;display:flex;flex-direction:column;gap:3px;min-height:76px}
+.card b{font:var(--dw) 14px var(--display);letter-spacing:var(--ls);text-transform:var(--tt)}.card small{color:var(--mut);font-size:12px;line-height:1.35}
+.card.wk{border-color:#d97757}.card.wk b{color:#f3b79f}
+.tabs{display:flex;background:var(--surf);border-top:var(--bd);padding:8px 6px 12px}
+.tabs div{flex:1;text-align:center;font:600 11px var(--body);color:var(--mut);display:flex;flex-direction:column;gap:2px;align-items:center}.tabs div span{font-size:20px}.tabs .on{color:var(--acc)}
+/* table */
+.tbl{flex:1;position:relative;margin:6px 10px;border-radius:120px/100px;border:8px solid var(--rail);background:radial-gradient(ellipse at 50% 45%,var(--f1),var(--f2) 72%);box-shadow:inset 0 0 34px #000a,var(--glow)}
+.seat{position:absolute;transform:translate(-50%,-50%);background:#000a;border:var(--bd);border-radius:12px;padding:5px 9px;text-align:center;font:600 11px var(--body);white-space:nowrap}.seat small{display:block;color:var(--acc);font-size:11px}
+.cc{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);display:flex;gap:4px}
+.pc{width:34px;height:48px;border-radius:5px;background:#fbf7ea;color:#111;font:700 15px Poppins;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}.pc.r{color:#c8202d}.pc.b{background:repeating-linear-gradient(45deg,var(--acc),var(--acc) 3px,var(--acc2) 3px,var(--acc2) 6px);opacity:.8}
+.pot{position:absolute;left:50%;top:30%;transform:translateX(-50%);background:#000a;border-radius:99px;padding:3px 12px;font:700 12px var(--body);color:var(--text)}
+.hand{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);display:flex;gap:4px}.hand .pc{width:42px;height:58px;font-size:18px}
+.act{padding:10px 12px 14px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.sl{height:6px;border-radius:9px;background:var(--surf2);position:relative}.sl i{position:absolute;left:0;top:0;bottom:0;width:38%;background:var(--acc2);border-radius:9px}.sl b{position:absolute;left:38%;top:-7px;width:20px;height:20px;border-radius:50%;background:var(--acc);box-shadow:var(--glow);transform:translateX(-50%)}
+.act .row .btn{padding:12px 4px}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.n{background:#16201b;border:1px solid var(--page-line);border-radius:12px;padding:14px}.n h2{margin:0 0 6px;font-size:14px}.n ul{margin:0;padding-left:18px;color:var(--page-mut);font-size:13px;line-height:1.55}
+@media(prefers-reduced-motion:no-preference){.phone{transition:box-shadow .3s}}
+</style></head><body>
+<div class="wrap">
+<div><h1>Poker Pound style directions</h1><p class="lead">One clean, modern layout. Each town re-skins it with its own colours, type and mood, so the game changes feel as the story moves from the dusty west to the neon strip. Tap a town below to preview the main menu and a table in that style.</p></div>
+<div class="strip" id="strip" role="tablist"></div>
+<div class="arc" id="arc"></div>
+<div class="stage T" id="stage" data-t="modern">
+ <div><div class="phone" id="pm"></div><div class="cap">Main menu</div></div>
+ <div><div class="phone" id="pt"></div><div class="cap">Table</div></div>
+</div>
+<div class="notes">
+ <div class="n"><h2>What changes everywhere</h2><ul><li>One main action per screen: <b>Play</b> is the big button, everything else is quieter.</li><li>A bottom tab bar (Play, Town, Weekly, Collection, Profile) so nothing is buried at the bottom of a long scroll.</li><li>One outline style per theme instead of blue, pink, gold and green borders competing.</li><li>8px spacing grid, 48px touch targets, text contrast of at least 4.5:1.</li></ul></div>
+ <div class="n"><h2>What the audit found today</h2><ul><li>Contrast is mostly fine. Weak spots: locked Collection tiles and a few small labels.</li><li>The main menu is a long list of equal-weight cards, so the first action is unclear.</li><li>Many accent colours at once (blue, pink, gold, orange) with no hierarchy.</li></ul></div>
+ <div class="n"><h2>How it would be built</h2><ul><li>Theme tokens as CSS variables: colours, radius, fonts, glow. The game swaps them per town.</li><li>Cosmetics you own (felt, rail, card backs) still apply on top of the town theme.</li><li>No gameplay code changes. Done in small steps you can review.</li></ul></div>
+</div>
+</div>
+<script>
+var TH=[['modern','Clean modern','Classic menu'],['western','Dusty western','The Shack'],['harbor','Harbor','Port Meridian'],['carnival','Carnival','Carnival Row'],['neon','Neon casino','Neon Bay'],['sovereign','Black & gold','Sovereign City']];
+var NAMES={modern:['Poker Pound','Play now','Six seats, friendly bots. Add friends any time.'],western:['Poker Pound','Pull up a chair','Six seats, a few grizzled regulars. Dust off your boots.'],harbor:['Poker Pound','Take a seat','Six seats on the dockside. Tides turn fast.'],carnival:['Poker Pound','Step right up','Six seats, loud crowd, big pots.'],neon:['Poker Pound','Jack in','Six seats under the lights. High stakes, no sleep.'],sovereign:['Poker Pound','Join the table','Six seats. Quiet rooms, serious money.']};
+function card(r,s,c){return '<div class="pc '+(c||'')+'">'+r+'<span style="font-size:13px">'+s+'</span></div>'}
+function menu(t){var n=NAMES[t];return '<div class="bar"><div class="logo">'+n[0]+'</div><div class="bank">$12,450</div></div><div class="scroll"><div class="me"><div class="av">😎</div><div style="flex:1"><b>Alex · Lv 7</b><small>Regular · next: Neon Bay</small><div class="xp"><i></i></div></div></div><div class="hero"><h3>'+n[1]+'</h3><p>'+n[2]+'</p><button class="btn">Play</button></div><div class="row"><div class="card"><b>Poker Town</b><small>Walk around, find tables</small></div><div class="card wk"><b>Weekly Showdown</b><small>You are #2 this week</small></div></div><div class="row"><div class="card"><b>Arcade</b><small>Mini-games</small></div><div class="card"><b>Campaign</b><small>Stage 4 of 35</small></div></div></div><div class="tabs"><div class="on"><span>♠</span>Play</div><div><span>🏘</span>Town</div><div><span>🏁</span>Weekly</div><div><span>🎨</span>Collection</div><div><span>👤</span>Profile</div></div>'}
+function table(t){return '<div class="bar"><div class="logo">Table QUTQ</div><div class="bank">Blinds 10/20</div></div><div class="tbl"><div class="seat" style="left:50%;top:6%">Ronnie<small>$980</small></div><div class="seat" style="left:12%;top:36%">Vera<small>$1,240</small></div><div class="seat" style="left:88%;top:36%">Pebble<small>$760</small></div><div class="pot">Pot $240</div><div class="cc">'+card('7','♠')+card('K','♣')+card('10','♥','r')+'<div class="pc b"></div><div class="pc b"></div></div><div class="hand">'+card('A','♥','r')+card('A','♦','r')+'</div></div><div class="act"><div class="sl"><i></i><b></b></div><div class="row"><button class="btn s">Fold</button><button class="btn s">Call 40</button><button class="btn">Raise 120</button></div></div>'}
+var cur='modern';
+function show(t){cur=t;var st=document.getElementById('stage');st.setAttribute('data-t',t);document.getElementById('pm').innerHTML=menu(t);document.getElementById('pt').innerHTML=table(t);
+ Array.prototype.forEach.call(document.querySelectorAll('#strip button'),function(b){b.className=b.dataset.t===t?'on':''});}
+var s=document.getElementById('strip');TH.forEach(function(x){var b=document.createElement('button');b.dataset.t=x[0];b.innerHTML=x[1]+'<small>'+x[2]+'</small>';b.onclick=function(){show(x[0])};s.appendChild(b)});
+document.getElementById('arc').textContent='Story order: Clean modern (menu) · Dusty western · Harbor · Carnival · Neon casino · Black & gold';
+show('modern');
+</script></body></html>

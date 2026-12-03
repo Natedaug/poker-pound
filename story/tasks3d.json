@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "note": "Town tasks in the 3D lab (round 16, tasks3d). The beats (titles, hints, completion rules) live in story/acts.json; this file only says how the 3D town EMITS and talks about each task. Names are data: change them here and in acts.json, never in code.",
+ "ui": {
+  "chip": "{c} · {n} left",
+  "head": "Chapter {c} · {title}",
+  "next": "Next",
+  "go": "Show me",
+  "pick": "Choose",
+  "alldone": "Everything in town is done. Next: {name}, at the campaign board.",
+  "step": "{n} of {total} met"
+ },
+ "tasks": {
+  "c1_meet": {
+   "kind": "talk",
+   "npcs": ["Wildman", "Sady", "Dennis", "Ronnie"],
+   "all": true,
+   "xp": 5,
+   "bubble": {
+    "Wildman": "Hey there, wildman! Over here! I have been practising my hello.",
+    "Sady": "You. Yes, you. Come over, I do not bite. Much.",
+    "Dennis": "A new face! Do come and say hello. I collect them.",
+    "Ronnie": "Psst. Over here. The table is quieter than it looks."
+   },
+   "done": ["pop", "Four hellos. Nobody told you what is wrong, which is how you know something is."]
+  },
+  "c1_help": { "kind": "derived" },
+  "c1_plaque": { "kind": "derived" },
+  "c2_walk": { "kind": "derived" },
+  "c2_heard": {
+   "kind": "talk",
+   "npcs": ["Wildman"],
+   "all": false,
+   "xp": 5,
+   "bubble": { "Wildman": "Hey there, wildman! Don't listen to the fancy man. Nobody here has to go it alone!" },
+   "done": ["pip", "Both of them want you on their side, and neither is wrong. Tap the little book whenever you are ready to pick."]
+  },
+  "c2_side": { "kind": "derived", "open": "side" },
+  "c3_meet": { "kind": "derived" },
+  "c3_bell": { "kind": "derived" },
+  "c3_statue": { "kind": "derived" },
+  "c4_meet": { "kind": "derived" },
+  "c4_bear": { "kind": "derived" },
+  "c4_offer": {
+   "kind": "tempter",
+   "ids": ["gh_fair"],
+   "xp": 5,
+   "done": ["pop", "Polite. Generous on paper. No committee in it anywhere. I would read that twice."]
+  },
+  "c5_meet": { "kind": "derived" },
+  "c5_offers": {
+   "kind": "tempter",
+   "ids": ["gh_sov", "io_sov"],
+   "xp": 5,
+   "done": ["pip", "Two last offers, and they point in opposite directions. Hold them side by side."]
+  },
+  "c5_statue": { "kind": "derived" }
+ },
+ "chapterDone": {
+  "1": ["pip", "That is everything in Poker Town. When you are ready, {name} is waiting at the Lodge board."],
+  "2": ["pop", "The boardwalk has said its piece, twice. {name} is the next thing that will not argue back."],
+  "3": ["pip", "The quay is quiet and so is the crew. {name} is at the campaign board, and I think the whole dock will be watching."],
+  "4": ["pop", "The stalls are fed, the offer has been heard. {name} is next. Bring the bear."],
+  "5": ["pip", "Everything is done up here. All that is left is {name}, and what you do after it."]
+ }
+}

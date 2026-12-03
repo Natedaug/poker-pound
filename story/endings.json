@@ -1,0 +1,31 @@
+{
+ "endings": [
+  {
+   "id": "commons",
+   "name": "The Commons",
+   "needs": {
+    "sol": 8
+   },
+   "scenes": [
+    "pilgrimage",
+    "fireworks",
+    "plaque_restored",
+    "long_table"
+   ],
+   "line": "Every name at the table goes on the plaque, yours included, and Ivey is already telling a bad joke. One chair stays empty for whoever comes next."
+  },
+  {
+   "id": "dissolve",
+   "name": "The Dissolve",
+   "needs": {
+    "sol": -8
+   },
+   "scenes": [
+    "lights_fade",
+    "empty_tables",
+    "statue_alone"
+   ],
+   "line": "You hold the biggest stack in an empty skyline, and the chairs are still out. The final choice can be replayed."
+  }
+ ]
+}

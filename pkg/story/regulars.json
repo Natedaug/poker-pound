@@ -1,0 +1,1355 @@
+{
+ "regulars": [
+  {
+   "id": "Roy",
+   "key": "mags",
+   "town": "town",
+   "n": "Roy",
+   "e": "👨",
+   "col": "#8a5a3a",
+   "role": "Runs the diner by the plaza. Plays a lot, teaches the greener players",
+   "xp": [
+    5,
+    15,
+    20
+   ],
+   "trustNeeds": "frag:f_plaque",
+   "reward": {
+    "item": {
+     "k": "cardi",
+     "id": "cd_mustard",
+     "n": "Mustard Cardigan"
+    }
+   },
+   "quest": {
+    "type": "find",
+    "item": "🧶",
+    "label": "Roy's yarn",
+    "hint": "Orange yarn, somewhere in the plaza. Look for the glow."
+   },
+   "idle": [
+    "Pie's still warm. Mostly.",
+    "Mind the pigeons.",
+    "Sit, kid. I'll show you."
+   ],
+   "greet": [
+    {
+     "s": "mags",
+     "t": "Well, look at you. New shoes, old face. Sit, sit."
+    },
+    {
+     "s": "pip",
+     "t": "He says that to everyone."
+    },
+    {
+     "s": "mags",
+     "t": "I do. It works."
+    },
+    {
+     "s": "mags",
+     "t": "Roy. I run the diner. Closed at the moment, on account of the roof, the chef and the soup."
+    },
+    {
+     "s": "pop",
+     "t": "What about the soup?"
+    },
+    {
+     "s": "mags",
+     "t": "It left."
+    },
+    {
+     "s": "pip",
+     "t": "Where did it go?",
+     "lv": "deep"
+    },
+    {
+     "s": "mags",
+     "t": "Out. In a coat. Don't ask.",
+     "lv": "deep"
+    },
+    {
+     "s": "mags",
+     "t": "Come back when you've a spare minute. I've lost something."
+    }
+   ],
+   "ask": [
+    {
+     "s": "mags",
+     "t": "Do me a favour? My yarn rolled off down the plaza chasing a pigeon. Or the pigeon was chasing it. Hard to tell."
+    },
+    {
+     "s": "pip",
+     "t": "We'll find it!"
+    },
+    {
+     "s": "pop",
+     "t": "We? ...We."
+    },
+    {
+     "ch": [
+      {
+       "t": "Sure, I'll find it.",
+       "then": [
+        {
+         "s": "mags",
+         "t": "Bless you. It's the orange one. Look for the glow."
+        }
+       ]
+      },
+      {
+       "t": "Not right now.",
+       "then": [
+        {
+         "s": "mags",
+         "t": "No rush. It's not going anywhere. The pigeon, on the other hand."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "busy": [
+    {
+     "s": "mags",
+     "t": "Orange yarn. Pigeon-adjacent. You'll know it."
+    }
+   ],
+   "found": [
+    {
+     "s": "pip",
+     "t": "Got it! It's slightly pecked."
+    },
+    {
+     "s": "pop",
+     "t": "Return the pecked yarn."
+    }
+   ],
+   "done": [
+    {
+     "s": "mags",
+     "t": "Oh, you found my wool. Come here."
+    },
+    {
+     "s": "mags",
+     "t": "I knit when I'm nervous. The last big thing I made was a cardigan. Never mind. Thank you."
+    },
+    {
+     "s": "pip",
+     "t": "A big cardigan?"
+    },
+    {
+     "s": "mags",
+     "t": "Very big. Ask me later."
+    }
+   ],
+   "trust": [
+    {
+     "s": "mags",
+     "t": "Right. Later's now. See that statue? The cardigan."
+    },
+    {
+     "s": "pip",
+     "t": "WHAT."
+    },
+    {
+     "s": "mags",
+     "t": "Twelve balls of mustard wool. Naite ordered it in a hurry. Said it was for 'the look'. I told him it was the ugliest colour in the shop. He said that was the point."
+    },
+    {
+     "s": "pop",
+     "t": "Why?"
+    },
+    {
+     "s": "mags",
+     "t": "He said you notice an ugly cardigan and you remember who was wearing it. Said the same about people."
+    },
+    {
+     "s": "pip",
+     "t": "So you made the statue's cardigan."
+    },
+    {
+     "s": "mags",
+     "t": "I made his. The statue's is a bad copy."
+    },
+    {
+     "s": "mags",
+     "t": "My mother used to drop a spoonful from every pot into the barrel behind the bar. I thought it was a tax.",
+     "lv": "deep"
+    },
+    {
+     "s": "mags",
+     "t": "Here. Same wool, my own batch. Wear it loud."
+    }
+   ],
+   "need": "Roy's yarn has rolled off after a pigeon and the diner is shut until he can knit himself calm.",
+   "steps": [
+    "Say hello at the diner.",
+    "Find his yarn.",
+    "He tells you who made the statue's cardigan."
+   ],
+   "backstory": [
+    {
+     "s": "mags",
+     "t": "Come sit at the counter. Not that stool. That one has opinions."
+    },
+    {
+     "s": "mags",
+     "t": "This diner was my mother's. Forty covers a day, every day, and she knew every one of them by what they ordered and what they didn't."
+    },
+    {
+     "s": "pip",
+     "t": "What do you mean, what they didn't?"
+    },
+    {
+     "s": "mags",
+     "t": "The man who ordered tea and looked at the pie. The girl who asked for just water, twice. You learn to bring the pie."
+    },
+    {
+     "s": "pop",
+     "t": "And charge for the tea."
+    },
+    {
+     "s": "mags",
+     "t": "And charge for the tea. Mother said the trick was to make it look like a mistake in the kitchen. Nobody can refuse a mistake."
+    },
+    {
+     "s": "mags",
+     "t": "Then the street emptied. Forty went to twenty, twenty to six. Last winter I caught myself cooking for one and calling it the lunch rush."
+    },
+    {
+     "s": "pop",
+     "t": "I do that."
+    },
+    {
+     "s": "mags",
+     "t": "I know, love. You've got the posture."
+    },
+    {
+     "s": "mags",
+     "t": "So. The soup left, the chef left, and I'm knitting. It isn't a plan. It's a hobby with a lease."
+    },
+    {
+     "s": "pip",
+     "t": "We could come to lunch. All of us."
+    },
+    {
+     "s": "mags",
+     "t": "Bring somebody I haven't met. That's the rule. New ones get the pie on the house."
+    }
+   ],
+   "bfrag": "f_deep_mags"
+  },
+  {
+   "id": "Trent",
+   "key": "teodor",
+   "town": "port",
+   "n": "Trent",
+   "e": "🧔",
+   "col": "#3d6a8a",
+   "role": "Net-mender on the quay. Philosopher, honest to a fault",
+   "xp": [
+    5,
+    15,
+    20
+   ],
+   "trustNeeds": "tell",
+   "tell": "f_port",
+   "reward": {
+    "item": {
+     "k": "head",
+     "id": "newsboy",
+     "n": "Newsboy Cap"
+    }
+   },
+   "quest": {
+    "type": "find",
+    "item": "🔔",
+    "label": "the quay bell",
+    "hint": "A brass bell, fist-sized, glinting on the dock."
+   },
+   "idle": [
+    "Mind the nets. And the gulls.",
+    "Is the river the card, or the water?"
+   ],
+   "greet": [
+    {
+     "s": "teodor",
+     "t": "Mind the nets. And the gulls. And the net-gulls, they're worse."
+    },
+    {
+     "s": "pip",
+     "t": "Hello! We're looking for stories about--"
+    },
+    {
+     "s": "pop",
+     "t": "Pip. Let the man mend."
+    },
+    {
+     "s": "teodor",
+     "t": "It's fine. I've hands for one and ears for the other."
+    },
+    {
+     "s": "teodor",
+     "t": "Trent. Anything worth hearing, you earn first. That's not a rule. It's manners."
+    }
+   ],
+   "ask": [
+    {
+     "s": "teodor",
+     "t": "The dock bell. Brass, size of a fist. Fell off the crate last night and rolled off along the quay. Can't mend a net without it ringing the tide in."
+    },
+    {
+     "s": "pop",
+     "t": "That's not how tides work."
+    },
+    {
+     "s": "teodor",
+     "t": "You tell the tide."
+    },
+    {
+     "ch": [
+      {
+       "t": "I'll look for it.",
+       "then": [
+        {
+         "s": "teodor",
+         "t": "Glints out of spite, that bell. You'll see it."
+        }
+       ]
+      },
+      {
+       "t": "Maybe later.",
+       "then": [
+        {
+         "s": "teodor",
+         "t": "The tide'll wait. It's polite that way."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "busy": [
+    {
+     "s": "teodor",
+     "t": "Brass. Fist-sized. It'll be glinting at you out of spite."
+    }
+   ],
+   "found": [
+    {
+     "s": "pip",
+     "t": "Found it! It's heavier than it looks."
+    },
+    {
+     "s": "pop",
+     "t": "Everything is."
+    }
+   ],
+   "done": [
+    {
+     "s": "teodor",
+     "t": "There she is. Bless your feet."
+    },
+    {
+     "s": "teodor",
+     "t": "You've earned a story. Sit."
+    }
+   ],
+   "trust": [
+    {
+     "s": "teodor",
+     "t": "You still here? Good. I've something to confess about the hat."
+    },
+    {
+     "s": "pip",
+     "t": "Oh no."
+    },
+    {
+     "s": "teodor",
+     "t": "I said I never learned who topped it up. I did. It was Naite, every Friday. Twice what he took."
+    },
+    {
+     "s": "teodor",
+     "t": "He was as broke as the rest of us and he topped it up anyway."
+    },
+    {
+     "s": "pop",
+     "t": "So the legend cheated. In the wrong direction."
+    },
+    {
+     "s": "teodor",
+     "t": "Cheated himself. Don't tell the others, it ruins the mystery."
+    },
+    {
+     "s": "pip",
+     "t": "We tell everybody everything."
+    },
+    {
+     "s": "teodor",
+     "t": "I know. That's why I told you."
+    },
+    {
+     "s": "teodor",
+     "t": "My mother thought the hat was a rumour. I let her think it, so she'd take her share without arguing.",
+     "lv": "deep"
+    },
+    {
+     "s": "teodor",
+     "t": "Take this cap. It has a hole in it. Same hole."
+    }
+   ],
+   "need": "The quay bell fell off a crate and Trent cannot mend a net without it.",
+   "steps": [
+    "Say hello on the quay.",
+    "Find the brass bell.",
+    "He tells you who kept the hat topped up."
+   ],
+   "backstory": [
+    {
+     "s": "teodor",
+     "t": "You're wondering why a man with a hat story mends nets."
+    },
+    {
+     "s": "teodor",
+     "t": "I wasn't always on the quay. Six years in the shipping office across the road. Foreman. Clipboard. A little brass whistle."
+    },
+    {
+     "s": "pop",
+     "t": "You had a whistle?"
+    },
+    {
+     "s": "teodor",
+     "t": "A whistle and a very good ledger. I got every crew's shifts down to the minute. Everyone's pay was exactly right."
+    },
+    {
+     "s": "pip",
+     "t": "That sounds fair!"
+    },
+    {
+     "s": "teodor",
+     "t": "It was fair. I want that understood. Exactly fair, to the minute. I was proud of it."
+    },
+    {
+     "s": "teodor",
+     "t": "Then a man I'd known all my life turned up four minutes late with a sick child, and I docked him, because the ledger said so."
+    },
+    {
+     "s": "pop",
+     "t": "And the ledger was right."
+    },
+    {
+     "s": "teodor",
+     "t": "The ledger was always right. That's what was wrong with it."
+    },
+    {
+     "s": "teodor",
+     "t": "I handed in the whistle that winter. I don't say the office was wicked. I say I stopped being able to eat my lunch where the quay could see me."
+    },
+    {
+     "s": "pop",
+     "t": "Four minutes. I'd have docked him too."
+    },
+    {
+     "s": "teodor",
+     "t": "Most would. That's why I'm telling you. I mended his nets for a year after. He knew. We don't discuss it."
+    }
+   ],
+   "bfrag": "f_deep_teodor"
+  },
+  {
+   "id": "Toosha",
+   "key": "pepper",
+   "town": "fair",
+   "n": "Toosha",
+   "e": "😍",
+   "col": "#d1427a",
+   "role": "Runs the ticket booth. Could sweet-talk a bear out of its stuffing",
+   "xp": [
+    5,
+    15,
+    20
+   ],
+   "trustNeeds": "tell",
+   "tell": "f_fair",
+   "reward": {
+    "item": {
+     "k": "tee",
+     "id": "tee_lucky",
+     "n": "Lucky Stars Tee"
+    }
+   },
+   "quest": {
+    "type": "find",
+    "item": "🧸",
+    "label": "Sir Reginald the bear",
+    "hint": "Top prize, three feet of velvet. Look for the glow."
+   },
+   "idle": [
+    "Left window! Left window!",
+    "Oh sugar, are you sure?"
+   ],
+   "greet": [
+    {
+     "s": "pepper",
+     "t": "Ticket booth, left window. Right window's for complaints. Left window's also for complaints but I'm nicer."
+    },
+    {
+     "s": "pip",
+     "t": "She's lovely! And a bit dangerous."
+    },
+    {
+     "s": "pepper",
+     "t": "I'm in charge and I'm lovely about it. Don't tell my nan."
+    },
+    {
+     "s": "pop",
+     "t": "Who put you in charge?",
+     "lv": "deep"
+    },
+    {
+     "s": "pepper",
+     "t": "Nobody. I kept standing here and the sign moved over.",
+     "lv": "deep"
+    }
+   ],
+   "ask": [
+    {
+     "s": "pepper",
+     "t": "Okay, emergency. Sir Reginald's gone. Top prize. Giant bear. Somebody won him this morning and, poof."
+    },
+    {
+     "s": "pop",
+     "t": "Stolen?"
+    },
+    {
+     "s": "pepper",
+     "t": "Rolled. Probably. Bears roll."
+    },
+    {
+     "ch": [
+      {
+       "t": "I'll find him.",
+       "then": [
+        {
+         "s": "pepper",
+         "t": "You're a hero. Look for the glow, he's got sad eyes."
+        }
+       ]
+      },
+      {
+       "t": "Sorry, busy.",
+       "then": [
+        {
+         "s": "pepper",
+         "t": "It's fine, he's very patient. He's a bear."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "busy": [
+    {
+     "s": "pepper",
+     "t": "Brown. Enormous. Sad eyes. Try behind the stalls."
+    }
+   ],
+   "found": [
+    {
+     "s": "pip",
+     "t": "He's behind the cans. He looks relieved."
+    },
+    {
+     "s": "pop",
+     "t": "He's a bear."
+    }
+   ],
+   "done": [
+    {
+     "s": "pepper",
+     "t": "SIR REGINALD. Oh thank-- okay. I owe you. Anybody asks, I owe you."
+    },
+    {
+     "s": "pepper",
+     "t": "And I owe you a story. You'll like it. Mostly it's about a ladder."
+    }
+   ],
+   "trust": [
+    {
+     "s": "pepper",
+     "t": "Can I ask something? My nan says the wheel story's a nice story and also nobody ever ran it like that again."
+    },
+    {
+     "s": "pop",
+     "t": "Why not?"
+    },
+    {
+     "s": "pepper",
+     "t": "People left. Not all at once. One booth, then another. Then it was forty little fairs. Nan says nobody noticed until the pot was empty."
+    },
+    {
+     "s": "pip",
+     "t": "Can we bring it back?"
+    },
+    {
+     "s": "pepper",
+     "t": "I'm trying, sugar. Honestly. I'm trying."
+    },
+    {
+     "s": "pepper",
+     "t": "I've been keeping a second ticket roll under the counter, for whoever runs out. Nan doesn't know. Don't tell her.",
+     "lv": "deep"
+    },
+    {
+     "s": "pepper",
+     "t": "Here. Lucky stars. Nan says wear it the day you're not sure."
+    }
+   ],
+   "need": "The top prize, Sir Reginald the bear, has gone missing from the ticket booth.",
+   "steps": [
+    "Say hello at the booth.",
+    "Find Sir Reginald.",
+    "She talks about why the fair stopped sharing."
+   ],
+   "backstory": [
+    {
+     "s": "pepper",
+     "t": "Okay, you can know this, but you can't tell Nan."
+    },
+    {
+     "s": "pepper",
+     "t": "Nan's the real manager. She broke her hip in the spring and said just watch the booth till I'm back. That was March."
+    },
+    {
+     "s": "pip",
+     "t": "It's November!"
+    },
+    {
+     "s": "pepper",
+     "t": "Yes. The fair board thinks I'm nineteen and a half."
+    },
+    {
+     "s": "pop",
+     "t": "Why the half?"
+    },
+    {
+     "s": "pepper",
+     "t": "Nineteen looked made up."
+    },
+    {
+     "s": "pop",
+     "t": "That's fraud."
+    },
+    {
+     "s": "pip",
+     "t": "That's initiative!"
+    },
+    {
+     "s": "pepper",
+     "t": "Nan says it's both and to stop apologising to the ticket roll."
+    },
+    {
+     "s": "pepper",
+     "t": "I send her the takings every night. She sends back corrections in red pen. On a napkin."
+    },
+    {
+     "s": "pop",
+     "t": "How bad are the corrections?"
+    },
+    {
+     "s": "pepper",
+     "t": "There's never a mistake. She just likes the red pen."
+    },
+    {
+     "s": "pepper",
+     "t": "Sometimes I wonder if she's stopped walking so I'd have to do this. Then I think, that's too clever. Then I think, it's Nan."
+    }
+   ],
+   "bfrag": "f_deep_pepper"
+  },
+  {
+   "id": "Virgil",
+   "key": "lou",
+   "town": "shack",
+   "n": "Virgil",
+   "e": "🙂",
+   "col": "#4f7a3a",
+   "role": "Keeps the marsh lamps lit and the game moving",
+   "xp": [
+    5,
+    15,
+    20
+   ],
+   "trustNeeds": "tell",
+   "tell": "f_shack",
+   "reward": {
+    "item": {
+     "k": "neck",
+     "id": "wool",
+     "n": "Wool Scarf"
+    }
+   },
+   "quest": {
+    "type": "deliver",
+    "item": "🏮",
+    "label": "a lit lantern",
+    "hint": "Carry the lantern to the lamp post out in the reeds.",
+    "give": "You take the lantern. It is warm.",
+    "drop": "You hang the lantern on the post. It catches.",
+    "marker": "🏮"
+   },
+   "idle": [
+    "Don't step on the third plank.",
+    "The fourth one's worse."
+   ],
+   "greet": [
+    {
+     "s": "lou",
+     "t": "Don't step on the third plank. Or the fourth. You'll be fine. Mostly."
+    },
+    {
+     "s": "pop",
+     "t": "Charming."
+    },
+    {
+     "s": "lou",
+     "t": "Virgil. I keep the lamps. Used to be eleven. Now it's three, and one of those is a firefly in a jar."
+    },
+    {
+     "s": "pip",
+     "t": "Is the firefly all right?",
+     "lv": "deep"
+    },
+    {
+     "s": "lou",
+     "t": "On his break. Union rules.",
+     "lv": "deep"
+    }
+   ],
+   "ask": [
+    {
+     "s": "lou",
+     "t": "Take this lantern out to the far post, past the reeds. It's lit. Keep it lit, mind."
+    },
+    {
+     "s": "pip",
+     "t": "Why us?"
+    },
+    {
+     "s": "lou",
+     "t": "My knees. And you've the look of folk who walk into marshes on purpose."
+    },
+    {
+     "ch": [
+      {
+       "t": "I'll take it.",
+       "then": [
+        {
+         "s": "lou",
+         "t": "Far post. Don't let her go out."
+        }
+       ]
+      },
+      {
+       "t": "Not tonight.",
+       "then": [
+        {
+         "s": "lou",
+         "t": "Nights are all I've got. Ask again."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "busy": [
+    {
+     "s": "lou",
+     "t": "Far post. Past the reeds. Keep her lit."
+    }
+   ],
+   "found": [
+    {
+     "s": "pip",
+     "t": "It's lit! Look at it go."
+    },
+    {
+     "s": "pop",
+     "t": "Don't run with it."
+    }
+   ],
+   "done": [
+    {
+     "s": "lou",
+     "t": "I saw it catch from here. Warm, that."
+    },
+    {
+     "s": "lou",
+     "t": "Fancy a story? Not a good one."
+    }
+   ],
+   "trust": [
+    {
+     "s": "lou",
+     "t": "You came back. Nobody comes back."
+    },
+    {
+     "s": "pop",
+     "t": "We were told it was a trap."
+    },
+    {
+     "s": "lou",
+     "t": "It is. A slow one."
+    },
+    {
+     "s": "lou",
+     "t": "I told the flood story like I was the one who didn't change. I did. I locked my door too. Twice."
+    },
+    {
+     "s": "pip",
+     "t": "But you keep the lamps."
+    },
+    {
+     "s": "lou",
+     "t": "For the ones with no lock. Somebody's got to."
+    },
+    {
+     "s": "lou",
+     "t": "My brother's house was the one with the hole in the floor, next to mine. I had the spare plank. I kept it.",
+     "lv": "deep"
+    },
+    {
+     "s": "lou",
+     "t": "Wool scarf. The marsh gets cold. Don't argue."
+    }
+   ],
+   "need": "Another marsh lamp has gone out and Virgil's knees will not make the walk.",
+   "steps": [
+    "Say hello on the planks.",
+    "Carry a lit lantern to the far post.",
+    "He admits he locked his door too."
+   ],
+   "backstory": [
+    {
+     "s": "lou",
+     "t": "Sit on the bench. One bad slat, but it's honest about it."
+    },
+    {
+     "s": "lou",
+     "t": "You'll have heard I've a brother."
+    },
+    {
+     "s": "pip",
+     "t": "You've a brother?"
+    },
+    {
+     "s": "lou",
+     "t": "Had the house next door. His had the hole in the floor, mine had the spare plank. Flood year, he asked for it."
+    },
+    {
+     "s": "pop",
+     "t": "And?"
+    },
+    {
+     "s": "lou",
+     "t": "I said it was for my own roof."
+    },
+    {
+     "s": "lou",
+     "t": "It was for my own roof. I want that clear. It was a good plank and I needed it."
+    },
+    {
+     "s": "pop",
+     "t": "Did the roof hold?"
+    },
+    {
+     "s": "lou",
+     "t": "Everything held. Mine did. His didn't. That's the whole sad bit."
+    },
+    {
+     "s": "lou",
+     "t": "He lives in the Bay now. Writes at midwinter, one line. I write one line back. We've a system."
+    },
+    {
+     "s": "pop",
+     "t": "That's my entire family."
+    },
+    {
+     "s": "pip",
+     "t": "Virgil, you could walk over."
+    },
+    {
+     "s": "lou",
+     "t": "Knees."
+    },
+    {
+     "s": "pip",
+     "t": "Take a boat?"
+    },
+    {
+     "s": "lou",
+     "t": "...A boat's a thought."
+    }
+   ],
+   "bfrag": "f_deep_lou"
+  },
+  {
+   "id": "Nick",
+   "key": "nell",
+   "town": "bay",
+   "n": "Nick",
+   "e": "🧐",
+   "col": "#2a7a9a",
+   "role": "Crew organiser. Knows everyone, tells you about it",
+   "xp": [
+    5,
+    15,
+    20
+   ],
+   "trustNeeds": "tell",
+   "tell": "f_bay",
+   "reward": {
+    "item": {
+     "k": "tee",
+     "id": "tee_sailor",
+     "n": "Sailor Stripe Tee"
+    }
+   },
+   "quest": {
+    "type": "deliver",
+    "item": "🥪",
+    "label": "the crew's lunch",
+    "hint": "Carry the sandwiches to the night crew at the end of the pier.",
+    "give": "You take the bag of sandwiches.",
+    "drop": "A hand reaches out of a pile of rope and takes the sandwiches.",
+    "marker": "🥪"
+   },
+   "idle": [
+    "Rota on the left, grievances on the right.",
+    "I know a guy. Actually, everyone."
+   ],
+   "greet": [
+    {
+     "s": "nell",
+     "t": "Crew rota's on the left, grievances on the right, snacks in the middle. Don't touch the middle."
+    },
+    {
+     "s": "pop",
+     "t": "Is this a hall or a pantry?"
+    },
+    {
+     "s": "nell",
+     "t": "Yes."
+    },
+    {
+     "s": "pip",
+     "t": "Which one, though?",
+     "lv": "deep"
+    },
+    {
+     "s": "nell",
+     "t": "Today? Pantry. Hall by Friday.",
+     "lv": "deep"
+    }
+   ],
+   "ask": [
+    {
+     "s": "nell",
+     "t": "The night crew's out on the end of the pier and they've forgotten lunch again. Take them these?"
+    },
+    {
+     "ch": [
+      {
+       "t": "On my way.",
+       "then": [
+        {
+         "s": "nell",
+         "t": "Don't look in the bag. It's tuna. It's always tuna."
+        }
+       ]
+      },
+      {
+       "t": "Another time.",
+       "then": [
+        {
+         "s": "nell",
+         "t": "They'll live. Probably. Ask the tuna."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "busy": [
+    {
+     "s": "nell",
+     "t": "End of the pier. Night crew. Tuna."
+    }
+   ],
+   "found": [
+    {
+     "s": "pip",
+     "t": "Delivered! They didn't even look up."
+    },
+    {
+     "s": "pop",
+     "t": "Respect the craft."
+    }
+   ],
+   "done": [
+    {
+     "s": "nell",
+     "t": "They sent word. They're fed, they're happy and they want a raise. So: normal."
+    },
+    {
+     "s": "nell",
+     "t": "Sit down, I owe you the story."
+    }
+   ],
+   "trust": [
+    {
+     "s": "nell",
+     "t": "Here's what the story leaves out. Third night, the house sent a man with a cheque. Big one. For the dealers. Only the dealers."
+    },
+    {
+     "s": "pip",
+     "t": "They took it, right?"
+    },
+    {
+     "s": "nell",
+     "t": "Half of them nearly did."
+    },
+    {
+     "s": "pop",
+     "t": "..."
+    },
+    {
+     "s": "nell",
+     "t": "They didn't. That's the bit I can never get across. Holding the line is easy when the offer's bad. It was a good cheque."
+    },
+    {
+     "s": "pop",
+     "t": "I'd have taken it."
+    },
+    {
+     "s": "nell",
+     "t": "I know. I'd have thought about it a long time."
+    },
+    {
+     "s": "nell",
+     "t": "My dad was one of the nearly. He told me when I was grown. Said it was the best thing he never did.",
+     "lv": "deep"
+    },
+    {
+     "s": "nell",
+     "t": "Crew tee. We hand them to people who hold."
+    }
+   ],
+   "need": "The night crew at the end of the pier forgot their lunch again.",
+   "steps": [
+    "Say hello at the hall.",
+    "Carry the crew's lunch to the pier.",
+    "He tells you about the cheque."
+   ],
+   "backstory": [
+    {
+     "s": "nell",
+     "t": "Sit. Eat something from the middle. You've earned the middle."
+    },
+    {
+     "s": "nell",
+     "t": "I'm going to tell you about the day I was almost the house."
+    },
+    {
+     "s": "pip",
+     "t": "The house?!"
+    },
+    {
+     "s": "nell",
+     "t": "Floor manager. They offered it after the second strike vote. Twice the pay, my own keys, a view of the tables."
+    },
+    {
+     "s": "pop",
+     "t": "Did you want it?"
+    },
+    {
+     "s": "nell",
+     "t": "I wanted the view."
+    },
+    {
+     "s": "nell",
+     "t": "It was an honest offer. Don't let anyone tell you otherwise. Good money for good work, and I'd have been very good at it."
+    },
+    {
+     "s": "pop",
+     "t": "So why not?"
+    },
+    {
+     "s": "nell",
+     "t": "Because I'd have been very good at it. I'd have been very good at knowing which of my crew would crack."
+    },
+    {
+     "s": "pip",
+     "t": "Oh."
+    },
+    {
+     "s": "nell",
+     "t": "I said no. Then I bought lunch for the whole crew for a month out of my own pocket so I wouldn't resent them for it."
+    },
+    {
+     "s": "pop",
+     "t": "That's not nobility. That's budgeting."
+    },
+    {
+     "s": "nell",
+     "t": "It's both, Pop. Everything's both. I'm starting to think it's a personality."
+    }
+   ],
+   "bfrag": "f_deep_nell"
+  },
+  {
+   "id": "Jermimah",
+   "key": "okafor",
+   "town": "sov",
+   "n": "Jermimah",
+   "e": "🧓",
+   "col": "#7a5a2a",
+   "role": "Holds the door at Sovereign. Gruff, dry, cigar",
+   "xp": [
+    5,
+    15,
+    20
+   ],
+   "trustNeeds": "frags:2",
+   "reward": {
+    "item": {
+     "k": "cardi",
+     "id": "cd_check",
+     "n": "Checker Cardigan"
+    }
+   },
+   "quest": {
+    "type": "find",
+    "item": "🪴",
+    "label": "Gerald the lobby fern",
+    "hint": "A potted fern that has wandered off. Look for the glow."
+   },
+   "idle": [
+    "Evening. Reservations? ...Hmph.",
+    "Mind the fern. Wherever it is."
+   ],
+   "greet": [
+    {
+     "s": "okafor",
+     "t": "Good evening. Reservations?"
+    },
+    {
+     "s": "pip",
+     "t": "We're just--"
+    },
+    {
+     "s": "okafor",
+     "t": "Everyone is just. Welcome to Sovereign."
+    },
+    {
+     "s": "pop",
+     "t": "He said that to me last time.",
+     "lv": "deep"
+    },
+    {
+     "s": "okafor",
+     "t": "You were in a different coat.",
+     "lv": "deep"
+    },
+    {
+     "s": "pop",
+     "t": "I have one coat.",
+     "lv": "deep"
+    },
+    {
+     "s": "okafor",
+     "t": "Precisely.",
+     "lv": "deep"
+    },
+    {
+     "s": "pop",
+     "t": "He has a clipboard. Be careful."
+    }
+   ],
+   "ask": [
+    {
+     "s": "okafor",
+     "t": "The lobby fern has gone missing. It has been here longer than I have. It has become load-bearing."
+    },
+    {
+     "s": "pop",
+     "t": "Plants walk now?"
+    },
+    {
+     "s": "okafor",
+     "t": "This one has ambitions."
+    },
+    {
+     "ch": [
+      {
+       "t": "I'll find Gerald.",
+       "then": [
+        {
+         "s": "okafor",
+         "t": "You have my gratitude. And my clipboard's."
+        }
+       ]
+      },
+      {
+       "t": "Not now.",
+       "then": [
+        {
+         "s": "okafor",
+         "t": "Of course. Gerald is patient. Gerald is a fern."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "busy": [
+    {
+     "s": "okafor",
+     "t": "Gerald. Green. Last seen being brave."
+    }
+   ],
+   "found": [
+    {
+     "s": "pip",
+     "t": "Found! Behind a planter. A different planter."
+    },
+    {
+     "s": "pop",
+     "t": "Plants are sneaky."
+    }
+   ],
+   "done": [
+    {
+     "s": "okafor",
+     "t": "Gerald. There you are. I'll let you off with a warning."
+    },
+    {
+     "s": "okafor",
+     "t": "The building is quieter this year. Fewer regulars, more guests. You'll learn the difference."
+    },
+    {
+     "s": "pop",
+     "t": "What's the difference?"
+    },
+    {
+     "s": "okafor",
+     "t": "Regulars notice when the fern's gone."
+    }
+   ],
+   "trust": [
+    {
+     "s": "okafor",
+     "t": "The top table upstairs. Everyone arrives alone, leaves alone, and the tip jar is never full."
+    },
+    {
+     "s": "pip",
+     "t": "Do you like it?"
+    },
+    {
+     "s": "okafor",
+     "t": "I like the fern."
+    },
+    {
+     "s": "okafor",
+     "t": "Between us. The old crowd would share a pot of coffee at the rail. A man could be broke and still sit at the table. Now you pay for the chair."
+    },
+    {
+     "s": "pop",
+     "t": "That sounds like progress to some people."
+    },
+    {
+     "s": "okafor",
+     "t": "It does. They have a point. I have a coat rack and a long memory."
+    },
+    {
+     "s": "okafor",
+     "t": "I've held this door thirty years. I've opened it for everyone who asked politely. That's the whole job.",
+     "lv": "deep"
+    },
+    {
+     "s": "okafor",
+     "t": "A guest left this cardigan in 2009. Nobody asked after it. You look like someone who'll bring it back to a table."
+    }
+   ],
+   "need": "Gerald the lobby fern has wandered off and the lobby is not the same.",
+   "steps": [
+    "Say hello at the door.",
+    "Find Gerald the fern.",
+    "He tells you what the top table used to be."
+   ],
+   "backstory": [
+    {
+     "s": "okafor",
+     "t": "You'll want to sit. I don't, but you'll want to."
+    },
+    {
+     "s": "okafor",
+     "t": "I started at fifteen. Bellhop. Brass buttons, one size too large."
+    },
+    {
+     "s": "pip",
+     "t": "Like Toosha!"
+    },
+    {
+     "s": "okafor",
+     "t": "I've met Toosha. She told me she's thirty-nine and a half. For the fourth year. I wrote it down."
+    },
+    {
+     "s": "pop",
+     "t": "You wrote it down?"
+    },
+    {
+     "s": "okafor",
+     "t": "In pencil. I'm discreet, not stupid."
+    },
+    {
+     "s": "okafor",
+     "t": "The manager said, this building has a memory, Jermimah, and you are the part of it that walks about."
+    },
+    {
+     "s": "okafor",
+     "t": "Thirty years of walking about. I've held the door for kings, accountants and one confused horse."
+    },
+    {
+     "s": "pip",
+     "t": "A horse?!"
+    },
+    {
+     "s": "okafor",
+     "t": "Don't ask. It tipped well."
+    },
+    {
+     "s": "pop",
+     "t": "Why do you stay?"
+    },
+    {
+     "s": "okafor",
+     "t": "Somebody should remember it was different. I happen to own the coat for it."
+    },
+    {
+     "s": "okafor",
+     "t": "A word, between doormen, Pop. You needn't decide whether you believe it. You need only keep the door."
+    },
+    {
+     "s": "pop",
+     "t": "I'm not a doorman."
+    },
+    {
+     "s": "okafor",
+     "t": "No. You're worse. You're a witness."
+    }
+   ],
+   "bfrag": "f_deep_okafor"
+  }
+ ]
+}

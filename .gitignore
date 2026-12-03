@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+*.rej
+*.orig
+node_modules/
+*.zip
+*.mov
+*.mp4
+shots*/
+/tmp/

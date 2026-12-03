@@ -1,0 +1,88 @@
+import os,re,subprocess
+R=os.path.dirname(os.path.abspath(__file__));F=os.path.join(R,'pkg','index.html')
+# ---- ct117 (round 22, `gamefix`): audit P0/P1 on the game page. Copy: chips and XP only. One onboarding. Day-one menu. One next step. ----
+t=open(F,encoding='utf-8').read()
+if 'v107 (round 22, gamefix)' in t:
+    print('ct117 already applied');raise SystemExit
+miss=[]
+def rep(a,b,n=1,all_=False):
+    global t
+    c=t.count(a)
+    if c==0:miss.append(a[:70]);return
+    if c>1 and not all_ and n==1:
+        miss.append('AMBIG(%d) '%c+a[:60]);return
+    t=t.replace(a,b)
+# ---------- P0-4: chips and XP only ----------
+rep("const money=n=>'$'+Number(n||0).toLocaleString('en-GB');","const money=n=>Number(n||0).toLocaleString('en-GB')+' chips',chipN=n=>Number(n||0).toLocaleString('en-GB');")
+rep("const ZMT=n=>'$'+Math.round(n).toLocaleString();","const ZMT=n=>Math.round(n).toLocaleString()+' chips';")
+rep("Sign in to bank your winnings","Sign in to save your progress")
+rep("Save your stats and a $ bankroll","Save your stats and your progress")
+rep("<small>BANKROLL</small>'+money(ACC.bankroll)","<small>CHIPS</small>'+chipN(ACC.bankroll)",all_=True)
+rep("<small>BANKROLL</small>'+money(tot)","<small>CHIPS</small>'+chipN(tot)")
+rep("(d>0?'+':'−')+money(Math.abs(d))","(d>0?'+':'−')+chipN(Math.abs(d))")
+rep("s.textContent=money(x.bankroll)","s.textContent=chipN(x.bankroll)")
+rep("val=x=>money(x.bankroll)","val=x=>chipN(x.bankroll)",all_=True)
+rep("$('pbank').textContent=money(A.bankroll)+(A.table_stack?'  (+'+money(A.table_stack)+' at a table)':'')","$('pbank').textContent=money(A.bankroll)+(A.table_stack?'  (+'+money(A.table_stack)+' at a table)':'')")
+rep("<div class=\"sec\">BANKROLL</div>","<div class=\"sec\">CHIPS</div>")
+rep("<button id=\"lbt-bank\">Bankroll</button>","<button id=\"lbt-bank\">Chips</button>")
+rep("$('lbt-bank').textContent='🏆 Bankroll'","$('lbt-bank').textContent='🏆 Chips'")
+rep("<span>Bankroll</span>","<span>Chips</span>")
+rep("['$','Bankroll',ACC?","['🎰','Chips',ACC?")
+rep("' bankroll':''","'':''")
+rep("Add an email and password to keep your $ and stats.","Add an email and password to keep your chips and stats.")
+rep("when your bankroll is low","when your chips are low")
+rep("Not enough bankroll.","Not enough chips.")
+rep("Not enough bankroll for that stake","Not enough chips for that stake")
+rep("Every game here is played for real money. Sign in or quick start to get a bankroll.","Every game here is played with play chips. Sign in or quick start to save yours.")
+rep("Your bankroll is '+ZMT(bank)+'.","You have '+ZMT(bank)+'.")
+rep("Every game is a wager on your bankroll.","Every game is a bet in play chips. XP is never at risk.")
+rep("to save your bankroll and join the leaderboards","to save your progress and join the leaderboards")
+rep("🥇 $50,000 · 🥈 $25,000 · 🥉 $10,000 · top 10 $2,500","🥇 50,000 chips · 🥈 25,000 · 🥉 10,000 · top 10 2,500")
+rep("pays up to $50,000.","pays up to 50,000 chips.")
+rep("(ACC?' (+$500)':'')","(ACC?' (+500 chips)':'')")
+rep("(ACC?'+$2,000 and ':'')","(ACC?'+2,000 chips and ':'')")
+rep("(ACC?' (+$300)':'')","(ACC?' (+300 chips)':'')")
+rep("(ACC?' and $150':'')","(ACC?' and 150 chips':'')")
+rep("Knock people out for $250 bounties.","Knock people out for 250-chip bounties.")
+rep("$500 entry, 1,500 chips, rising blinds, $250 knockout bounties","500-chip entry, 1,500 chips, rising blinds, 250-chip knockout bounties",all_=True)
+rep("Sit &amp; Go: $500 entry, 1,500 chips, rising blinds, $250 knockout bounties","Sit &amp; Go: 500-chip entry, 1,500 chips, rising blinds, 250-chip knockout bounties")
+rep("<b>$5,000</b>","<b>5,000 chips</b>")
+rep("$5,000 in your pocket","5,000 chips in your pocket")
+rep("claim $1,500","claim 1,500 chips")
+rep("gets $1,500.","gets 1,500 chips.")
+rep("'🎁 $1,500 added'","'🎁 1,500 chips added'")
+rep("toast('🎁 $'+r.amount.toLocaleString('en-GB')+' added')","toast('🎁 '+r.amount.toLocaleString('en-GB')+' chips added')",all_=True)
+rep("toast('🎁 $'+x.amount.toLocaleString('en-GB')+' added')","toast('🎁 '+x.amount.toLocaleString('en-GB')+' chips added')",all_=True)
+rep("Daily bonus +$'+r.reward+' · day","Daily bonus +'+r.reward+' chips · day")
+rep("Your clone earned $'+r.reward.toLocaleString('en-GB')","Your clone earned '+r.reward.toLocaleString('en-GB')+' chips'")
+rep("XP only, never your bankroll. ","XP only, never chips. ")
+rep("Wins earn XP, never bankroll.","Wins earn XP only.")
+rep("they only ever pay XP, never bankroll.","they only ever pay XP.")
+rep("Practice earns a little XP, never bankroll.","Practice earns a little XP only.")
+rep("it never touches your bankroll.","it never touches your chips.",all_=True)
+rep("XP only, never bankroll, an","XP only, an")
+rep("What is a good bankroll?","What is a good stack?")
+rep("Could not load the Supabase library. Check your connection and refresh.","Online tables are offline right now. Check your connection and try again.")
+rep("Add Supabase details to see and join other players' tables (see README).","No other tables running right now.")
+rep("The chips float, so does your bankroll.","The chips float, so does your stack.")
+rep("Claim a free $5,000 top-up","Claim a free 5,000-chip top-up")
+rep("everyone who finishes $500.","everyone who finishes 500.")
+rep("'🏆 Sit & Go','$500 entry, 1,500 chips, rising blinds, knockout bounties and prizes.'","'🏆 Sit & Go','500-chip entry, 1,500 chips, rising blinds, knockout bounties and prizes.'")
+rep("It never touches your bankroll.","It never touches your chips.",all_=True)
+# ---------- P0-1: first-session mascot line ----------
+rep("menu:[['p','Welcome back! Need a hand?'],","menu:[['p',(function(){try{return PROG.hands>0?'Welcome back! Need a hand?':'Welcome! Tap Quick Seat and I will show you the ropes.'}catch(e){return 'Welcome!'}})()],")
+# ---------- P0-5: no second onboarding sheet after the chooser ----------
+rep("b.onclick=()=>{setMode('full',1);o.classList.remove('on');","b.onclick=()=>{setMode('full',1);try{SEEN.welcome=1;SEEN.tour=1;SEEN.tourPending=0;saveSeen();const w=$$('welcome');if(w)w.style.display='none'}catch(e){}o.classList.remove('on');")
+# ---------- P0-6 / P1-8: Quick Seat wording, Compete tab, Characters ----------
+rep("pb.textContent='▶ Deal me in'","pb.textContent='♠ Quick Seat'")
+rep("['weekly','🏁','Weekly']","['weekly','🏁','Compete']")
+rep("weekly:{t:'Weekly',p:'A fresh showdown every week. Free to enter!'","weekly:{t:'Compete',p:'A fresh showdown every week, and Sit & Go tables. Free to enter!'")
+rep("'Friends & statues'","'Characters'",all_=True)
+rep("(Friends & statues)","(Characters)",all_=True)
+# ---------- add the block ----------
+i0=t.rindex('</script>')
+js=open(os.path.join(R,'ct117.js'),encoding='utf-8').read()
+t=t[:i0]+js+'\n'+t[i0:]
+open(F,'w',encoding='utf-8').write(t)
+for m in miss:print('ct117 MISS:',m)
+print('ct117 applied, %d misses'%len(miss))

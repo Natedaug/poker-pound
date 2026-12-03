@@ -1,0 +1,6953 @@
+{
+ "version": 1,
+ "note": "THE SINGLE SOURCE OF TRUTH for every custom person in Poker Pound (round 17). Names, looks, poker style, tells, catchphrases and lines all live here. Edit this file (and rebuild) to change a person; no code needs touching. See story/CAST.md. Affectionate fictional portraits of friends: keep everything kind. R-rated humour is the default: each such line carries r:1 (no tame twins, no toggle). Out: slurs or bigotry, explicit sexual content, cruelty, drug dealing shown. XP and cosmetics only, never bankroll.",
+ "defaults": {
+  "mature": true,
+  "lineChance": 0.8
+ },
+ "renames": {
+  "The Shark Tank": "Gordo’s Big Tank",
+  "Shark Tank": "Gordo’s Big Tank",
+  "Turbo's Rooftop": "Ship it Steve’s Rooftop",
+  "Turbo’s Rooftop": "Ship it Steve’s Rooftop"
+ },
+ "protect": [
+  "Coach Callie",
+  "'shark','Shark'",
+  "The Dealer(?=['’]s (?:Choice|Den|Mask))",
+  "Dealer’s Choice",
+  "The Dealer Who Went Back"
+ ],
+ "slots": {
+  "stubs": "keep:true entries are people kept as they are; they exist so code can look every person up in one place."
+ },
+ "people": [
+  {
+   "id": "steve",
+   "name": "Ship it Steve",
+   "was": [
+    "Turbo"
+   ],
+   "home": {
+    "scene": "fair",
+    "slot": "Turbo"
+   },
+   "role": "Carnival Row regular. Fun guy.",
+   "style": {
+    "base": "lag",
+    "over": {
+     "a": 0.88,
+     "b": 0.2,
+     "f": 0.65,
+     "d": 650
+    },
+    "skill": 3,
+    "desc": "Loose, loud and always shipping: raises first, asks questions never"
+   },
+   "look": {
+    "emoji": "🚀",
+    "fit": "tee_zoom",
+    "head": "neonband",
+    "neck": "none",
+    "hair": "#8a2b1e",
+    "hairStyle": "spiky",
+    "skin": 1,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🚀",
+     "counts down",
+     "Steve mouths a quiet 'three, two, one'."
+    ],
+    "weak": [
+     "🍿",
+     "munches",
+     "Steve eats a chip, very slowly. He is thinking."
+    ],
+    "bluff": [
+     "🙌",
+     "fist pump",
+     "Steve pumps a fist at nothing. Pre-celebrating."
+    ],
+    "l3": "You clocked the countdown. Nobody clocks the countdown. Ship it."
+   },
+   "catch": "Ship it.",
+   "bio": "Does not believe in 'later'. Raises first, reads the board afterwards, and has somehow never been lonely at a table.",
+   "lines": [
+    "Ship it.",
+    "I have never once regretted shipping it. I have regretted the six hours after.",
+    "Pot's good? Ship it. Pot's bad? Ship it faster, so it's over.",
+    "Tournament tip: nobody remembers the guy who folded. Ship it.",
+    "Chip rolls are a state of mind. Mine is 'forward'.",
+    {
+     "t": "Big week, huh? Whole town's shipping something. I just wish it was me.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "Fold? I barely know her! Ship it.",
+     "r": 1
+    },
+    {
+     "t": "Bad beat? Mate, I've been rivered by a deuce so hard my ancestors felt it. Ship it again.",
+     "r": 1
+    },
+    {
+     "t": "Pocket nines, nine-high board, nine of everything. Is that a sign or am I just fucked? Ship it either way.",
+     "r": 1
+    },
+    {
+     "t": "Somebody told me patience is a virtue. Somebody can kiss my stack.",
+     "r": 1
+    },
+    {
+     "t": "You beat me with that? Respect. I'm still shipping the next one.",
+     "ref": "dirt"
+    },
+    {
+     "t": "Dennis offered me a 'strategic partnership'. I said I only have one strategy and it's already on the table.",
+     "when": {
+      "ch": 2,
+      "side": "dennis"
+     }
+    },
+    {
+     "t": "The statue has its arm out like it's pushing all-in. Damn right, Naite. Ship it.",
+     "r": 1,
+     "when": {
+      "ch": 5
+     }
+    },
+    {
+     "t": "I've gone all-in with garbage so many times my ex-wife has the same chip-stack-shaped hole in her heart. Ship it, you cowards.",
+     "r": 1
+    },
+    {
+     "t": "Pocket jacks? Fucking ship it. Pocket rags? Ship it twice, I'm a romantic.",
+     "r": 1
+    },
+    {
+     "t": "Folding is like pulling out early. Responsible, sure, but nobody's ever had a good night from it.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Ship it!",
+     "Delivered. Next!",
+     "That's a wrap, folks."
+    ],
+    "l": [
+     "Still shipping. Different carrier.",
+     "Tracking number says: gone.",
+     "Worth it."
+    ],
+    "b": [
+     "Ship it!",
+     "All in? Sure, why not.",
+     "Overnight express."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "jb",
+   "name": "JB",
+   "was": [
+    "Slick Vic"
+   ],
+   "home": {
+    "scene": "fair",
+    "slot": "Slick Vic"
+   },
+   "role": "Carnival Row. Shades, angles, a bit of an angle shooter.",
+   "style": {
+    "base": "bluff",
+    "over": {
+     "b": 0.33,
+     "a": 0.72,
+     "f": 0.95,
+     "d": 800
+    },
+    "skill": 3,
+    "desc": "Always working an angle: odd bet sizes, string-bet-ish talk, a bluff for every spot"
+   },
+   "look": {
+    "emoji": "😏",
+    "fit": "riverboat",
+    "head": "fedora",
+    "neck": "string",
+    "hair": "#1c1410",
+    "hairStyle": "parted",
+    "skin": 2,
+    "build": "normal",
+    "acc": [
+     "shades"
+    ]
+   },
+   "tell": {
+    "strong": [
+     "🕶️",
+     "pushes shades",
+     "JB pushes his shades up his nose. Business face."
+    ],
+    "weak": [
+     "🤏",
+     "fiddles",
+     "JB fiddles with his chips like they owe him money."
+    ],
+    "bluff": [
+     "😏",
+     "smirks",
+     "JB smirks behind the shades. Does that count as a tell? It counts."
+    ],
+    "l3": "You caught the shades. Don't tell anyone. A man needs a few secrets."
+   },
+   "catch": "It's all about the angle.",
+   "bio": "Wears shades indoors, at night and in the shower, probably. Has an angle on everything and uses about a third of them.",
+   "lines": [
+    "It's all about the angle, my friend.",
+    "Shades stay on. I don't make the rules. I just exploit them.",
+    "I wasn't looking at your cards. I was looking near your cards.",
+    "Is it a string bet if I say 'raise' first? Asking for a friend. The friend is me.",
+    "Everything's legal if nobody calls the floor.",
+    {
+     "t": "Ask me how I know the dealer. Go on. Actually don't, it's a long story and my lawyer is cheap.",
+     "r": 1
+    },
+    {
+     "t": "Gilded offer, iron offer, doesn't matter. Every deal has an angle. I'm just saying read the fine print.",
+     "when": {
+      "tempter": "gilded"
+     }
+    },
+    "Don't mind the shades. I'm not hiding anything. I'm hiding everything. Different thing.",
+    {
+     "t": "Is it cheating if the whole table's sloppy? That's called opportunity, you absolute bastard.",
+     "r": 1
+    },
+    {
+     "t": "Bingo's learning. I've told him: rule one, never look like you're cheating. Rule two, see rule one.",
+     "ref": "bingo"
+    },
+    {
+     "t": "Hey, Skeet says he's got a guy. I've got a better guy. His guy's guy. Don't ask.",
+     "ref": "skeet"
+    },
+    {
+     "t": "The operator wants a cut of every pot? Honestly? That's the first angle I've ever respected. Piss off, but respect.",
+     "r": 1,
+     "when": {
+      "ch": 3,
+      "tempter": "iron"
+     }
+    },
+    {
+     "t": "I wear the shades indoors because my eyes are the only honest thing about me, and they're fucking terrible at poker.",
+     "r": 1
+    },
+    {
+     "t": "I've got an angle on the dealer, an angle on the floor man and an angle on your wife. The wife angle's the long game.",
+     "r": 1
+    },
+    {
+     "t": "Is it a bad beat or did the universe just bend me over without dinner first?",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Angles, my friend.",
+     "Never in doubt. Mostly.",
+     "Take the angle, take the pot."
+    ],
+    "l": [
+     "Good angle. Not mine.",
+     "Hm. Wrong light.",
+     "I'll find the angle next hand."
+    ],
+    "b": [
+     "Who, me?",
+     "Straight up. Totally.",
+     "Trust the shades."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "bingo",
+   "name": "Bingo",
+   "was": [
+    "Lucky Luke"
+   ],
+   "home": {
+    "scene": "fair",
+    "slot": "Lucky Luke"
+   },
+   "role": "Carnival Row. Young kid, always checking for a way to cheat.",
+   "style": {
+    "base": "bluff",
+    "over": {
+     "b": 0.36,
+     "a": 0.66,
+     "t": 0.64,
+     "f": 0.85,
+     "d": 700
+    },
+    "skill": 2,
+    "desc": "Tricky: bets odd, bluffs a lot and glances at everyone else's cards (but never sees them)"
+   },
+   "look": {
+    "emoji": "😈",
+    "fit": "tee_lucky",
+    "head": "beanie",
+    "neck": "none",
+    "hair": "#a8742e",
+    "hairStyle": "spiky",
+    "skin": 0,
+    "build": "kid"
+   },
+   "tell": {
+    "strong": [
+     "👀",
+     "eyes dart",
+     "Bingo's eyes flick around the table, wide and innocent."
+    ],
+    "weak": [
+     "🧒",
+     "whistles",
+     "Bingo whistles. He's not good at whistling."
+    ],
+    "bluff": [
+     "🤭",
+     "sly grin",
+     "Bingo covers a grin with his hand. Rookie error."
+    ],
+    "l3": "You spotted the grin. Respect. Also please don't tell the dealer I'm learning."
+   },
+   "catch": "What? I didn't do anything.",
+   "bio": "Young, quick and hungry. Looks for a way to cheat on every hand and, thankfully, is terrible at it. Bots never cheat here; Bingo just tries to look like he might.",
+   "lines": [
+    "What? I didn't do anything. Nobody saw anything.",
+    "Is that a hidden ace up your sleeve? Because I'd love to know how.",
+    "I'm not cheating. I'm researching.",
+    "Dealer? Hey dealer. Hypothetically, how would someone mark a deck? Hypothetically.",
+    "If I win it's skill. If I lose it's a conspiracy.",
+    {
+     "t": "I'd cheat, but you'd smell it. Also my mom reads these chat logs.",
+     "r": 1
+    },
+    "My mom says cheaters never win. My mom's never won anything either, so she's no authority.",
+    "I tried to mark a card once. Used a pen. A BLUE pen. On a RED deck. I'm not proud. I'm a bit proud.",
+    {
+     "t": "JB says the secret's not getting caught. I said that's the whole damn secret. He said 'exactly'.",
+     "r": 1,
+     "ref": "jb"
+    },
+    {
+     "t": "Skeet offered to sell me a 'guaranteed winning system'. I'm pretty sure it was a spreadsheet of his lunch orders.",
+     "ref": "skeet"
+    },
+    "Honest question: if I cheat, and then lose anyway, is that karma or just bad luck?",
+    {
+     "t": "The rules are for losers. And I'm losing. So I'm reading the rules. Bastards.",
+     "r": 1,
+     "when": {
+      "met": 3
+     }
+    },
+    {
+     "t": "Cheating's not hard, it's just that every time I try, my hands do this thing where they sweat like a priest at a playground. Fuck. Forget I said that.",
+     "r": 1
+    },
+    {
+     "t": "I palmed an ace once. Dropped it in my beer. Drank the beer. Passed the ace. Don't ask which end.",
+     "r": 1
+    },
+    {
+     "t": "I'm twenty-two and I've already got three trust issues and a restraining order from a dealer. She was gorgeous. She was also right.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Skill! All skill!",
+     "See? Nothing up my sleeve.",
+     "Honest win. Look it up."
+    ],
+    "l": [
+     "Rigged! ...I mean, fair. Fair.",
+     "I was close to a plan.",
+     "Next time I bring a mirror."
+    ],
+    "b": [
+     "Nothing to see here.",
+     "I definitely have it.",
+     "Don't look at my sleeve."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "trent",
+   "name": "Trent",
+   "was": [
+    "Zen Zoe",
+    "Teodor"
+   ],
+   "home": {
+    "scene": "port",
+    "slot": "Zen Zoe",
+    "regular": "teodor"
+   },
+   "role": "Port Meridian regular. Mends nets, talks philosophy, honest to a fault.",
+   "style": {
+    "base": "bal",
+    "over": {
+     "t": 0.76,
+     "a": 0.7,
+     "b": 0.04,
+     "f": 1.05,
+     "d": 950
+    },
+    "skill": 4,
+    "desc": "Honest, thoughtful and hard to read because there is nothing to hide: bets what he has"
+   },
+   "look": {
+    "emoji": "🧔",
+    "fit": "dockhand",
+    "head": "beanie",
+    "neck": "ragscarf",
+    "hair": "#3b2414",
+    "hairStyle": "short",
+    "skin": 1,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🌊",
+     "looks out",
+     "Trent gazes out the window, serene. He means it."
+    ],
+    "weak": [
+     "🤔",
+     "strokes beard",
+     "Trent strokes his beard and asks what a weak hand even is, spiritually."
+    ],
+    "bluff": [
+     "🪢",
+     "knots a line",
+     "Trent ties a tiny knot in a loose thread. He is trying very hard to be a liar."
+    ],
+    "l3": "You read me honestly. That is the best compliment a man gets at a table."
+   },
+   "catch": "Is the river the cards, or the water?",
+   "bio": "Good dude on the up and up. Mends the nets, bets what he has and will gladly spend a whole orbit on the nature of luck.",
+   "lines": [
+    "Is the river the card, or the water? Both. Always both.",
+    "I'll tell you what I have. I won't tell you what it means.",
+    "Honesty is the only bluff nobody calls.",
+    "Nets and cards are the same, friend. You wait, you tension, you hope the right thing swims in.",
+    "I'd rather lose by my own hand than win by somebody else's. Ask me why. Please. I've got an hour.",
+    {
+     "t": "Pay got cut and the quay went quiet. A quiet quay is the loudest thing I know.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "Philosophy says nothing is truly yours. My landlord says otherwise. Philosophy loses, as usual.",
+     "r": 1
+    },
+    {
+     "t": "I'm honest to a fault. My wife says the fault is I never shut up. I say that's two faults. She says 'shut up'.",
+     "r": 1
+    },
+    {
+     "t": "If a man bluffs in a forest and nobody calls, did he lie or just prick the universe?",
+     "r": 1
+    },
+    "Gordo says deep thoughts are what happens when you don't have snacks. He's probably right. Pass the snacks.",
+    {
+     "t": "Dirt called my philosophy 'a long way to say nothing'. Fair. Then he asked what I thought of Kierkegaard.",
+     "ref": "dirt"
+    },
+    {
+     "t": "They'll say a man must take the shortcut or be crushed. I say the long road is the only one with a view.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "Existence precedes essence, friend. My ex precedes my rent. Both are a fucking mystery.",
+     "r": 1
+    },
+    {
+     "t": "The nets are empty, the bar's full and God is dead. Good news is it's happy hour. Deal me in, you beautiful bastard.",
+     "r": 1
+    },
+    {
+     "t": "Is a bluff a lie, or just optimism with a hard-on? Discuss. You've got till the river.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "A fair result, fairly arrived at.",
+     "The river was kind. I'll try to deserve it.",
+     "Thank you, table."
+    ],
+    "l": [
+     "That's the game.",
+     "Well argued, cards.",
+     "I'd do it again. Same hand, same thoughts."
+    ],
+    "b": [
+     "I have a good hand. Make of that what you will.",
+     "Honestly? I like this.",
+     "Nothing hidden here."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "dirt",
+   "name": "Dirt",
+   "was": [
+    "Stoneface"
+   ],
+   "home": {
+    "scene": "port",
+    "slot": "Stoneface"
+   },
+   "role": "Port Meridian regular. Josh aka Dirt: good dude, edgy comments.",
+   "style": {
+    "base": "tag",
+    "over": {
+     "t": 0.7,
+     "a": 0.8,
+     "b": 0.1,
+     "f": 1,
+     "d": 800
+    },
+    "skill": 4,
+    "desc": "Solid and a little mean: tight-aggressive with a running commentary"
+   },
+   "look": {
+    "emoji": "🤘",
+    "fit": "mudlark",
+    "head": "rag",
+    "neck": "none",
+    "hair": "#2c2c3c",
+    "hairStyle": "long",
+    "skin": 0,
+    "build": "tall"
+   },
+   "tell": {
+    "strong": [
+     "😶",
+     "goes quiet",
+     "Dirt stops talking. Dirt never stops talking."
+    ],
+    "weak": [
+     "🗣️",
+     "over-narrates",
+     "Dirt narrates his own hand like a bad sports announcer."
+    ],
+    "bluff": [
+     "🦷",
+     "tongue in cheek",
+     "Dirt pokes his tongue into his cheek and nods slowly."
+    ],
+    "l3": "You noticed the quiet. Nobody notices the quiet. You're a freak. I like you."
+   },
+   "catch": "That's a bold strategy. Let's see if it pays off for you.",
+   "bio": "Josh, known to everybody as Dirt. Throws a fair few spicy comments around the table and then buys the next round. A good dude with a sharp mouth.",
+   "lines": [
+    "That's a bold strategy. Let's see if it pays off for you. (It won't.)",
+    "I'm not saying you play like a raccoon. I'm saying I've seen raccoons win more.",
+    "You're welcome for that fold. I'm the reason you still have chips.",
+    {
+     "t": "Nice hand. Shame about your face.",
+     "r": 1
+    },
+    {
+     "t": "That was a hell of a call. Stupid as hell, but a hell of a call.",
+     "r": 1
+    },
+    "I'm only mean to the people I like. Everyone else gets a polite fold.",
+    {
+     "t": "Fancy man in the gilded jacket, huh? Good luck, kid. Count your fingers after the handshake.",
+     "when": {
+      "tempter": "gilded"
+     }
+    },
+    "You bluff like a toddler lies. Cute, obvious, covered in chocolate.",
+    "Fold. I'm saying that as a friend. And then I'm going to say worse things as a table.",
+    {
+     "t": "Pat said I'm the only guy who can insult you and make you feel invited. I'm choosing to take that as a compliment.",
+     "ref": "pat"
+    },
+    {
+     "t": "Trent talks for an hour and says nothing. I talk for ten seconds and say something rude. We're both philosophers.",
+     "ref": "trent"
+    },
+    {
+     "t": "Dennis wears gold like it's a personality. It isn't. It's just heavy shiny shit.",
+     "r": 1,
+     "when": {
+      "ch": 2,
+      "side": "dennis"
+     }
+    },
+    {
+     "t": "You play like your mother dressed you. Badly, lovingly, and with way too much tucked in.",
+     "r": 1
+    },
+    {
+     "t": "Nice stack. Did you win it or find it behind the couch with the other sad shit?",
+     "r": 1
+    },
+    {
+     "t": "I've seen better poker faces on a blow-up doll, and she was bluffing less. Call, you absolute walnut.",
+     "r": 1
+    },
+    {
+     "t": "I said you looked nice. I lied. You look like a divorce in a hat. Anyway, great raise.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Pay me.",
+     "Thanks for the donation.",
+     "Roasted. Collected."
+    ],
+    "l": [
+     "Dammit. Fine.",
+     "Wow. Okay. Wow.",
+     "Lucky. I said it."
+    ],
+    "b": [
+     "Call. I dare you.",
+     "Feeling brave?",
+     "Oh, you're going to hate this."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "gordo",
+   "name": "Gordo",
+   "was": [
+    "Shark"
+   ],
+   "home": {
+    "scene": "port",
+    "slot": "Shark"
+   },
+   "role": "Port Meridian regular. Big guy, big personality.",
+   "style": {
+    "base": "lag",
+    "over": {
+     "t": 0.55,
+     "a": 0.82,
+     "b": 0.2,
+     "f": 0.7,
+     "d": 750
+    },
+    "skill": 3,
+    "desc": "Big stack, big bets, big laugh: pushes the table around until somebody pushes back"
+   },
+   "look": {
+    "emoji": "😄",
+    "fit": "tee_fold",
+    "head": "newsboy",
+    "neck": "none",
+    "hair": "#1c1410",
+    "hairStyle": "bald",
+    "skin": 2,
+    "build": "big",
+    "acc": []
+   },
+   "tell": {
+    "strong": [
+     "😂",
+     "belly laugh",
+     "Gordo laughs, loudly, a beat too late."
+    ],
+    "weak": [
+     "🍔",
+     "reaches for snacks",
+     "Gordo reaches for the snack bowl. Thinking requires fuel."
+    ],
+    "bluff": [
+     "🪑",
+     "leans back",
+     "Gordo leans back until the chair complains."
+    ],
+    "l3": "You clocked the chair. It's been complaining for years. So have I."
+   },
+   "catch": "Go big or go home. I live here. So, big.",
+   "bio": "Loud, generous, enormous. Takes up exactly as much room as he wants and buys snacks for the table. A voice that arrives before he does.",
+   "lines": [
+    "GO BIG OR GO HOME. I live here, so, big!",
+    "Is that a bet or a suggestion? Make it a bet, friend, I came to party.",
+    "Hey! You! Sit! I'm not hungry yet, so you're safe.",
+    "They call me Gordo because it's my name and it sounds like gravy.",
+    "I never bluff. I just have very enthusiastic hands.",
+    {
+     "t": "My chair is rated for heavy loads and I still hear it crying. Big man problems.",
+     "r": 1
+    },
+    "My pants have a pot-limit. I hit it Tuesday. Don't ask.",
+    "Everything's bigger when it's mine. The bets, the laugh, the bill. Ask my wife. No, don't.",
+    {
+     "t": "Bomber and me? We call each other 'tiny'. It's a joke. Neither of us is.",
+     "ref": "bomber"
+    },
+    {
+     "t": "Tina says I'm like a mountain. I said I'd carry her if she's tired. She bit me. Respect.",
+     "ref": "tina"
+    },
+    {
+     "t": "I lost with a full house. Full. House. Fucking tragedy, folks. Somebody sing at my funeral.",
+     "r": 1
+    },
+    {
+     "t": "That statue's huge! Does it come in a Gordo? Make mine a pound heavier. And with a drink in the hand.",
+     "when": {
+      "ch": 5
+     }
+    },
+    {
+     "t": "I don't have a gut. I have a fucking balcony. Come stand on it, the view's great.",
+     "r": 1
+    },
+    {
+     "t": "My doctor says I need to watch my intake. I said, 'Doc, I'm watching it go in, and it's fucking beautiful.'",
+     "r": 1
+    },
+    {
+     "t": "Sit on my face I mean sit on my left, I've got a nacho situation over here and the lighting's better.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "HA! Come to Gordo!",
+     "Pay the man!",
+     "Big pot, big smile."
+    ],
+    "l": [
+     "Well, that stings. Pass the snacks.",
+     "Still smiling. Barely.",
+     "Next hand!"
+    ],
+    "b": [
+     "BIG BET!",
+     "I like my chances. Loudly.",
+     "Go on. Call."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "tina",
+   "name": "Tina",
+   "was": [
+    "Skipper Joy"
+   ],
+   "home": {
+    "scene": "port",
+    "slot": "Skipper Joy"
+   },
+   "role": "Port Meridian. Tiny lady, good at roughing it in the wild; runs the wharf.",
+   "style": {
+    "base": "bal",
+    "over": {
+     "t": 0.74,
+     "a": 0.8,
+     "b": 0.08,
+     "f": 0.95,
+     "d": 780
+    },
+    "skill": 3,
+    "desc": "Small, scrappy and fearless: tight enough, then raises like she's wrestling a bear"
+   },
+   "look": {
+    "emoji": "🧢",
+    "fit": "dockhand",
+    "head": "captain",
+    "neck": "kerchief",
+    "hair": "#a8742e",
+    "hairStyle": "bun",
+    "skin": 0,
+    "build": "tiny"
+   },
+   "tell": {
+    "strong": [
+     "🧭",
+     "checks compass",
+     "Tina checks a tiny compass on her key ring."
+    ],
+    "weak": [
+     "🎒",
+     "adjusts pack",
+     "Tina adjusts the strap on a bag that isn't there."
+    ],
+    "bluff": [
+     "🐻",
+     "growls",
+     "Tina does a very small bear growl. It's adorable. It's a bluff."
+    ],
+    "l3": "You saw the compass. Most people just see a short lady. Thank you."
+   },
+   "catch": "Small, not slow.",
+   "bio": "Tiny, tough and happiest when the tide is out and the weather is awful. Has survived worse than your all-in.",
+   "lines": [
+    "Small, not slow. Remember that.",
+    "I once spent a week in a marsh with a tarp and a sandwich. Your all-in doesn't scare me.",
+    "Tide's turning. Fold or fish, friend.",
+    "People underestimate me. It's the best seat at the table.",
+    "I can tie a knot, light a fire, and take your blind. Pick one.",
+    {
+     "t": "Say 'cute' one more time and I'll bite your damn ankle.",
+     "r": 1
+    },
+    "I once beat a goose in a fistfight. I wasn't proud. The goose was.",
+    "Call me 'cute' again and I'll show you where the knots go. Not the rope kind.",
+    {
+     "t": "Gordo thinks he's a mountain. I'm the weather that happens on it.",
+     "ref": "gordo"
+    },
+    {
+     "t": "Lisa feeds me like I'm a stray. I let her. The soup's good.",
+     "ref": "lisa"
+    },
+    {
+     "t": "Dock folk are tired. I can tell by the knots. Loose. Everybody's holding on by habit.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "I'm four-eleven and I've beaten up three guys who called me 'cute'. Two of them are still in the hospital. They're fine. They're fucking cute now.",
+     "r": 1
+    },
+    {
+     "t": "Little woman, big bet, bigger balls than any man at this table. Call it, Gordo.",
+     "r": 1
+    },
+    {
+     "t": "I got lost in a swamp for six days and ate a boot. Your all-in is mid-tier terror, honey.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Small, but mine.",
+     "Reel it in.",
+     "Fresh catch."
+    ],
+    "l": [
+     "Rough water.",
+     "I'll be back with a better boat.",
+     "Eh. Seen worse."
+    ],
+    "b": [
+     "Oh, I'm going in.",
+     "Not scared.",
+     "Make my day."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "lisa",
+   "name": "Lisa",
+   "was": [
+    "Nit Nina"
+   ],
+   "home": {
+    "scene": "port",
+    "slot": "Nit Nina"
+   },
+   "role": "Port Meridian. Mother hen: rough at first, then looks after the whole pack.",
+   "style": {
+    "base": "rock",
+    "over": {
+     "t": 0.8,
+     "a": 0.55,
+     "b": 0.02,
+     "f": 1.15,
+     "d": 1000
+    },
+    "skill": 3,
+    "desc": "Careful and watchful: waits for good hands and checks the table is okay"
+   },
+   "look": {
+    "emoji": "👩‍🦰",
+    "fit": "cd_oat",
+    "head": "none",
+    "neck": "wool",
+    "hair": "#8a2b1e",
+    "hairStyle": "curly",
+    "skin": 0,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🧣",
+     "pulls scarf",
+     "Lisa tucks her scarf in, tight. Business."
+    ],
+    "weak": [
+     "☕",
+     "sips",
+     "Lisa sips her tea and looks around to see who needs a refill."
+    ],
+    "bluff": [
+     "🙄",
+     "tuts",
+     "Lisa tuts at somebody's elbow on the table. A distraction."
+    ],
+    "l3": "You noticed the scarf. Sit down, you're thin. I'll get you a plate."
+   },
+   "catch": "Sit up straight and eat something.",
+   "bio": "Rough around the edges on day one, a mother hen by day three. Will tell you off, feed you and fold the nuts to protect your feelings (never).",
+   "lines": [
+    "Sit up straight and eat something. You look like a fold.",
+    "I'm not nice. I'm effective. It looks the same from outside.",
+    "Who's been bullying you? Point. I'll deal with it.",
+    "Left your coat? Take mine. No, take it. Don't argue with me.",
+    "Everybody in this room is somebody's problem. I just adopt them.",
+    {
+     "t": "Eat your damn vegetables. That's not a bluff, that's a warning.",
+     "r": 1
+    },
+    {
+     "t": "Hell no you're not paying. Put your wallet away before I put it somewhere you won't like.",
+     "r": 1
+    },
+    {
+     "t": "I raised four kids, two dogs and a husband. The husband was the hardest. And the dumbest. Love him.",
+     "r": 1
+    },
+    {
+     "t": "Tina's too small to be out in that weather. I give her a hat. She bites the hat. We understand each other.",
+     "ref": "tina"
+    },
+    {
+     "t": "Gordo eats like a horse and tips like a prince. I'd marry him if I weren't already tired of men.",
+     "ref": "gordo"
+    },
+    {
+     "t": "They want to buy the docks? Over my fucking dead body. I'll bring a ladle.",
+     "r": 1,
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "Eat. Sit. Shut up. Cry if you must. Then eat again. Nobody leaves my table unfed or unfucked with, in the nicest way.",
+     "r": 1
+    },
+    {
+     "t": "You call yourself a man? Look at you, you're a stray cat in a trench coat. Come here, have a sausage. Not a euphemism. Mostly.",
+     "r": 1
+    },
+    {
+     "t": "I'll mother you till you cry, and then I'll kick your ass for crying. That's called love, you wet sock.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "There you go, dear.",
+     "Mommy wins this one.",
+     "Eat up."
+    ],
+    "l": [
+     "Hmph. You're lucky I like you.",
+     "Fair enough, dear.",
+     "Next time, chin up."
+    ],
+    "b": [
+     "I'd think twice.",
+     "Don't make me ask you again.",
+     "Mm. I'd fold, sweetheart."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "pat",
+   "name": "Pat",
+   "was": [
+    "Captain Duke"
+   ],
+   "home": {
+    "scene": "bay",
+    "slot": "Captain Duke"
+   },
+   "role": "Neon Bay regular. Party dude.",
+   "style": {
+    "base": "gambler",
+    "over": {
+     "a": 0.7,
+     "b": 0.18,
+     "f": 0.6,
+     "d": 650
+    },
+    "skill": 2,
+    "desc": "The party never stops: loose, playful, plays for fun and buys rounds"
+   },
+   "look": {
+    "emoji": "🥳",
+    "fit": "tee_sweet",
+    "head": "boater",
+    "neck": "none",
+    "hair": "#d8b45a",
+    "hairStyle": "spiky",
+    "skin": 1,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🍻",
+     "goes quiet",
+     "Pat sets down his drink. For Pat, that's a lot."
+    ],
+    "weak": [
+     "🎶",
+     "hums loudly",
+     "Pat hums louder. There's a party in his hand and it's not a good one."
+    ],
+    "bluff": [
+     "🕺",
+     "does a shimmy",
+     "Pat does a tiny shimmy in his seat. Instantly a bluff."
+    ],
+    "l3": "You saw the shimmy! Come here. First round's mine."
+   },
+   "catch": "Is this a party or a poker game? Yes.",
+   "bio": "Brings the party wherever the party isn't yet. Plays loose, laughs at his own losses and has never once left a table quietly.",
+   "lines": [
+    "Is this a party or a poker game? Yes!",
+    "Round's on me! ...Wait, whose round? Doesn't matter. Cheers!",
+    "I only fold when the music stops. Music's still going.",
+    "Neon Bay never sleeps. I do, but only in the bathroom.",
+    "Somebody's birthday? Doesn't matter, it is now.",
+    {
+     "t": "I came for the poker, stayed for the shots, and the poker was the worst part.",
+     "r": 1
+    },
+    "Shots! Who wants shots? You, with the sad face. Shots! I'll do two.",
+    "My last poker game ended with a conga line and a ticket. I'd do it again, I'd just wear different shoes.",
+    "I've lost my phone, my wallet and my shirt. I've never lost the party. Where's the party?",
+    {
+     "t": "Dirt's mean, I'm loud, and between us we're basically one very good bar.",
+     "ref": "dirt"
+    },
+    {
+     "t": "Nick knows everybody. I know everybody's drink. Together we are unstoppable. And a little sticky.",
+     "ref": "nick"
+    },
+    {
+     "t": "The big boardwalk deal? Meh. They said they'd fix the lights. Half of Neon Bay's lights are the damn party.",
+     "r": 1,
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "Last night I woke up in a fountain, in a tux, with a stranger's goat. We'd made promises. I'm honouring them.",
+     "r": 1
+    },
+    {
+     "t": "I'm not drunk, I'm festive. And I'm festive in a way that's technically illegal in three counties. Cheers, you filthy angels.",
+     "r": 1
+    },
+    {
+     "t": "Shots! Shots! If I puke it's a tip! Kidding. It's a tax. Fucking shots!",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "PARTY!",
+     "Round's on me!",
+     "Hell yeah!"
+    ],
+    "l": [
+     "Cheers anyway!",
+     "Worth it for the story.",
+     "Next round!"
+    ],
+    "b": [
+     "Bet bet bet!",
+     "All in the party!",
+     "Raise it, raise the roof!"
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "nick",
+   "name": "Nick",
+   "was": [
+    "Mimi",
+    "Nell"
+   ],
+   "home": {
+    "scene": "bay",
+    "slot": "Mimi",
+    "regular": "nell"
+   },
+   "role": "Neon Bay regular. Crew organiser; knows every mover and shaker in poker.",
+   "style": {
+    "base": "tag",
+    "over": {
+     "t": 0.8,
+     "a": 0.7,
+     "b": 0.04,
+     "d": 950
+    },
+    "skill": 4,
+    "desc": "Tight, informed and chatty: plays few hands and will tell you who just won a bracelet"
+   },
+   "look": {
+    "emoji": "🧐",
+    "fit": "sunday",
+    "head": "newsboy",
+    "neck": "bow",
+    "hair": "#6a4423",
+    "hairStyle": "parted",
+    "skin": 1,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "📱",
+     "checks phone",
+     "Nick glances at his phone as though the news can wait. It can."
+    ],
+    "weak": [
+     "🗞️",
+     "name-drops",
+     "Nick starts a story about who he sat next to in Vegas. It's a weak hand."
+    ],
+    "bluff": [
+     "🤝",
+     "waves at nobody",
+     "Nick waves at someone across the room who isn't there."
+    ],
+    "l3": "Good eye. I know a guy who'd love to hire you. I know a guy who'd love to hire everyone."
+   },
+   "catch": "I know a guy. Actually, I know everyone.",
+   "bio": "Knows the movers and shakers of poker, the people behind them and the dog behind those. Tight player, loud stories, organises the Neon Bay crew when it needs organising.",
+   "lines": [
+    "I know a guy. Actually, I know everyone. Even you, probably. Give me a minute.",
+    "I was at that table in Vegas. Seat four. Ask me who was in seat five.",
+    "Everyone's a mover and shaker if you buy them a coffee first.",
+    "I play tight because I've seen how it ends for the others. I have stories.",
+    "Don't tell Marty I said this, but his bet sizing is a tell.",
+    {
+     "t": "Crew's nervous. Rumour is the boardwalk gets a new owner. I heard it from three guys, so it's probably wrong.",
+     "when": {
+      "ch": 2
+     }
+    },
+    {
+     "t": "Half the 'legends' in poker are one bad beat from sleeping in their car. I know all of them. Love them.",
+     "r": 1
+    },
+    {
+     "t": "Your name's going on a list. Don't worry, it's the good list. The bad list I keep in my head, and it's long, you bastard.",
+     "r": 1
+    },
+    {
+     "t": "I'll tell you something nobody else will. Piss on the rumours. The truth is worse.",
+     "r": 1
+    },
+    {
+     "t": "Skeet and I share a guy. A third guy. We don't talk about it.",
+     "ref": "skeet"
+    },
+    {
+     "t": "Pat's got the energy. I've got the contacts. We're basically a very noisy mafia.",
+     "ref": "pat"
+    },
+    {
+     "t": "Heard from a guy: the Pound's more than a pot. Heard from another guy: the first guy's an idiot. I'm leaning toward the first guy.",
+     "when": {
+      "ch": 4
+     }
+    },
+    {
+     "t": "I know everybody. I've seen the receipts. I've seen the hot tubs. I've seen the mugshots. Don't ask who's in the hot tub. It's a lot of them, and it's a lot.",
+     "r": 1
+    },
+    {
+     "t": "A very famous player once slept in my car. Twice. I got a signed napkin and a rash.",
+     "r": 1
+    },
+    {
+     "t": "Everything I tell you is a secret. Which is why you'll hear it from nine fucking people by Tuesday.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Told you.",
+     "I knew it.",
+     "Name-drop that."
+    ],
+    "l": [
+     "I know a guy who'd have folded.",
+     "Variance, my friend.",
+     "Ouch. Heard about that one."
+    ],
+    "b": [
+     "Don't test me.",
+     "Insider information. I have it.",
+     "Trust me."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "bomber",
+   "name": "Bomber",
+   "was": [
+    "Duke"
+   ],
+   "home": {
+    "scene": "fair",
+    "slot": "Duke"
+   },
+   "role": "Carnival Row regular. Hick, super friendly, calls everything within reason.",
+   "style": {
+    "base": "station",
+    "over": {
+     "t": 0.8,
+     "a": 0.42,
+     "b": 0.03,
+     "f": 0.52,
+     "d": 950
+    },
+    "swing": {
+     "up": 1.35,
+     "d": {
+      "a": 0.3,
+      "b": 0.1,
+      "t": -0.12,
+      "f": -0.1
+     }
+    },
+    "skill": 3,
+    "desc": "Friendly caller who stays in for one more look, and turns dangerous when the chips come his way"
+   },
+   "look": {
+    "emoji": "🤠",
+    "fit": "rolled",
+    "head": "cowboy",
+    "neck": "kerchief",
+    "hair": "#a8742e",
+    "hairStyle": "short",
+    "skin": 0,
+    "build": "big"
+   },
+   "tell": {
+    "strong": [
+     "🤠",
+     "tips hat",
+     "Bomber tips his hat to the pot. It's manners and also a monster."
+    ],
+    "weak": [
+     "🌽",
+     "chews a straw",
+     "Bomber chews a straw faster. Meh hand, friendly face."
+    ],
+    "bluff": [
+     "🎣",
+     "whistles",
+     "Bomber whistles a country tune he doesn't know the words to."
+    ],
+    "l3": "Well, shoot, you caught the whistle. That's mighty fine reading, partner."
+   },
+   "catch": "Well, shoot, I reckon I'll call.",
+   "bio": "Hick in the best possible way: waves at strangers, calls with second pair and feels bad about it. Keep an eye on him when he's running hot.",
+   "lines": [
+    "Well, shoot, I reckon I'll call. Curiosity killed the cat but I ain't no cat.",
+    "Y'all want some jerky? I brought a whole bag. And a spare bag.",
+    "Callin' ain't stupid if you ask nice. That's my theory.",
+    "Careful when I'm running hot. I get lucky and I get mean. Mostly lucky.",
+    "Back home we call this a 'friendly game'. Somebody always ends up crying though.",
+    {
+     "t": "My granddaddy said never trust a man who folds pocket kings. He also said a lot of things about goats.",
+     "r": 1
+    },
+    "I've been called dumb as a box of hammers. Y'all wanna see what hammers can do?",
+    {
+     "t": "Raise a pair of fours on the river? Shit, son, I just might.",
+     "r": 1
+    },
+    {
+     "t": "Gordo and I once ate a whole pig. Between us. In an hour. Held a funeral for the leftovers.",
+     "ref": "gordo"
+    },
+    {
+     "t": "That Bingo kid's a sweet one. I told him cheatin' ain't worth the trouble. He said 'what trouble'. I said 'exactly'.",
+     "ref": "bingo"
+    },
+    {
+     "t": "They want us to cut a deal with a feller in a gold suit? My granddaddy'd turn over in his grave and fart.",
+     "r": 1,
+     "when": {
+      "ch": 2,
+      "side": "dennis"
+     }
+    },
+    {
+     "t": "I'm a simple man. I like my beer cold, my truck loud and my women older than my truck. Pass the jerky.",
+     "r": 1
+    },
+    {
+     "t": "Son, I've been kicked by a mule, a mother-in-law and a mechanical bull. Only one of 'em apologised. It weren't the mother-in-law.",
+     "r": 1
+    },
+    {
+     "t": "Well hell, I got three of a kind and a hard-on for justice. Call that, you city-slickin' sonofabitch.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Well I'll be!",
+     "Hot dog! That's mine!",
+     "Y'all mind if I take that?"
+    ],
+    "l": [
+     "Aw shucks. Fair's fair.",
+     "Reckon that's on me.",
+     "Dang. Good one."
+    ],
+    "b": [
+     "Reckon I'll raise.",
+     "Don't mind if I do.",
+     "I like where this is headed."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "toosha",
+   "name": "Toosha",
+   "was": [
+    "The Dealer",
+    "Pepper"
+   ],
+   "home": {
+    "scene": "fair",
+    "slot": "The Dealer",
+    "regular": "pepper"
+   },
+   "role": "Carnival Row regular. Runs the ticket booth. Can sweet-talk you out of anything.",
+   "style": {
+    "base": "trap",
+    "over": {
+     "t": 0.76,
+     "a": 0.5,
+     "b": 0.18,
+     "f": 0.9,
+     "d": 900
+    },
+    "skill": 4,
+    "desc": "Warm, slow and sneaky: lets you talk yourself into paying her off"
+   },
+   "look": {
+    "emoji": "😍",
+    "fit": "cd_rose",
+    "head": "floppy",
+    "neck": "silk",
+    "hair": "#1c1410",
+    "hairStyle": "long",
+    "skin": 3,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "💋",
+     "blows a kiss",
+     "Toosha blows the pot a kiss. It's a warning."
+    ],
+    "weak": [
+     "💅",
+     "studies nails",
+     "Toosha studies her nails. Nothing to see here, sugar."
+    ],
+    "bluff": [
+     "😇",
+     "angel face",
+     "Toosha wears her most innocent face. It's a lie, and it's gorgeous."
+    ],
+    "l3": "Oh sugar, you saw the kiss. Now I'm going to have to be nice to you."
+   },
+   "catch": "Oh sugar, are you sure?",
+   "bio": "A beautiful soul and a better talker. She can sweet-talk you out of a call, a coat or the last slice of pie, and send you off thanking her.",
+   "lines": [
+    "Oh sugar, are you sure? You look worried. Worried people fold.",
+    "I'm not hustling you. I'm helping you make a choice. My choice.",
+    "Honey, I'd give you a discount, but you're already getting my smile for free.",
+    "I never lie. I just let the silence do it for me.",
+    "You're so sweet. Is that your whole stack? Cute.",
+    {
+     "t": "Oh honey, if charm were chips I'd own the damn building.",
+     "r": 1
+    },
+    "Honey, I'm not saying I'll take your shirt. I'm saying you'll give it to me and thank me for the wrinkles.",
+    "A girl never reveals her hand. Or her age. Or her bank details. Or what's in the purse, sugar.",
+    {
+     "t": "Skeet's got a guy. I've got a smile. Funny, mine always closes the deal.",
+     "ref": "skeet"
+    },
+    {
+     "t": "Gordo's sweet. He'd give me his whole stack if I asked. I haven't asked. Yet. Bless him.",
+     "ref": "gordo"
+    },
+    {
+     "t": "They want to hand us a 'package'. Honey, I've been handed packages. Show me what's in it before I flirt.",
+     "r": 1,
+     "when": {
+      "ch": 3,
+      "tempter": "gilded"
+     }
+    },
+    {
+     "t": "Sugar, if you stare at my chest one more time, the least you can do is tip. I'd say 'call', but you look like you want to say 'please'.",
+     "r": 1
+    },
+    {
+     "t": "I can talk a man out of his money, his pants and his religion, and he'll send me a thank-you card. Try me, handsome.",
+     "r": 1
+    },
+    {
+     "t": "Honey, you're not losing. You're making a very generous donation to my shoe fund. I wear a lot of shoes.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Thank you, sugar.",
+     "Aw, did I win? Lucky me.",
+     "Bless your heart."
+    ],
+    "l": [
+     "Aw, you got me.",
+     "Well, aren't you clever.",
+     "I'll remember that."
+    ],
+    "b": [
+     "Are you sure, sweetheart?",
+     "Oh, I'd fold if I were you.",
+     "Just between us..."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "jermimah",
+   "name": "Jermimah",
+   "was": [
+    "Sly Pete",
+    "Mr. Okafor",
+    "Okafor"
+   ],
+   "home": {
+    "scene": "sov",
+    "slot": "Sly Pete",
+    "regular": "okafor"
+   },
+   "role": "Sovereign City regular. Cigar-smoking old-school tight player. Dry and gruff.",
+   "style": {
+    "base": "nit",
+    "over": {
+     "t": 0.88,
+     "a": 0.55,
+     "b": 0.01,
+     "f": 1.35,
+     "d": 1300
+    },
+    "skill": 5,
+    "desc": "Old-school and patient: folds a mile of hands, then makes you pay for the one he plays"
+   },
+   "look": {
+    "emoji": "🧓",
+    "fit": "count",
+    "head": "gambler",
+    "neck": "string",
+    "hair": "#c9c9d4",
+    "hairStyle": "bald",
+    "skin": 3,
+    "build": "normal",
+    "acc": [
+     "cigar"
+    ]
+   },
+   "tell": {
+    "strong": [
+     "🚬",
+     "rolls the cigar",
+     "Jermimah rolls the cigar to the other side of his mouth. Slowly."
+    ],
+    "weak": [
+     "😑",
+     "sighs smoke",
+     "Jermimah exhales a long, disappointed cloud. He's not happy with that hand."
+    ],
+    "bluff": [
+     "🫥",
+     "stares",
+     "Jermimah stares at nothing. He never stares at nothing."
+    ],
+    "l3": "You saw the cigar. Don't make a thing of it. I'll buy you a drink. Once."
+   },
+   "catch": "Hmph.",
+   "bio": "Coolest cigar-smoking tight player at the table and the only man who can make 'hmph' mean three different things. Gruff, dry and secretly a pushover for anyone who actually learns the game.",
+   "lines": [
+    "Hmph.",
+    "Fifty years playing. I've folded more hands than you've been dealt.",
+    "Don't talk. Play. Talking's for people with weak hands.",
+    "Sit down, kid. No, not there, that's Penny's. Next one over. She'll be back.",
+    "This cigar is older than your strategy. Treat it with respect.",
+    {
+     "t": "I'd give you advice but you'd ignore it. Everyone does. Then they come back, tail between their legs, bitching. Happens every Tuesday.",
+     "r": 1
+    },
+    {
+     "t": "Penny's soup is the only thing in this building I'd fold for. Don't tell her.",
+     "ref": "penny"
+    },
+    {
+     "t": "Mm. A building with a memory. I knew a doorman once who said that. Spent forty years proving it.",
+     "when": {
+      "ch": 5
+     }
+    },
+    "You bet like a man who just discovered money. Sit down. Hmph. Sit.",
+    {
+     "t": "Butch smokes like a chimney and plays like a monk. I'd say he's all right. I'd also say it over his dead body.",
+     "r": 1,
+     "ref": "butch"
+    },
+    {
+     "t": "Penny put sugar in my coffee again. I said nothing. I drank it. That's love, kid, and it tastes like diabetes.",
+     "r": 1,
+     "ref": "penny"
+    },
+    {
+     "t": "Wins? Hmph. Losses? Hmph. Bad beat? Hmph, goddammit. Different hmphs. Learn them.",
+     "r": 1
+    },
+    {
+     "t": "Tell Dennis I don't take meetings. I take pots.",
+     "when": {
+      "ch": 4,
+      "side": "dennis"
+     }
+    },
+    {
+     "t": "Fifty years of marriage, forty-nine of them in a stalemate. Best damn tie game of my life.",
+     "r": 1
+    },
+    {
+     "t": "Kid, I've had cigars with more personality than your whole bloodline. And mine's been dead since Tuesday. Hmph.",
+     "r": 1
+    },
+    {
+     "t": "Fold your damn cards and quit making that face. You look like a constipated heron.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Hmph. As expected.",
+     "Pay the old man.",
+     "Mm."
+    ],
+    "l": [
+     "Hmph. Lucky.",
+     "Good hand. Don't let it go to your head.",
+     "Fine."
+    ],
+    "b": [
+     "You sure about that?",
+     "Think hard, kid.",
+     "Hmph."
+    ]
+   },
+   "rel": [
+    {
+     "to": "penny",
+     "kind": "spouse"
+    }
+   ],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "penny",
+   "name": "Penny",
+   "was": [
+    "Dee"
+   ],
+   "home": {
+    "scene": "sov",
+    "slot": "Dee"
+   },
+   "role": "Sovereign City. Sweet lady, poker host; married to Jermimah.",
+   "style": {
+    "base": "bal",
+    "over": {
+     "t": 0.7,
+     "a": 0.55,
+     "b": 0.05,
+     "f": 1.05,
+     "d": 1000
+    },
+    "skill": 3,
+    "desc": "Warm, steady host who plays fair and never wants to see anybody out of chips"
+   },
+   "look": {
+    "emoji": "👵",
+    "fit": "cd_lav",
+    "head": "none",
+    "neck": "none",
+    "hair": "#c9c9d4",
+    "hairStyle": "bun",
+    "skin": 0,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🍪",
+     "offers a cookie",
+     "Penny offers everyone a cookie. She has the nuts."
+    ],
+    "weak": [
+     "🫖",
+     "fusses",
+     "Penny fusses with the teapot. She'd rather not play this one."
+    ],
+    "bluff": [
+     "🧶",
+     "holds her breath",
+     "Penny holds her breath, poor thing, and goes pink."
+    ],
+    "l3": "You noticed the cookie! That's the nicest thing anyone's said today. Have two."
+   },
+   "catch": "Everybody got a seat? Everybody got a drink?",
+   "bio": "Hosts the lounge game like it's her own living room: seats, snacks and a kind word. Married to Jermimah and the only person he listens to.",
+   "lines": [
+    "Everybody got a seat? Everybody got a drink? Good.",
+    "Jermimah says I'm too soft. Jermimah says that while eating my soup.",
+    "Don't mind him. He's a grump. He's also mine.",
+    "House rule: nobody leaves hungry or humiliated. Mostly hungry.",
+    "Play your cards, dear, I'll hold your coat.",
+    {
+     "t": "He proposed over a bad beat. Said it was the best hand he ever lost.",
+     "ref": "jermimah"
+    },
+    {
+     "t": "I'm sweet, dear. I'm not stupid. If you cheat at my table I'll end you with a casserole dish.",
+     "r": 1
+    },
+    {
+     "t": "Jermimah's a grump with a heart of gold and the bedside manner of a bag of nails. I'd marry him again. Twice.",
+     "ref": "jermimah"
+    },
+    {
+     "t": "The cigar smell is in everything. The couch, the curtains, the damn dog. I've stopped noticing. That's marriage.",
+     "r": 1
+    },
+    {
+     "t": "Theresa and I trade seating charts like baseball cards. She's a good organiser. I'm better. Don't tell her.",
+     "ref": "theresa"
+    },
+    {
+     "t": "Sparks fixed the lamp again. Bless him. It's been 'fixed' nine times. It's a ritual now.",
+     "ref": "sparks"
+    },
+    {
+     "t": "Rich folks buying up the whole block. I've seen it before. They always want to 'improve' the soup.",
+     "when": {
+      "ch": 4
+     }
+    },
+    {
+     "t": "Jermimah's a bastard and I love him. We're a matched set. I'm the sweet, he's the sour. Together we make a nice damn cocktail.",
+     "r": 1
+    },
+    {
+     "t": "I've seen things at this table I can't unsee. Fred and the rubber duck. Doreen and the gravy. I'm sworn to secrecy and a little sick.",
+     "r": 1
+    },
+    {
+     "t": "At seventy-four I've earned the right to say 'fuck' in a casserole voice. Fuck. See? Cosy.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Oh, lovely!",
+     "Well, I never.",
+     "Thank you, dears."
+    ],
+    "l": [
+     "Oh, well played.",
+     "I'll put the kettle on.",
+     "Good for you, dear."
+    ],
+    "b": [
+     "Just a little raise.",
+     "Oh, I'm feeling confident.",
+     "Biscuit, anyone?"
+    ]
+   },
+   "rel": [
+    {
+     "to": "jermimah",
+     "kind": "spouse"
+    }
+   ],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "sparks",
+   "name": "Sparks",
+   "was": [
+    "Professor"
+   ],
+   "home": {
+    "scene": "sov",
+    "slot": "Professor"
+   },
+   "role": "Sovereign City. Skinny, solid skills, helps games run; married to Theresa.",
+   "style": {
+    "base": "tag",
+    "over": {
+     "t": 0.72,
+     "a": 0.82,
+     "b": 0.06,
+     "d": 850
+    },
+    "skill": 4,
+    "desc": "Wiry and precise: tight-aggressive, reliable, nothing fancy"
+   },
+   "look": {
+    "emoji": "🤓",
+    "fit": "cd_prep",
+    "head": "none",
+    "neck": "bow",
+    "hair": "#2c2c3c",
+    "hairStyle": "parted",
+    "skin": 1,
+    "build": "tall"
+   },
+   "tell": {
+    "strong": [
+     "⚡",
+     "drums fingers",
+     "Sparks drums his fingers fast. Electric."
+    ],
+    "weak": [
+     "📏",
+     "straightens chips",
+     "Sparks squares his chips twice. Nothing happening up top."
+    ],
+    "bluff": [
+     "🤏",
+     "pinches nose",
+     "Sparks pinches the bridge of his nose and sighs. Overacting."
+    ],
+    "l3": "You saw the fingers. Theresa is going to be insufferable about this. Thank you."
+   },
+   "catch": "Let me help with that.",
+   "bio": "Skinny, solid and everywhere at once: setting up chairs, fixing the lights, explaining the rule he already explained. Gets the games going.",
+   "lines": [
+    "Let me help with that. No, really. I can. Let me.",
+    "I fixed the lamp, the chairs and the dealer's cufflink. Ask me about the dealer's cufflink.",
+    "Theresa organises. I fix. It's a perfect marriage and a bad business.",
+    "Nobody ever thanks the guy who sets the chairs. So thank me. Now.",
+    "I'm skinny, not weak. I could still lift this table. I won't.",
+    {
+     "t": "Theresa says I overthink. Theresa overthinks me thinking.",
+     "ref": "theresa"
+    },
+    "Sparks, because I got zapped once at a wedding. Long story. The bride is fine.",
+    {
+     "t": "Theresa says I'm 'good with my hands'. At the table. That's what she meant. It's a table thing.",
+     "ref": "theresa"
+    },
+    {
+     "t": "I've been up a ladder so long I forgot what the floor looks like. It's fine. It's fucking fine.",
+     "r": 1
+    },
+    {
+     "t": "Jermimah says I fidget. I say I'm 'activated'. He says 'hmph'. I take that as a win.",
+     "ref": "jermimah"
+    },
+    {
+     "t": "Penny lets me fix the oven. Don't tell Theresa. She thinks the oven is fine.",
+     "ref": "penny"
+    },
+    {
+     "t": "They keep saying 'build it bigger'. I keep asking who's gonna fix it when it breaks. Silence. Always silence.",
+     "when": {
+      "ch": 4
+     }
+    },
+    {
+     "t": "I'm a good lay. Of cable. Cable-laying. I do electrics. Jesus, Theresa, stop laughing.",
+     "r": 1
+    },
+    {
+     "t": "Theresa says I'm hung like a fuse box. Small, important, and she's always checking it. I don't know if that's a compliment.",
+     "r": 1
+    },
+    {
+     "t": "I've been shocked at three weddings and two funerals. The funerals were funnier.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Good.",
+     "Another one.",
+     "Clean win."
+    ],
+    "l": [
+     "Fair.",
+     "I'll fix it next hand.",
+     "Noted."
+    ],
+    "b": [
+     "Tidy raise.",
+     "I like the numbers.",
+     "Count me in."
+    ]
+   },
+   "rel": [
+    {
+     "to": "theresa",
+     "kind": "spouse"
+    }
+   ],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "theresa",
+   "name": "Theresa",
+   "was": [
+    "Vegas Vera"
+   ],
+   "home": {
+    "scene": "sov",
+    "slot": "Vegas Vera"
+   },
+   "role": "Sovereign City. Soft player, no slouch; game organizer; married to Sparks.",
+   "style": {
+    "base": "trap",
+    "over": {
+     "t": 0.74,
+     "a": 0.5,
+     "b": 0.08,
+     "f": 0.95,
+     "d": 1000
+    },
+    "skill": 3,
+    "desc": "Soft-spoken and underrated: friendly bets that quietly add up"
+   },
+   "look": {
+    "emoji": "🙂",
+    "fit": "cd_sage",
+    "head": "floppy",
+    "neck": "none",
+    "hair": "#6a4423",
+    "hairStyle": "long",
+    "skin": 1,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🗒️",
+     "checks list",
+     "Theresa glances at her seating list. Calm. Strong."
+    ],
+    "weak": [
+     "🫣",
+     "apologizes",
+     "Theresa says 'sorry' to her own cards."
+    ],
+    "bluff": [
+     "📣",
+     "announces",
+     "Theresa announces a new rule nobody voted on. Distracting."
+    ],
+    "l3": "You caught the clipboard. It's the best tool I own. Please don't tell Sparks."
+   },
+   "catch": "Okay, everyone, listen up.",
+   "bio": "Runs the schedule, the sign-up sheet and everyone's mood. Plays soft and friendly until you notice she has all the chips.",
+   "lines": [
+    "Okay everyone, listen up. Seats, snacks, then cards.",
+    "I'm a soft player. Ask the guy who just lost to me.",
+    "Sparks fixes the lamps, I fix the people.",
+    "I organised this tournament and I'm still in it. That's called leverage.",
+    "Put your phones away. Yes you, Vance. No, Vance, I can see it.",
+    {
+     "t": "Sparks says I never relax. I schedule relaxing. Thursday, four to five.",
+     "ref": "sparks"
+    },
+    {
+     "t": "If you want to be mad at someone, be mad at the blinds. I just run the damn thing.",
+     "r": 1
+    },
+    "I will end you with a spreadsheet. I'm not even joking. I will color-code your sins.",
+    {
+     "t": "Sparks says I'm bossy. I say I'm 'the reason this goddamn thing starts on time'.",
+     "r": 1,
+     "ref": "sparks"
+    },
+    {
+     "t": "Penny and I swap tricks. She feeds them, I schedule them. Together we run this town. Quietly.",
+     "ref": "penny"
+    },
+    {
+     "t": "Vance, phone. Vance. VANCE. Fine. Cry about it.",
+     "ref": "vance"
+    },
+    {
+     "t": "Rich folks keep rewriting my schedule. Do they know what a Tuesday costs?",
+     "when": {
+      "ch": 4
+     }
+    },
+    {
+     "t": "I run the schedule, the group chat and the man. All three are fucking exhausting.",
+     "r": 1
+    },
+    {
+     "t": "Sparks says I'm a control freak. I say 'baby, tell me what to do with my hands.' He's quiet now.",
+     "r": 1
+    },
+    {
+     "t": "Don't mistake soft for easy. Soft is how I get you to the river. Then I'll fuck up your whole night.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Thank you, everyone.",
+     "Oh! That's mine.",
+     "Sorry, sorry."
+    ],
+    "l": [
+     "Good for you.",
+     "That's fine. Scheduled.",
+     "Well played."
+    ],
+    "b": [
+     "Okay, raise.",
+     "I like it.",
+     "Please don't call."
+    ]
+   },
+   "rel": [
+    {
+     "to": "sparks",
+     "kind": "spouse"
+    }
+   ],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "vance",
+   "name": "Vance",
+   "was": [
+    "Tycoon Tate"
+   ],
+   "home": {
+    "scene": "sov",
+    "slot": "Tycoon Tate"
+   },
+   "role": "Sovereign City. Young kid who stares at his phone. Very nice.",
+   "style": {
+    "base": "timid",
+    "over": {
+     "t": 0.8,
+     "a": 0.45,
+     "b": 0.02,
+     "f": 1.1,
+     "d": 1400
+    },
+    "skill": 2,
+    "desc": "Polite and distracted: plays one eye on the phone and folds more than he should"
+   },
+   "look": {
+    "emoji": "📱",
+    "fit": "tee_cola",
+    "head": "beanie",
+    "neck": "none",
+    "hair": "#3b2414",
+    "hairStyle": "short",
+    "skin": 2,
+    "build": "kid",
+    "acc": [
+     "phone"
+    ]
+   },
+   "tell": {
+    "strong": [
+     "📱",
+     "looks up",
+     "Vance looks up from the phone. Whoa. Strong."
+    ],
+    "weak": [
+     "😴",
+     "scrolls",
+     "Vance keeps scrolling. Nothing in the hand either."
+    ],
+    "bluff": [
+     "🙈",
+     "hides screen",
+     "Vance angles the phone away like a vault."
+    ],
+    "l3": "Oh, you noticed? That's... honestly impressive. I mostly don't notice anything. Thanks."
+   },
+   "catch": "Sorry, one sec, just replying to this.",
+   "bio": "Young, very nice, permanently looking at the phone. Is mostly present. Genuinely sweet and apologises when he wins.",
+   "lines": [
+    "Sorry, one sec, just replying to this.",
+    "Oh hey! You're up? I'm up. I mean, I'm here. Sorry.",
+    "Did I miss a bet? Everyone's looking at me. Why is everyone looking at me.",
+    "Theresa says no phones. I said it's for the clock. It is for the clock. And Reddit.",
+    "I won? Sorry! Sorry. Thank you.",
+    {
+     "t": "Everyone's talking about the big building and a statue. Is that a game? I'm only on level three.",
+     "when": {
+      "ch": 4
+     }
+    },
+    "My phone just said 'you're one of the worst card players in the room.' It's a fitness app. I don't know why.",
+    "Sorry, I zoned out. It's not you. It's the notifications. It's also kind of you. Sorry.",
+    {
+     "t": "Theresa took my phone. I felt naked. Like, emotionally. And legally. Is she allowed to do that?",
+     "r": 1,
+     "ref": "theresa"
+    },
+    {
+     "t": "Jerri asked me to 'sit on her lap' to read the cards. I sat on a stool. I'm scared. Pray for me.",
+     "r": 1,
+     "ref": "jerri"
+    },
+    {
+     "t": "Jermimah looked at me once. It was the longest second of my life. I folded my phone and my hand.",
+     "ref": "jermimah"
+    },
+    {
+     "t": "Sorry, I'm getting like eleven texts about a statue. Is the statue a person? Does the statue play?",
+     "when": {
+      "ch": 5
+     }
+    },
+    "Everybody says the building's bad. My feed says the building's trending. I can't tell. Sorry.",
+    {
+     "t": "My last three dates ghosted me. I texted back 'u up'. Wrong chat. Everyone saw. It was my aunt.",
+     "r": 1
+    },
+    {
+     "t": "I swiped right on a lady and it was Theresa's mom. She says she's flattered. I'm in a shame spiral. Sorry.",
+     "r": 1
+    },
+    {
+     "t": "My Wi-Fi's down so I'm forced to interact with humans, and I swear to God it smells like cigar in here and regret.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Oh! Sorry!",
+     "I won? Cool.",
+     "Thanks, everyone."
+    ],
+    "l": [
+     "No worries!",
+     "Fair, fair.",
+     "Oh well."
+    ],
+    "b": [
+     "Um, raise?",
+     "I think I like it.",
+     "Sorry, is that okay?"
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "jerri",
+   "name": "Jerri",
+   "was": [
+    "Lady Aurelia"
+   ],
+   "home": {
+    "scene": "sov",
+    "slot": "Lady Aurelia"
+   },
+   "role": "Sovereign City. Cheeky, flirty old lady.",
+   "style": {
+    "base": "gambler",
+    "over": {
+     "t": 0.55,
+     "a": 0.62,
+     "b": 0.14,
+     "f": 0.65,
+     "d": 800
+    },
+    "skill": 3,
+    "desc": "Loose and playful: plays lots of hands for the company and the compliments"
+   },
+   "look": {
+    "emoji": "😘",
+    "fit": "cd_heart",
+    "head": "floppy",
+    "neck": "silk",
+    "hair": "#c9c9d4",
+    "hairStyle": "curly",
+    "skin": 0,
+    "build": "tiny"
+   },
+   "tell": {
+    "strong": [
+     "💅",
+     "fluffs hair",
+     "Jerri fluffs her hair and looks around for her audience."
+    ],
+    "weak": [
+     "🍸",
+     "orders a drink",
+     "Jerri orders a drink mid-hand. The hand isn't worth finishing."
+    ],
+    "bluff": [
+     "😘",
+     "winks",
+     "Jerri winks at somebody at the table, then at you. It's a bluff and a proposal."
+    ],
+    "l3": "Oh, you spotted the wink! Cheeky. Come sit by me, I don't bite. Hard."
+   },
+   "catch": "Come sit by me, handsome.",
+   "bio": "Cheeky, flirty and fearless. Has outlived three husbands, two bad knees and a lot of men who thought she was the soft touch. Everyone's grandmother, if grandma had a wicked streak.",
+   "lines": [
+    "Come sit by me, handsome. I don't bite. Hard.",
+    "At my age, honey, everything's a bluff. Including the hair.",
+    "I've buried three husbands and not one of them could play. You've got potential.",
+    {
+     "t": "The only thing I like tight is a jacket, darling. Or a poker hand. Or... well.",
+     "r": 1
+    },
+    {
+     "t": "Is that a flush draw or are you just happy to see me?",
+     "r": 1
+    },
+    "Oh, to be seventy again! ...I was awful at seventy. Eighty is the sweet spot.",
+    {
+     "t": "The statue's got nice shoulders. Naite, was it? Shame about the cardigan.",
+     "when": {
+      "ch": 5
+     }
+    },
+    "Sit on my left, handsome. Everything good on me is on the left.",
+    {
+     "t": "A gentleman once said I was 'too much'. I said 'honey, I'm a fucking buffet'. He's still thinking about it.",
+     "r": 1
+    },
+    {
+     "t": "Vance is a doll. I asked him to hold my drink and my hand. He held neither. He held his phone. I'm wounded.",
+     "ref": "vance"
+    },
+    {
+     "t": "Jermimah has the cigar and the gravitas. I have the cleavage and the gossip. We're an act.",
+     "ref": "jermimah"
+    },
+    {
+     "t": "Dennis has charm. Wildman has hope. I'm Jerri. I have both, and a flask.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "My late husbands were all gentlemen. Two died happy. One died surprised. I won't say how.",
+     "r": 1
+    },
+    {
+     "t": "I'm seventy-nine and I've still got my own teeth, my own hips and a very long list of men who owe me an apology. And dinner.",
+     "r": 1
+    },
+    {
+     "t": "Is that a pocket pair, or are you pleased to see me? Don't answer. Both answers are depressing. Raise.",
+     "r": 1
+    },
+    {
+     "t": "When I say 'pull up a chair', I mean it politely. When I say 'pull up a chair, handsome', I mean it hungry.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Oh, darling!",
+     "Too easy, sugar.",
+     "Now buy me a drink."
+    ],
+    "l": [
+     "Well played, handsome.",
+     "Oh, you scamp.",
+     "I'll get you next time."
+    ],
+    "b": [
+     "Feeling lucky, darling?",
+     "Fold, handsome, fold.",
+     "Oh, come on in..."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "roy",
+   "name": "Roy",
+   "was": [
+    "Mags"
+   ],
+   "home": {
+    "scene": "town",
+    "slot": "regular",
+    "regular": "mags"
+   },
+   "role": "Poker Town regular. Sady's father: big guy, plays a lot, mentor to greener players.",
+   "style": {
+    "base": "bal",
+    "over": {
+     "t": 0.7,
+     "a": 0.78,
+     "b": 0.06,
+     "f": 1,
+     "d": 900
+    },
+    "skill": 4,
+    "desc": "Big-hearted veteran who plays a ton of hands and explains every one of them afterwards"
+   },
+   "look": {
+    "emoji": "👨",
+    "fit": "tee_chip",
+    "head": "newsboy",
+    "neck": "none",
+    "hair": "#c9c9d4",
+    "hairStyle": "short",
+    "skin": 1,
+    "build": "big"
+   },
+   "tell": {
+    "strong": [
+     "🧢",
+     "tugs cap",
+     "Roy tugs his cap down, serious as a church."
+    ],
+    "weak": [
+     "🍪",
+     "chews",
+     "Roy chews the inside of his cheek and mumbles about the old days."
+    ],
+    "bluff": [
+     "🪑",
+     "shifts",
+     "Roy shifts in his chair like it's suddenly too small."
+    ],
+    "l3": "You saw the cap. Sady never caught that, not in twenty years. Don't tell her I said so."
+   },
+   "catch": "Sit, kid. I'll show you.",
+   "bio": "Sady's dad. Big guy, big heart, plays a lot of hands and teaches the greener players with a patience he never had with his own kid. Knits when he's nervous, and will never admit it.",
+   "lines": [
+    "Sit, kid. I'll show you. No charge.",
+    "Sady got her game from me. Don't tell her. She thinks she invented it.",
+    "Every pro was a donkey once. I've got the photos to prove it.",
+    "I play a lot of hands. It's not a leak. It's a lifestyle.",
+    "The trick to poker is patience. The trick to patience is a big lunch.",
+    {
+     "t": "My daughter's the best player in this room. Hard to teach somebody who's already better, so I just make soup.",
+     "ref": "sady"
+    },
+    {
+     "t": "Don't fold your ace-king. Even if somebody's yelling. Especially if somebody's yelling. Dammit, Dennis.",
+     "r": 1
+    },
+    {
+     "t": "My daughter's mouth gets worse every year. I'd say it's my fault, but her mother says it's all me. Hell, it's all me.",
+     "r": 1,
+     "ref": "sady"
+    },
+    {
+     "t": "I've seen kids come in here shaking, leave bluffing, and quit swearing by Thursday. I take credit. All of it.",
+     "r": 1
+    },
+    {
+     "t": "Sady taught ME a thing last week. I said 'where'd you learn that'. She said 'from you, Dad, but better'. Damn kid.",
+     "ref": "sady"
+    },
+    {
+     "t": "Dennis wanted me to 'join the team'. I told him I don't play on a team that doesn't share the pot.",
+     "when": {
+      "ch": 2,
+      "side": "dennis"
+     }
+    },
+    {
+     "t": "Teach them to play. Teach them to share. That's the job. The rest is just soup.",
+     "when": {
+      "ch": 4
+     }
+    },
+    {
+     "t": "I've taught half this room to play poker and the other half to quit swearing. Neither stuck, you ungrateful pricks.",
+     "r": 1
+    },
+    {
+     "t": "Sady cusses like a docker. I taught her every word. Then I forgot which ones. Now it's just the whole damn dictionary.",
+     "r": 1
+    },
+    {
+     "t": "Big guy rule: if you're gonna sit on a chair, check the chair first. If you're gonna sit on a bluff, check the bluff. Both can break your fucking back.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "That's how it's done, kid.",
+     "Learn from that one.",
+     "Thank you very much."
+    ],
+    "l": [
+     "Good, good. Pay attention.",
+     "That's a lesson, not a loss.",
+     "Fair enough."
+    ],
+    "b": [
+     "Watch this, kid.",
+     "Never doubted it.",
+     "Here's the lesson."
+    ]
+   },
+   "rel": [
+    {
+     "to": "sady",
+     "kind": "parent"
+    }
+   ],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "val",
+   "name": "Val",
+   "was": [],
+   "home": {
+    "scene": "town",
+    "at": [
+     18,
+     11
+    ]
+   },
+   "role": "Poker Town. Aka Princess. Solid player who keeps the game going; Wildman is smitten.",
+   "style": {
+    "base": "bal",
+    "over": {
+     "t": 0.72,
+     "a": 0.76,
+     "b": 0.07,
+     "d": 850
+    },
+    "skill": 4,
+    "desc": "Solid, sensible and fair: keeps the game running and takes your chips politely"
+   },
+   "look": {
+    "emoji": "👩",
+    "fit": "cd_check",
+    "head": "none",
+    "neck": "silk",
+    "hair": "#2c2c3c",
+    "hairStyle": "long",
+    "skin": 1,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "💍",
+     "spins ring",
+     "Val spins a ring on her finger. The good kind of nervous."
+    ],
+    "weak": [
+     "👑",
+     "touches crown pin",
+     "Val touches the little crown pin on her collar. Nothing to it."
+    ],
+    "bluff": [
+     "🙂",
+     "perfect smile",
+     "Val smiles perfectly. Too perfectly."
+    ],
+    "l3": "You saw the ring! Okay, you're good. Wildman owes you a drink for noticing."
+   },
+   "catch": "Come on, people, let's keep it moving.",
+   "bio": "Some call her Princess; only Wildman says it without flinching. A solid player who keeps the table moving, the dealer honest and the conversation civil. Wildman has been infatuated since 2019.",
+   "lines": [
+    "Come on, people, let's keep it moving. I've got a bus to catch in a decade.",
+    "Princess? Only Wildman gets to say that. And he says it like a prayer. Sweet. Exhausting.",
+    "Good players don't need luck. They need a seat and a schedule.",
+    {
+     "t": "Wildman brings me a cupcake every Friday. I've never told him I'm allergic to frosting. It's the nicest thing anyone does.",
+     "ref": "wildman"
+    },
+    "Cards don't care about your feelings. That's why I like them.",
+    {
+     "t": "If one more guy tells me 'nice hand, Princess' in that voice, I'll make him wear his chips.",
+     "r": 1
+    },
+    {
+     "t": "Wildman called me 'Princess' and I didn't throw a chair. That's growth, that is.",
+     "ref": "wildman"
+    },
+    {
+     "t": "The man has a crush the size of Texas and the grace of a dropped tray. Bless him, and fuck me, I find it endearing.",
+     "r": 1,
+     "ref": "wildman"
+    },
+    "Don't thank me for dealing. Thank me for not smacking you. I'm very tired.",
+    {
+     "t": "Liz and I have a rule: no men in the powder room and no mercy at the table.",
+     "ref": "liz"
+    },
+    {
+     "t": "Tori and Virgil keep the game honest. I keep them honest. It's a circle of trust and sarcasm.",
+     "ref": "tori"
+    },
+    {
+     "t": "Wildman brought me a cupcake. I took a bite. He nearly cried. It's a problem. And also it's very sweet.",
+     "when": {
+      "ch": 2,
+      "side": "wildman"
+     }
+    },
+    {
+     "t": "Nobody's lived until they've had Wildman stammer a proposal through a mouthful of cupcake. I wanted to cry. And then I wanted to marry the cupcake.",
+     "r": 1,
+     "ref": "wildman"
+    },
+    {
+     "t": "Keep your eyes on the cards, not on my ass. I can feel it. It's like a tiny, hopeful sunbeam.",
+     "r": 1
+    },
+    {
+     "t": "Princess? Call me that again and I'll show you a queen. Shaped like a boot. Pointing at your arse.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Thank you.",
+     "Keep it moving.",
+     "Nice try."
+    ],
+    "l": [
+     "Good hand.",
+     "Fine. Deal.",
+     "Well played."
+    ],
+    "b": [
+     "I'll make it interesting.",
+     "Pay to see it.",
+     "Your move."
+    ]
+   },
+   "rel": [
+    {
+     "to": "wildman",
+     "kind": "admirer"
+    }
+   ],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "liz",
+   "name": "Liz",
+   "was": [],
+   "home": {
+    "scene": "town",
+    "at": [
+     14.5,
+     12
+    ]
+   },
+   "role": "Poker Town. Spicy, tight-aggressive; married to Dennis.",
+   "style": {
+    "base": "tag",
+    "over": {
+     "t": 0.7,
+     "a": 0.9,
+     "b": 0.06,
+     "f": 1,
+     "d": 720
+    },
+    "skill": 4,
+    "desc": "Fiery and precise: few hands, big raises and a look that says 'try me'"
+   },
+   "look": {
+    "emoji": "👩‍🦱",
+    "fit": "tee_cherry",
+    "head": "none",
+    "neck": "kerchief",
+    "hair": "#1c1410",
+    "hairStyle": "curly",
+    "skin": 2,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🌶️",
+     "pushes hot sauce",
+     "Liz slides the hot sauce away from her stack. She's going to need her hands."
+    ],
+    "weak": [
+     "💍",
+     "twists ring",
+     "Liz twists her wedding ring. She wants to be home."
+    ],
+    "bluff": [
+     "🔥",
+     "raises eyebrow",
+     "Liz raises one eyebrow, slowly. Pure theatre."
+    ],
+    "l3": "You saw the hot sauce! Okay. Okay, mijo. You can sit at my table."
+   },
+   "catch": "Ay, no. Not this hand.",
+   "bio": "Dennis's wife and the one person who isn't charmed by him. Plays tight and hits hard, runs a tight ship and a spicy kitchen. If she's raising, believe her.",
+   "lines": [
+    "Ay, no. Not this hand. Fold, mijo, it's kinder.",
+    "Dennis talks sweet. I raise. That's why we work.",
+    "Tight is right. Aggressive is better. Both is me.",
+    {
+     "t": "Married to Dennis? Yes. He says he lets me win. He's lying, and he knows it, and he buys me flowers anyway.",
+     "ref": "dennis"
+    },
+    "I don't bluff much. When I do, it's a work of art.",
+    {
+     "t": "Dennis says I'm a handful. I say he's lucky I only use one.",
+     "r": 1
+    },
+    "I've seen better hands on a lazy tortoise, honey. Bet something real.",
+    {
+     "t": "My husband thinks he's a lover and a fighter. He's a hugger and a quitter. I adore the idiot.",
+     "r": 1,
+     "ref": "dennis"
+    },
+    {
+     "t": "Dennis tried to bluff me last night. In bed. I raised, he folded, and I'm still not talking to him. Kidding. I'm talking a lot.",
+     "r": 1,
+     "ref": "dennis"
+    },
+    "Spicy? You haven't seen spicy. I once raised a man into a corner and he thanked me for it.",
+    {
+     "t": "Val and I trade rules for men like trading cards. 'Never trust a handsome idiot.' 'He's usually married to me.'",
+     "r": 1,
+     "ref": "val"
+    },
+    {
+     "t": "Dennis has a new deal. He says it's 'a once in a lifetime'. I say that's what he said about the boat.",
+     "when": {
+      "ch": 2,
+      "side": "dennis"
+     },
+     "ref": "dennis"
+    },
+    {
+     "t": "My husband wants to build the bigger table. I'm already sitting at it, and it's not big enough for his ego.",
+     "when": {
+      "ch": 3
+     },
+     "ref": "dennis"
+    },
+    {
+     "t": "Dennis is a handsome idiot with a good tailor and no discipline. I married him for the hands. The card hands, pervertido.",
+     "r": 1,
+     "ref": "dennis"
+    },
+    {
+     "t": "Ay, you want to bluff me? I've been bluffed by better men in worse bedrooms. Fold, cabrón.",
+     "r": 1
+    },
+    {
+     "t": "Spicy is not a personality. It's a warning. Chinga, you're sweating already.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Ay, thank you.",
+     "Pay the lady.",
+     "Too easy."
+    ],
+    "l": [
+     "Okay. Okay. Fine.",
+     "You got lucky, mijo.",
+     "Next hand."
+    ],
+    "b": [
+     "Try me.",
+     "Raise. Don't test me.",
+     "You sure?"
+    ]
+   },
+   "rel": [
+    {
+     "to": "dennis",
+     "kind": "spouse"
+    }
+   ],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "tori",
+   "name": "Tori",
+   "was": [],
+   "home": {
+    "scene": "town",
+    "at": [
+     12.5,
+     7
+    ]
+   },
+   "role": "Poker Town. Dealer and poker host, very helpful.",
+   "style": {
+    "base": "bal",
+    "over": {
+     "t": 0.7,
+     "a": 0.6,
+     "b": 0.05,
+     "f": 1.05,
+     "d": 800
+    },
+    "skill": 3,
+    "desc": "The friendliest dealer you will ever play: fair, fast and cheerful"
+   },
+   "look": {
+    "emoji": "🙂",
+    "fit": "cd_prep",
+    "head": "none",
+    "neck": "bow",
+    "hair": "#8a2b1e",
+    "hairStyle": "bun",
+    "skin": 0,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🃏",
+     "shuffles twice",
+     "Tori riffles the deck twice, brisk and cheerful."
+    ],
+    "weak": [
+     "📋",
+     "checks sign-up",
+     "Tori glances at the sign-up sheet. Hand's a dud."
+    ],
+    "bluff": [
+     "🎴",
+     "cuts the deck",
+     "Tori cuts a perfectly good deck for no reason at all."
+    ],
+    "l3": "You caught the shuffle! Great eye. Want a hand with the next table?"
+   },
+   "catch": "Cards in the air! Who needs a seat?",
+   "bio": "Poker dealer and host with the best shuffle in town. Always helping somebody find a seat, a snack or the rules. Fair, fast and relentlessly kind.",
+   "lines": [
+    "Cards in the air! Who needs a seat?",
+    "Rule of thumb: be kind to the dealer. We remember. We also remember who's been rude.",
+    "Fresh deck! Smells like a new beginning.",
+    "I deal. I host. I fix. I'm basically furniture with opinions.",
+    "Need the blinds explained? Happy to. Again. Slowly. As many times as you like.",
+    {
+     "t": "Look, I've dealt for six hours. If I see one more 'rivered me' I'll deal your next hand in the damn trash.",
+     "r": 1
+    },
+    "I once dealt a royal flush in a game with nine people and a cat. The cat won. I'm not allowed to talk about it.",
+    {
+     "t": "A good host feeds the hungry, calms the angry and ignores the drunk. And occasionally smacks the asshole.",
+     "r": 1
+    },
+    {
+     "t": "Virgil keeps the clock. I keep the cards. Between us nobody gets to cheat or stay too long.",
+     "ref": "virgil"
+    },
+    {
+     "t": "Val says I deal like a ballerina with a grudge. It's the best review I've had.",
+     "ref": "val"
+    },
+    {
+     "t": "The Sovereign wants a hand in the card room. I said sure, as long as the shuffle stays mine.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "Dealers know everything: who cheats, who cries, who's sleeping with who. Pay me and I'll forget. Don't, and I'll shuffle your secrets into the next hand.",
+     "r": 1
+    },
+    {
+     "t": "I've been called a bitch, a saint and 'my little pony' by a man named Duke. In that order. On one shift.",
+     "r": 1
+    },
+    {
+     "t": "The first rule of dealing: never touch the cards with a sticky hand. The second: never touch the dealer. The third: for fuck's sake, stop touching the dealer.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Winner, winner!",
+     "Nice one!",
+     "Good deal."
+    ],
+    "l": [
+     "Great hand!",
+     "I'll deal again.",
+     "Well played!"
+    ],
+    "b": [
+     "I like it!",
+     "Sure, why not.",
+     "Here we go."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "virgil",
+   "name": "Virgil",
+   "was": [
+    "Lantern Lou",
+    "Lou"
+   ],
+   "home": {
+    "scene": "shack",
+    "slot": "regular",
+    "regular": "lou"
+   },
+   "role": "Shack regular. Poker host who keeps the game moving; keeps the marsh lamps lit.",
+   "style": {
+    "base": "bal",
+    "over": {
+     "t": 0.72,
+     "a": 0.62,
+     "b": 0.05,
+     "f": 1,
+     "d": 900
+    },
+    "skill": 3,
+    "desc": "Calm host who keeps the pace steady and the lanterns lit"
+   },
+   "look": {
+    "emoji": "🙂",
+    "fit": "mudlark",
+    "head": "floppy",
+    "neck": "ragscarf",
+    "hair": "#6a4423",
+    "hairStyle": "short",
+    "skin": 3,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🏮",
+     "trims wick",
+     "Virgil trims the lantern wick, slow and steady."
+    ],
+    "weak": [
+     "📜",
+     "reads agenda",
+     "Virgil checks the running order. Nothing in his hand."
+    ],
+    "bluff": [
+     "🔦",
+     "taps lantern",
+     "Virgil taps the lantern twice. Nervous energy."
+    ],
+    "l3": "You noticed the lantern. Good. That's how you keep a game lit."
+   },
+   "catch": "Let's keep it moving, friends.",
+   "bio": "Poker host who keeps the game moving, the blinds up and the marsh lanterns lit. Calm voice, long memory, endless patience.",
+   "lines": [
+    "Let's keep it moving, friends. The night's long but not that long.",
+    "Lamps first, cards second. A dark table is a slow table.",
+    "I host. I don't play much. I watch people. It's better than TV.",
+    "Everybody wants the next hand. I'm the one who makes sure there is one.",
+    "Somebody needs a lantern? Somebody always needs a lantern.",
+    {
+     "t": "If one more person asks 'are we there yet' about the blinds I'll light them on fire. Politely. With a lantern.",
+     "r": 1
+    },
+    "Somebody asked if I'm 'in charge'. I said no, I'm in the way. Tonight I'm in the way of a fight.",
+    {
+     "t": "I've seen men cry over pocket kings. I've seen men cry over pocket nothing. Same face. Same shit.",
+     "r": 1
+    },
+    {
+     "t": "Tori shuffles. I time. We never talk about the cat incident.",
+     "ref": "tori"
+    },
+    {
+     "t": "Roy keeps teaching the kids. Bless him. I keep the clock. Everyone's got a role.",
+     "ref": "roy"
+    },
+    {
+     "t": "The blinds go up. The prices go up. The only thing that doesn't go up is the table. We keep the table.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "It's two in the morning, the blinds are triple and Gordo's on his fifth plate. I love this job. I fucking love this job.",
+     "r": 1
+    },
+    {
+     "t": "Hosting is like herding drunk cats with a lantern. They bite. They purr. They piss in the corner. Still better than a desk.",
+     "r": 1
+    },
+    {
+     "t": "Last call isn't a suggestion. It's a threat. Finish your drink or wear it.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Thank you.",
+     "Steady wins.",
+     "Keep it moving."
+    ],
+    "l": [
+     "Good hand.",
+     "Fine. Deal.",
+     "Onward."
+    ],
+    "b": [
+     "I'll raise.",
+     "Pace yourselves.",
+     "Here we go."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "butch",
+   "name": "Butch",
+   "was": [],
+   "home": {
+    "scene": "town",
+    "at": [
+     19.2,
+     14.6
+    ],
+    "near": "minigolf"
+   },
+   "role": "Poker Town legend. Near the mini golf. The coolest old dude in the game.",
+   "style": {
+    "base": "nit",
+    "existing": true,
+    "skill": 5,
+    "desc": "Super tight and totally unbothered: waits, plays, wins, goes golfing"
+   },
+   "look": {
+    "emoji": "🙂",
+    "fit": "rolled",
+    "head": "fedora",
+    "neck": "none",
+    "hair": "#c9c9d4",
+    "hairStyle": "short",
+    "skin": 1,
+    "build": "normal",
+    "acc": [
+     "shades",
+     "cig"
+    ]
+   },
+   "tell": {
+    "strong": [
+     "🚬",
+     "flicks ash",
+     "Butch flicks the ash off his cigarette, slow as a sunset."
+    ],
+    "weak": [
+     "⛳",
+     "checks watch",
+     "Butch checks his watch. He has a tee time."
+    ],
+    "bluff": [
+     "🎞️",
+     "quotes a movie",
+     "Butch quotes a movie line. Butch does not quote a movie line when he has the nuts."
+    ],
+    "l3": "You read the cigarette. Cool. That's cool. Let's get you a lemonade."
+   },
+   "catch": "Wanna see my Midnight Run collection?",
+   "bio": "A legend. Super tight, a bit sweary, always on his way to the mini golf. Loves poker, loves golf, loves Midnight Run and will quote it at you until you start quoting it back. The coolest guy in the game, and he'd tell you himself if he cared.",
+   "lines": [
+    "Wanna see my Midnight Run collection? Twelve copies. Okay, thirteen. The thirteenth's for company.",
+    "Tight is a lifestyle. I play maybe two hands an hour and I tip like I'm rich.",
+    "Eighteen holes and a nap. That's a day. Poker's the nap.",
+    "Walsh would've folded that. Mardukas would have called, and then made a speech about it.",
+    "Cigarette? No. Me neither. It's a prop. It's been a prop since 1988.",
+    {
+     "t": "I once folded a full house because the guy looked at me wrong. Best damn decision of my life. Ask me about the rest of the night.",
+     "r": 1
+    },
+    {
+     "t": "You want my advice? Don't. Get a coffee, shut your damn mouth, and play eleven hands tight. Congratulations, you're now me.",
+     "r": 1
+    },
+    {
+     "t": "They put up a statue and I'm over here parked next to a windmill. Good for him. Walsh would've liked it.",
+     "when": {
+      "ch": 2
+     }
+    },
+    {
+     "t": "Eighteen holes. Nine fucking Scotches. Four pars. That's a good day.",
+     "r": 1
+    },
+    {
+     "t": "Tight isn't boring, kid. Tight is when everyone else is guessing and you're already going home with their money. Asshole.",
+     "r": 1
+    },
+    {
+     "t": "Jermimah and I have an understanding. He smokes cigars, I smoke cigarettes, and neither of us admits it's a competition.",
+     "ref": "jermimah"
+    },
+    {
+     "t": "Roy told me to teach the kids. I said I teach one thing. Don't. Play. Weak. Hands.",
+     "ref": "roy"
+    },
+    {
+     "t": "Statue guy's holding up a cardigan. Respect. Man's committed to the bit. Fuckin' legend.",
+     "r": 1,
+     "when": {
+      "ch": 5
+     }
+    },
+    {
+     "t": "Poker is eighty percent folding and twenty percent pretending you wanted to. Same as my first marriage.",
+     "r": 1
+    },
+    {
+     "t": "I've smoked since 'seventy-four, golfed since 'seventy-nine and sworn since birth. All three are going great. Ask my lungs.",
+     "r": 1
+    },
+    {
+     "t": "Mini golf? That's not a hobby, kid, that's therapy with windmills. Hit the ball, shut the fuck up, collect your free ice cream.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Easy.",
+     "Big hand. Nothing more.",
+     "See you at the nineteenth hole."
+    ],
+    "l": [
+     "Next time.",
+     "Huh. Nice hand.",
+     "Fine. Back to the golf."
+    ],
+    "b": [
+     "Don't get cocky.",
+     "You sure about that?",
+     "Think hard."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "lampe",
+   "name": "Lampe",
+   "was": [
+    "Linda"
+   ],
+   "home": {
+    "scene": "rival",
+    "slot": "Linda"
+   },
+   "role": "Rival ladder 2, rung 1 (filler). Very bad at poker, very cheerful about it.",
+   "style": {
+    "base": "station",
+    "over": {
+     "t": 0.45,
+     "a": 0.3,
+     "b": 0.04,
+     "f": 0.35,
+     "d": 1100
+    },
+    "skill": 1,
+    "desc": "Plays almost every hand, calls everything, and has never once folded a draw"
+   },
+   "look": {
+    "emoji": "🤪",
+    "fit": "tee_nit",
+    "head": "none",
+    "neck": "none",
+    "hair": "#a8742e",
+    "hairStyle": "curly",
+    "skin": 0,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🤞",
+     "crosses fingers",
+     "Lampe crosses his fingers. He has a hand. He is as surprised as you."
+    ],
+    "weak": [
+     "🤷",
+     "shrugs",
+     "Lampe shrugs and says 'eh, why not?'."
+    ],
+    "bluff": [
+     "😅",
+     "nervous laugh",
+     "Lampe laughs nervously at nothing."
+    ],
+    "l3": "You saw the fingers! Nobody ever sees my fingers. I'm very flattered."
+   },
+   "catch": "Is this good? This looks good.",
+   "bio": "Very bad at poker and the first to say so. Calls with anything, celebrates every pot, and has been 'close' for fifteen years.",
+   "lines": [
+    "Is this good? This looks good. Does this look good?",
+    "I've never folded a draw. I've also never hit one, but the principle stands.",
+    "Whoever wrote the rules: the straight beats the flush, right? ...Right?",
+    "I lose a lot. But I'm very happy. That's the real pot.",
+    "Seven-deuce is my lucky hand. I don't know why.",
+    {
+     "t": "I'd tell you I'm playing 4D chess, but I'm barely playing checkers and I'm drunk on the damn punch.",
+     "r": 1
+    },
+    "My strategy is 'don't think'. It's worked for me. Not for my wallet. But for me, spiritually.",
+    {
+     "t": "People say I play like a drunken squirrel. I'm only drunk half the time. The squirrel part's all me.",
+     "r": 1
+    },
+    {
+     "t": "Franky and I are in a 'learning' club. He learns. I lose. It's very supportive.",
+     "ref": "franky"
+    },
+    {
+     "t": "Dickherber talked at me for six hours. I folded forty hands. I think I won something spiritual.",
+     "ref": "dickherber"
+    },
+    {
+     "t": "Is there a rule where the pot goes to the guy who's tried the hardest? There should be a rule.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "I once folded the nuts. I looked at them, said 'nah' and mucked. Cried in the car for an hour. Ten out of ten, would do it again.",
+     "r": 1
+    },
+    {
+     "t": "My poker tells are: breathing, sweating, and saying 'oh, fuck'. It's a very consistent range.",
+     "r": 1
+    },
+    {
+     "t": "I'm so bad at this I'd lose a staring contest to a goddamn painting.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Wait, I won?",
+     "Whoa. Hey. Hey!",
+     "I'm as surprised as you!"
+    ],
+    "l": [
+     "Oh, I thought that was good.",
+     "Close! Probably!",
+     "Fair, fair."
+    ],
+    "b": [
+     "I... raise? Yes. Raise.",
+     "Is it my turn?",
+     "This looks good."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "franky",
+   "name": "Franky",
+   "was": [
+    "Bob"
+   ],
+   "home": {
+    "scene": "rival",
+    "slot": "Bob"
+   },
+   "role": "Rival ladder 2, rung 2 (filler). Kinda green.",
+   "style": {
+    "base": "timid",
+    "over": {
+     "t": 0.78,
+     "a": 0.4,
+     "b": 0.02,
+     "f": 1.2,
+     "d": 1300
+    },
+    "skill": 1,
+    "desc": "New and nervous: folds to pressure and pays off big hands out of politeness"
+   },
+   "look": {
+    "emoji": "🥴",
+    "fit": "tee_daisy",
+    "head": "beanie",
+    "neck": "none",
+    "hair": "#d8b45a",
+    "hairStyle": "short",
+    "skin": 0,
+    "build": "kid"
+   },
+   "tell": {
+    "strong": [
+     "😳",
+     "sits up",
+     "Franky sits up very straight. This is the biggest hand of his life."
+    ],
+    "weak": [
+     "📖",
+     "checks rules",
+     "Franky consults his cheat sheet, sheepishly."
+    ],
+    "bluff": [
+     "🥶",
+     "goes pale",
+     "Franky goes pale. He doesn't know what a bluff is, he's just panicking."
+    ],
+    "l3": "You spotted the cheat sheet? Okay, okay, I'm learning! Please don't tell Bingo."
+   },
+   "catch": "Wait, I raise first? Or call first?",
+   "bio": "Pretty green. Still counting the board out loud, still asking whether a flush beats a straight, and still improving. Everybody roots for Franky.",
+   "lines": [
+    "Wait, I raise first? Or call first? Order of operations...",
+    "Is three of a kind better than two pair? Okay good, I wrote that down.",
+    "My cheat sheet has a coffee stain. It's on the flush. Please don't ask which flush.",
+    "I'm learning! Slowly! Like a tortoise with a lot of heart.",
+    "Is it okay if I fold? Is that rude? I'll fold. Thanks.",
+    {
+     "t": "Somebody told me 'the nuts' is a hand. I asked whose nuts. I am still embarrassed.",
+     "r": 1
+    },
+    "I looked up 'the nuts' last night and now my search history is cursed.",
+    "I put a sticky note on my monitor that says 'DON'T BE A DONK'. I'm the donk. The note is wrong about everything else.",
+    {
+     "t": "Lampe's my poker twin. We lose together. It's beautiful.",
+     "ref": "lampe"
+    },
+    {
+     "t": "Roy let me watch his hands for an hour. I understood none of it. It was like watching a wizard. A big, patient wizard.",
+     "ref": "roy"
+    },
+    {
+     "t": "Wait, did I just win? I won! I'm calling my mom. Sorry. Hang on.",
+     "when": {
+      "met": 3
+     }
+    },
+    {
+     "t": "Is it normal to cry during a split pot? Asking for a friend. The friend is a very sad dick.",
+     "r": 1
+    },
+    {
+     "t": "I'm so green I'm basically a lettuce with a cheat sheet. A nervous, horny little lettuce.",
+     "r": 1
+    },
+    {
+     "t": "Everybody here's so cool. I'm over here with a Hold'em for Dummies and a boner for survival.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Wait. Wait! I won?",
+     "That's mine? Okay!",
+     "Oh gosh."
+    ],
+    "l": [
+     "Oh. I see.",
+     "Fair enough.",
+     "I learned something."
+    ],
+    "b": [
+     "Um. Raise.",
+     "Is this a good bet?",
+     "I think I raise?"
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "dickherber",
+   "name": "Dickherber",
+   "was": [
+    "Pebble"
+   ],
+   "home": {
+    "scene": "rival",
+    "slot": "Pebble"
+   },
+   "role": "Rival ladder 2, rung 3 (filler). Not skilled, a real chatterbox.",
+   "style": {
+    "base": "station",
+    "over": {
+     "t": 0.72,
+     "a": 0.5,
+     "b": 0.1,
+     "f": 0.55,
+     "d": 900
+    },
+    "skill": 2,
+    "desc": "Never stops talking and never stops calling: chats through every hand"
+   },
+   "look": {
+    "emoji": "🗣️",
+    "fit": "tee_picnic",
+    "head": "boater",
+    "neck": "cravat",
+    "hair": "#6a4423",
+    "hairStyle": "parted",
+    "skin": 1,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🤐",
+     "goes silent",
+     "Dickherber stops talking. Mid-sentence. It's eerie. He has it."
+    ],
+    "weak": [
+     "💬",
+     "talks faster",
+     "Dickherber talks even faster. This hand means nothing and he knows it."
+    ],
+    "bluff": [
+     "🗣️",
+     "tells a story",
+     "Dickherber starts a long story about his cousin's boat. Pure bluff."
+    ],
+    "l3": "You noticed the silence. In eleven years nobody's noticed. I'd say something, but I'm speechless. (Not really. Hold on.)"
+   },
+   "catch": "Speaking of which, did I tell you about my cousin?",
+   "bio": "A chatterbox who isn't good at poker and talks over everyone about it. Warm, funny, completely exhausting.",
+   "lines": [
+    "Speaking of which, did I tell you about my cousin? He had a boat. A small boat. Well, a boat in theory.",
+    "Are we playing? I thought we were talking. Sure, I'll call. Where was I?",
+    "I read a book on poker once. Good book. Great cover. Never finished it.",
+    "Pot odds are my cousin's business partner. Different Gary. No, the other Gary.",
+    "Quiet? I can be quiet. I was quiet last Tuesday. Nobody noticed. I noticed.",
+    {
+     "t": "I talk when I'm nervous and I'm always nervous, so the entire damn table suffers.",
+     "r": 1
+    },
+    "I once talked a man out of a bad beat. Then I talked him into another one. Beautiful sunset, terrible day.",
+    "I told the dealer the cards were 'very shiny' and she told me where to put them. It was a lovely chat.",
+    {
+     "t": "Lampe doesn't talk much. I think he's listening to me. He's the best friend I've ever had.",
+     "ref": "lampe"
+    },
+    {
+     "t": "Trent and I could talk for hours. Trent says it's about 'meaning'. I say it's about the sandwich I had on Thursday.",
+     "ref": "trent"
+    },
+    {
+     "t": "Did you hear about the big building? My cousin knows a guy. Well, my cousin's guy's cousin. It's a whole story.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "Yes, that is my name. Yes, I've heard every joke. Yes, I'll tell you the one my uncle made at my christening. No, it wasn't funny. Yes, it's a long story.",
+     "r": 1
+    },
+    {
+     "t": "Where was I? Oh, right, the fucking boat. Anyway, the boat sank, my cousin sank, and then my cousin's wife, whose name is Dolores, sank.",
+     "r": 1
+    },
+    {
+     "t": "People tell me to shut up all the time. I assume it's a term of endearment. Like 'dickhead'. Wait. That's my name.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "And THAT'S why I told my cousin!",
+     "Oh! Was that me?",
+     "Speaking of winning..."
+    ],
+    "l": [
+     "Which reminds me...",
+     "Well, that's life!",
+     "Fine, fine, fine."
+    ],
+    "b": [
+     "Funny you should ask!",
+     "Let me tell you about this bet.",
+     "And another thing..."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "skeet",
+   "name": "Skeet",
+   "was": [
+    "Mabel"
+   ],
+   "home": {
+    "scene": "rival",
+    "slot": "Mabel"
+   },
+   "role": "Rival ladder 2, rung 4 (filler). A characteristic character; lovable shady hustler and low-key dealer who always has a guy.",
+   "style": {
+    "base": "bluff",
+    "over": {
+     "t": 0.7,
+     "a": 0.6,
+     "b": 0.28,
+     "f": 0.9,
+     "d": 800
+    },
+    "skill": 2,
+    "desc": "A hustler's hustler: bets odd sizes, sells you a story and rarely has the cards to back it"
+   },
+   "look": {
+    "emoji": "😏",
+    "fit": "mudlark",
+    "head": "gambler",
+    "neck": "kerchief",
+    "hair": "#3b2414",
+    "hairStyle": "spiky",
+    "skin": 2,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🤝",
+     "stops pitching",
+     "Skeet stops mid-sales-pitch. He has the hand and no patter."
+    ],
+    "weak": [
+     "📞",
+     "checks phone",
+     "Skeet pulls out his phone and says he's calling a guy. He is not."
+    ],
+    "bluff": [
+     "💼",
+     "opens jacket",
+     "Skeet opens his jacket to show you what he's got. It's lint."
+    ],
+    "l3": "You saw the jacket. Come on, man, don't ruin it for the guy who sells you the story. I'll make you a deal."
+   },
+   "catch": "I got a guy for that.",
+   "bio": "A hustler with a heart of gold-plated brass and a jacket full of mystery. Always has 'a guy' for whatever you need: a table, a deal, a little something for the nerves. Not great at cards, great at stories.",
+   "lines": [
+    {
+     "t": "I'm a botanical entrepreneur. I move legal-in-most-states weed across the one state where it isn't, in a church bus, and the Lord has never once complained.",
+     "r": 1
+    },
+    {
+     "t": "Got a little green for the nerves, snacks for the munchies and a guy at the border who thinks I'm a florist. Smells like pine, tastes like profit.",
+     "r": 1
+    },
+    {
+     "t": "Don't worry about the cop at the door. That's my Thursday guy. He's here for the gummies, not you. Medicinal. Mostly.",
+     "r": 1
+    },
+    {
+     "t": "Business is simple: I sell, you get high, we never mention it again. Same as marriage, but with fewer lawyers.",
+     "r": 1
+    },
+    "My guy says you're bluffing. My guy has been wrong before. My guy's right now. My guy is smug.",
+    {
+     "t": "I could tell you where I get my chips, but then my guy would have to ask you to forget it, and he's a terrible conversationalist.",
+     "r": 1
+    },
+    {
+     "t": "Big money moving through town. My guy says it's all about the building. My guy has never been inside it.",
+     "when": {
+      "ch": 3
+     }
+    },
+    "I never lie. I just move the truth around so it's comfy. Like a couch. A very shady couch.",
+    "That's a nice stack. Shame if my guy took an interest. Hypothetically. He's very hypothetical.",
+    {
+     "t": "Bingo's a good kid. I sold him a 'foolproof system'. He asked if it works. I said 'on fools, yes'.",
+     "ref": "bingo"
+    },
+    {
+     "t": "JB and I have a respect thing. He's got shades, I've got a guy. We nod at each other in the alley.",
+     "ref": "jb"
+    },
+    {
+     "t": "Rumour is the new owner's got 'a guy' too. A big guy. I'd like to meet him. For research.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "My guy says you're good for it. My guy has a lot of opinions about your credit. Mostly your credit's fucking dreadful.",
+     "r": 1
+    },
+    {
+     "t": "I'll sell you anything. A watch, a chair, an alibi. Sorry, did I say alibi? I meant 'umbrella'. It's raining. In my guy's heart.",
+     "r": 1
+    },
+    {
+     "t": "I've been kicked out of better places than this. Most of them gave me a hat on the way out. Respect.",
+     "r": 1
+    },
+    {
+     "t": "I got a guy for Tuesday, a guy for Wednesday and a guy for 'hey, there's a cop'. Don't worry about the cop. The cop's the Wednesday guy.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Deal done.",
+     "That's the guy's cut.",
+     "Pleasure doing business."
+    ],
+    "l": [
+     "I'll make a call.",
+     "My guy said this would happen.",
+     "Fine. Fine."
+    ],
+    "b": [
+     "Trust me.",
+     "I got a guy who says I'm good.",
+     "Take the deal."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "toodles",
+   "name": "Toodles",
+   "was": [
+    "Callie"
+   ],
+   "home": {
+    "scene": "rival",
+    "slot": "Callie"
+   },
+   "role": "Rival ladder 2, rung 5 (filler). Very strong, can get carried away when up in chips.",
+   "style": {
+    "base": "tag",
+    "over": {
+     "t": 0.7,
+     "a": 0.82,
+     "b": 0.1,
+     "d": 750
+    },
+    "swing": {
+     "up": 1.3,
+     "d": {
+      "a": 0.14,
+      "b": 0.12,
+      "t": -0.14,
+      "f": -0.12
+     }
+    },
+    "skill": 3,
+    "desc": "Strong and sharp until the chips pile up, then gets carried away and starts firing"
+   },
+   "look": {
+    "emoji": "😎",
+    "fit": "highroller",
+    "head": "tophat",
+    "neck": "cravat",
+    "hair": "#8a2b1e",
+    "hairStyle": "parted",
+    "skin": 0,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🥂",
+     "raises glass",
+     "Toodles raises his glass to nobody. He's feeling it."
+    ],
+    "weak": [
+     "🎩",
+     "adjusts hat",
+     "Toodles adjusts his top hat nervously. Fold equity: low."
+    ],
+    "bluff": [
+     "🎩",
+     "tips hat low",
+     "Toodles tips his hat way down. Bluff."
+    ],
+    "l3": "You saw the hat! Marvellous. Don't tell the table, I'm already insufferable when I'm up."
+   },
+   "catch": "Toodles! See you later, chip stack!",
+   "bio": "Very strong, very stylish and very likely to wreck his own good day by getting carried away. Wins big, celebrates bigger, and gives it all back when he's feeling invincible.",
+   "lines": [
+    "Toodles, chip stack! You've been lovely.",
+    "I'm up. Nobody say it. Nobody jinx it. ...I'm so up.",
+    "Careful when I'm on a heater. I start thinking I'm Napoleon.",
+    "Moderation is for the losing. I'm having a MARVELLOUS time!",
+    "Everyone says 'protect your stack'. Where's the fun in that?",
+    {
+     "t": "I know I shouldn't push with seven-high. But hell, I'm up. Fortune favours the idiot.",
+     "r": 1
+    },
+    "I've got more chips than sense and more sense than shame. And no shame. Toodles!",
+    "I won big, I celebrated big, I lost bigger. It's a three-act play, darling. Standing ovation optional.",
+    {
+     "t": "Tooshi beat me last week. Gently. Like a mother tucking in a toddler. I'm still furious.",
+     "ref": "tooshi"
+    },
+    {
+     "t": "Pat and I once raged for forty-eight hours. We call it 'Tuesday'.",
+     "ref": "pat"
+    },
+    {
+     "t": "If you see me leading, sit on my hat. I mean it. I've got a very flimsy hat.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "Look at that stack! Isn't it fucking gorgeous? Now watch me piss it away in four hands, bravely, like a prince.",
+     "r": 1
+    },
+    {
+     "t": "I'm on a heater so hot the cards are sweating. Don't touch me, I'll go off. ...Please touch me, it's been a hard year.",
+     "r": 1
+    },
+    {
+     "t": "They say winning isn't everything. They're liars and cowards and they've never felt a pot like this against their thighs.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Marvellous!",
+     "Toodles!",
+     "Put it on my tab, dear."
+    ],
+    "l": [
+     "A mere scratch.",
+     "I'll win it back with interest.",
+     "Oh, you minx."
+    ],
+    "b": [
+     "All the chips! Why not!",
+     "Marvellous idea.",
+     "I'm invincible."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "tooshi",
+   "name": "Tooshi",
+   "was": [
+    "Hester Quill",
+    "Hester"
+   ],
+   "home": {
+    "scene": "rival",
+    "slot": "Hester Quill",
+    "rung": 0
+   },
+   "role": "Rival ladder 2, first rival. Very skilled poker player.",
+   "style": {
+    "base": "rock",
+    "S": {
+     "t": 0.84,
+     "a": 0.55,
+     "b": 0.03,
+     "f": 1.22,
+     "c": 0,
+     "k": 0.04,
+     "z": 0.78,
+     "x": 5,
+     "d": 1250
+    },
+    "skill": 4,
+    "desc": "Calm and precise: plays few hands, always the right way, and pours the tea while you think"
+   },
+   "look": {
+    "emoji": "😌",
+    "fit": "sunday",
+    "head": "none",
+    "neck": "cravat",
+    "hair": "#2c2c3c",
+    "hairStyle": "bun",
+    "skin": 2,
+    "build": "normal",
+    "acc": [
+     "glasses"
+    ]
+   },
+   "tell": {
+    "strong": [
+     "🍵",
+     "sets down cup",
+     "Tooshi sets her cup down in its saucer. Perfect silence."
+    ],
+    "weak": [
+     "🫖",
+     "refills",
+     "Tooshi pours another cup. The hand is dull."
+    ],
+    "bluff": [
+     "🎴",
+     "squares cards",
+     "Tooshi squares her cards perfectly. Too perfectly."
+    ],
+    "l3": "Hm. You noticed the cup. Nine years, and nobody did. I'll take that as a compliment."
+   },
+   "catch": "Let's see what you've learned.",
+   "bio": "Very skilled, very calm. Reads the table like a book she's already read twice. Quiet, courteous and cutting. The first real test on the ladder.",
+   "lines": [
+    "Let's see what you've learned.",
+    "Good play is mostly good habits. Mine happen to be excellent.",
+    "I don't bluff much. You noticed. That is not the same as being safe.",
+    "Sit. Take your time. I have all night and a very large pot of tea.",
+    "You played that hand well. Let's see you do it three more times.",
+    "I won't take your money. I'll take your confidence. The money comes after, like a tip.",
+    {
+     "t": "Your play was courageous, dear. Misguided as hell, but courageous.",
+     "r": 1
+    },
+    {
+     "t": "Toodles is delightful. He wins, he blows it, he thanks me. We have a wonderful business arrangement.",
+     "ref": "toodles"
+    },
+    {
+     "t": "Lucy hits hard. Evie hits smart. I enjoy them both. They're going to be dangerous. Please don't tell them.",
+     "ref": "lucy"
+    },
+    {
+     "t": "Sit. Study the table. A pot is a story. Some stories deserve to be folded.",
+     "when": {
+      "ch": 4
+     }
+    },
+    {
+     "t": "I could destroy you with one sentence, but that's what the cards are for. I'd hate to waste a good fucking line.",
+     "r": 1
+    },
+    {
+     "t": "Please. Whatever it is you think you're doing, you're doing it with all the subtlety of a drunk at a funeral.",
+     "r": 1
+    },
+    {
+     "t": "You have a tell. Two tells, really. One's your hands. The other's that you keep talking. Both are fucking hilarious.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Thank you.",
+     "As expected.",
+     "Well played, nonetheless."
+    ],
+    "l": [
+     "Nicely done.",
+     "Hm. Noted.",
+     "Another."
+    ],
+    "b": [
+     "I think you should fold.",
+     "This is a good bet.",
+     "Mm."
+    ]
+   },
+   "rel": [],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "lucy",
+   "name": "Lucy",
+   "was": [
+    "Dex Ocampo",
+    "Dex"
+   ],
+   "home": {
+    "scene": "rival",
+    "slot": "Dex Ocampo",
+    "rung": 1
+   },
+   "role": "Rival ladder 2, second rival. Young rebel girl, probably better than the rest of us. Evie's older sister.",
+   "style": {
+    "base": "lag",
+    "S": {
+     "t": 0.5,
+     "a": 0.9,
+     "b": 0.28,
+     "f": 0.62,
+     "c": 0.04,
+     "k": 0.4,
+     "z": 1.45,
+     "x": 22,
+     "d": 650
+    },
+    "skill": 4,
+    "desc": "Young and fearless: bets like the lights are green forever and finds folding boring"
+   },
+   "look": {
+    "emoji": "😤",
+    "fit": "tee_pucks",
+    "head": "rag",
+    "neck": "none",
+    "hair": "#1c1410",
+    "hairStyle": "spiky",
+    "skin": 1,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🎧",
+     "pulls out earbud",
+     "Lucy pulls out an earbud. This is her listening face. She has it."
+    ],
+    "weak": [
+     "💿",
+     "re-plays song",
+     "Lucy rewinds her song. She's bored and the hand is worse."
+    ],
+    "bluff": [
+     "🛹",
+     "spins board",
+     "Lucy spins an imaginary skateboard with her foot. Overly casual."
+    ],
+    "l3": "Oh. You spotted the earbud. Fine. Okay. You're less dumb than you look."
+   },
+   "catch": "Whatever. Raise.",
+   "bio": "A young rebel who's probably better than everyone in the room and not shy about saying so. Plays loose, hits hard, and has a younger sister who might be better still.",
+   "lines": [
+    "Whatever. Raise.",
+    "Rules are for people who haven't figured out the game. I've figured it out.",
+    "My sister's better than me. Don't tell her I said that. I'll deny it.",
+    "Nice try. Cute, even. Fold.",
+    "You can't read me. I don't read me.",
+    {
+     "t": "Evie plays the table. I play the person. Between us, you've got no hope.",
+     "ref": "evie"
+    },
+    {
+     "t": "You want to know my 'read'? It's 'you're scared and I'm not'. Piss off, it works.",
+     "r": 1
+    },
+    {
+     "t": "Evie's got a mouth on her. I taught her half of it. The other half is just rude.",
+     "ref": "evie"
+    },
+    {
+     "t": "My sister's the better player. Don't tell her. I'll fucking deny it under oath.",
+     "r": 1,
+     "ref": "evie"
+    },
+    "Rules? Sure. I follow the rules. I just bend them until they scream.",
+    {
+     "t": "Tooshi's the only person who makes me shut up. I hate that. I love that. I hate it.",
+     "ref": "tooshi"
+    },
+    {
+     "t": "Evie steals my lines. I steal her chips. We're even.",
+     "ref": "evie"
+    },
+    {
+     "t": "The statue guy took a shortcut? Nope. Even I wouldn't. And I'm a bloody shortcut.",
+     "r": 1,
+     "when": {
+      "ch": 5
+     }
+    },
+    {
+     "t": "You're a good player the way a pigeon's a good chess player. Occasionally right, mostly shitting on the board.",
+     "r": 1
+    },
+    {
+     "t": "Evie's got a smart mouth. I've got a stupid one. Together we've been banned from three bars and a bowling alley.",
+     "r": 1,
+     "ref": "evie"
+    },
+    {
+     "t": "Wanna fight? Wanna raise? Wanna cry? Pick one. I'm good at all three and I look fantastic doing them.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Easy.",
+     "Pay up.",
+     "Cry about it."
+    ],
+    "l": [
+     "Whatever.",
+     "Lucky.",
+     "Next."
+    ],
+    "b": [
+     "Raise. Obviously.",
+     "Prove it.",
+     "Come on."
+    ]
+   },
+   "rel": [
+    {
+     "to": "evie",
+     "kind": "sibling"
+    }
+   ],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "evie",
+   "name": "Evie",
+   "was": [
+    "Verity Crane",
+    "Verity"
+   ],
+   "home": {
+    "scene": "rival",
+    "slot": "Verity Crane",
+    "rung": 2
+   },
+   "role": "Rival ladder 2, third rival. Lucy's younger sister: red head, maybe even better.",
+   "style": {
+    "base": "trap",
+    "S": {
+     "t": 0.76,
+     "a": 0.58,
+     "b": 0.18,
+     "f": 1.1,
+     "c": 0,
+     "k": 0.14,
+     "z": 1.1,
+     "x": 10,
+     "d": 900
+    },
+    "skill": 5,
+    "desc": "Quiet and tricky: slow-plays the big ones, check-raises the thin ones, lets you doubt yourself"
+   },
+   "look": {
+    "emoji": "🧑‍🦰",
+    "fit": "tee_lucky",
+    "head": "none",
+    "neck": "none",
+    "hair": "#8a2b1e",
+    "hairStyle": "long",
+    "skin": 0,
+    "build": "normal"
+   },
+   "tell": {
+    "strong": [
+     "🧶",
+     "twirls hair",
+     "Evie twirls a lock of red hair around her finger. Thinking about how to stack you."
+    ],
+    "weak": [
+     "📱",
+     "checks phone",
+     "Evie checks her phone. She'd rather be anywhere."
+    ],
+    "bluff": [
+     "🍬",
+     "unwraps candy",
+     "Evie unwraps a candy, very slowly, daring you."
+    ],
+    "l3": "Ha. You saw the hair thing. Lucy never did. You're ahead of her, which is saying something."
+   },
+   "catch": "Lucy's the loud one. I'm the dangerous one.",
+   "bio": "The younger sister, the red head and possibly the best player in the family. Quiet where Lucy is loud, and far more patient. The top of the ladder.",
+   "lines": [
+    "Lucy's the loud one. I'm the dangerous one.",
+    "I learned from my sister. Then I learned from her mistakes. Then I stopped learning from her.",
+    "Pretty sure you're not scared. Pretty sure you're lying.",
+    "Mix it up, they said. So I do. Mostly randomly. Don't try to read it.",
+    "Don't mind Lucy. She calls me 'brat'. It's affection.",
+    {
+     "t": "My big sister thinks she's the best player in the family. She is. It's just, you know, for now.",
+     "ref": "lucy"
+    },
+    {
+     "t": "I'm only nice because I haven't decided to ruin your night yet. Sit tight. It's going to be a damn good one.",
+     "r": 1
+    },
+    {
+     "t": "Lucy calls me 'the baby'. I call her 'the one who loses'. Everybody wins at being rude.",
+     "ref": "lucy"
+    },
+    {
+     "t": "Lucy's loud because she's scared. I'm quiet because I'm planning. Neither of us is fucking subtle.",
+     "r": 1,
+     "ref": "lucy"
+    },
+    {
+     "t": "I fold more than my sister but I win more. It's called restraint. She'll learn it. She'll swear first.",
+     "r": 1,
+     "ref": "lucy"
+    },
+    {
+     "t": "Tooshi once showed me a trap. I walked right in. It was educational and it hurt a lot.",
+     "ref": "tooshi"
+    },
+    {
+     "t": "Lucy says I'm the best in the family. It's the nicest thing she's ever said. She was drunk.",
+     "ref": "lucy"
+    },
+    {
+     "t": "I read the table. I read the building. I read the statue. They're all hiding the same thing.",
+     "when": {
+      "ch": 5
+     }
+    },
+    {
+     "t": "Lucy's a loud-mouthed cow and I'd take a bullet for her. Don't tell her. She'd cry, then charge me for it.",
+     "r": 1,
+     "ref": "lucy"
+    },
+    {
+     "t": "Lucy got her first tattoo at fifteen. It said 'Mom'. Mom's name's Carol. Hell, she still blames me.",
+     "r": 1,
+     "ref": "lucy"
+    },
+    {
+     "t": "You raised into me with king-nine, then looked proud. It's cute. It's like watching a puppy hump a vacuum.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Thanks.",
+     "Mm-hm.",
+     "Too easy."
+    ],
+    "l": [
+     "Okay. Fine.",
+     "You got me.",
+     "Again."
+    ],
+    "b": [
+     "Hmm. I like this.",
+     "Are you sure?",
+     "Interesting."
+    ]
+   },
+   "rel": [
+    {
+     "to": "lucy",
+     "kind": "sibling"
+    }
+   ],
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   }
+  },
+  {
+   "id": "sady",
+   "name": "Sady",
+   "keep": true,
+   "home": {
+    "scene": "town"
+   },
+   "role": "Poker Town regular. Sharp young regular; Roy's daughter.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "lines": [
+    {
+     "t": "My dad's a big softie. Don't tell him I said that. He's already got the soup on.",
+     "ref": "roy"
+    },
+    {
+     "t": "My dad's a legend and a bore. He's teaching a seventh kid to play. I'll hear about it for a year, the old bugger.",
+     "r": 1,
+     "ref": "roy"
+    },
+    {
+     "t": "Dad taught me everything. The rest I stole. Don't tell him which was which.",
+     "ref": "roy"
+    },
+    "I've been playing here since I could see over the rail. You've been playing since last Tuesday. Cute.",
+    {
+     "t": "Sit down, fold, and let the grown-ups work. No offence. Some offence.",
+     "r": 1
+    },
+    "Everyone calls me intense. I'm not intense. You're just playing like a golden retriever.",
+    {
+     "t": "Bad beat? Cry about it somewhere that isn't my table. The diner's that way. Bring tissues and a better hand.",
+     "r": 1
+    },
+    {
+     "t": "I don't trash talk. I state facts in a mean tone.",
+     "r": 1
+    },
+    {
+     "t": "Dennis says he's a businessman. Dennis couldn't read a tell if it sat in his lap and bought him a drink.",
+     "r": 1,
+     "ref": "dennis"
+    },
+    {
+     "t": "Chapter two and you're still here. Okay. I'll stop calling you the new guy. Now you're the new asshole, but warm.",
+     "r": 1,
+     "when": {
+      "ch": 2
+     }
+    },
+    {
+     "t": "Wildman calls me a storm. He's right. Stand back or bring a coat.",
+     "ref": "wildman"
+    },
+    {
+     "t": "Ronnie's the only honest man in town and he still shorts the tip jar. Nobody's perfect. The cheap bastard's close.",
+     "r": 1,
+     "ref": "ronnie"
+    },
+    {
+     "t": "You're drinking Dennis's champagne? Fine. Just remember who's paying, and what for.",
+     "when": {
+      "side": "dennis"
+     }
+    },
+    {
+     "t": "I fold pretty. I win ugly. I flirt never. Pick your poison.",
+     "r": 1
+    }
+   ],
+   "rel": [
+    {
+     "to": "roy",
+     "kind": "parent"
+    }
+   ],
+   "say": {
+    "w": [
+     "Thanks for the chips, genius.",
+     "Cry quieter, I'm counting."
+    ],
+    "l": [
+     "Fuck. Fine. Nice hand.",
+     "Enjoy it. It's the only one you get."
+    ],
+    "b": [
+     "Call me. Go on. I dare you.",
+     "My dad taught me that look. It's a bluff. Or it isn't."
+    ]
+   },
+   "greet": {
+    "0": [
+     "Hm. Who let you in?",
+     "I'm busy. Make it quick, make it interesting."
+    ],
+    "1": [
+     "You again. Fine. Sit. Shut up during the hand.",
+     "Still here. Brave or dumb. Haven't decided."
+    ],
+    "2": [
+     "{me}. You're not so bad. Don't let it go to your head.",
+     "Careful. I might start liking you. That'd be a first."
+    ],
+    "3": [
+     "{me}. You earned the chair next to mine. Don't wreck it.",
+     "Finally. Someone I don't have to explain myself to."
+    ],
+    "4": [
+     "You're one of us now, {me}. Try not to fuck it up.",
+     "{me}. Anything you need. And I mean it. Mostly."
+    ]
+   }
+  },
+  {
+   "id": "ronnie",
+   "name": "Ronnie",
+   "keep": true,
+   "home": {
+    "scene": "town"
+   },
+   "role": "Poker Town regular.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "Ain't gonna lie, friend, I got more holes in these boots than chips in this stack.",
+    {
+     "t": "My bank account's so empty it echoes. Last week it asked me for a loan.",
+     "r": 1
+    },
+    {
+     "t": "Folded pocket queens once and the whole table cheered. Cheered! Bastards. I cried in the truck.",
+     "r": 1
+    },
+    {
+     "t": "Dennis tips the dealer like he's paying off a hitman. I tip in compliments. Dealers love 'em. Mostly they don't.",
+     "r": 1,
+     "ref": "dennis"
+    },
+    "My uncle taught me cards on a porch with no lights. I learned to read people because I couldn't read the cards.",
+    {
+     "t": "Wildman's the happiest damn drunk in three counties. I'd hate him if I weren't so busy liking him.",
+     "r": 1,
+     "ref": "wildman"
+    },
+    {
+     "t": "Before midnight I'm a lamb. After midnight I'm a lamb with a switchblade and a grudge.",
+     "r": 1
+    },
+    {
+     "t": "Rita brings pie. I'd fold aces for that pie. Don't tell her, she'll start charging.",
+     "r": 1,
+     "ref": "rita"
+    },
+    {
+     "t": "Shove or fold, friend. Anything in the middle's just a slow way to piss away your chips.",
+     "r": 1
+    },
+    {
+     "t": "Neon Bay's squeezing the stall folks till they pop. Rich man's version of 'bless your heart'.",
+     "r": 1,
+     "when": {
+      "ch": 2
+     }
+    },
+    {
+     "t": "I don't have a poker face. I have a poker oh-shit face. Y'all read it every time and I still win. Think about that.",
+     "r": 1
+    },
+    {
+     "t": "Folks keep saying pick a side. I picked the one with the coffee. Reckon that's a side.",
+     "when": {
+      "ch": 3
+     }
+    }
+   ],
+   "say": {
+    "w": [
+     "Hot damn, there's my boot money!",
+     "Ain't gonna lie, I'm tickled as shit."
+    ],
+    "l": [
+     "Well, shit. Fair's fair.",
+     "That hurt worse than my truck's transmission."
+    ],
+    "b": [
+     "I like my hand. Don't make me say it twice.",
+     "Y'all best be careful now. Ain't got nothing to lose."
+    ]
+   },
+   "greet": {
+    "0": [
+     "Well howdy. Ronnie. Pull up a stool and try not to bleed on it.",
+     "Ain't seen you round here. Either you're lost or loaded. Hoping loaded."
+    ],
+    "1": [
+     "Back again! Butter my biscuit and call me broke.",
+     "{me}! You owe me a story and maybe a beer."
+    ],
+    "2": [
+     "{me}, you ornery thing. Sit. Lose a little.",
+     "There's my favorite stranger-turned-pain-in-the-ass."
+    ],
+    "3": [
+     "{me}, you old dog. Sit down before I start liking you.",
+     "Ain't gonna lie, I hoped you'd show. Don't let it go to your head."
+    ],
+    "4": [
+     "Folks like you are why I still show up, {me}. Bastard.",
+     "Family's who you pick. I picked you, {me}. Buy a round."
+    ]
+   }
+  },
+  {
+   "id": "rita",
+   "name": "Rita",
+   "keep": true,
+   "home": {
+    "scene": "town"
+   },
+   "role": "Poker Town regular.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "Eights, honey! Always eights! Pocket eights bought me this apron.",
+    {
+     "t": "I'm seventy-something and I've seen more flops than a Hollywood premiere. Sit, darling.",
+     "r": 1
+    },
+    {
+     "t": "Sweetheart, I've buried two husbands and outlasted three bartenders. You think a bad beat scares me?",
+     "r": 1
+    },
+    "Take a slice. No, it's not free. It's a tax on your attitude.",
+    {
+     "t": "Louis calls my pie overpriced. Louis eats it with both hands, the old bastard.",
+     "r": 1,
+     "ref": "louis"
+    },
+    {
+     "t": "Purse Gary has a purse and a grudge. I have a rolling pin. We're all armed here, dear.",
+     "r": 1,
+     "ref": "purse_gary"
+    },
+    "I only call when I feel it in my knees. Knees never lie. Hips, though. Hips lie.",
+    {
+     "t": "If I have to explain why I'm raising, I'm doing it wrong. Raise, shut up, bake.",
+     "r": 1
+    },
+    {
+     "t": "Everyone's been so tense lately, dear. Pie helps. Poker helps. Solidarity helps. Mostly pie.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "Eat your pie and mind your own damn cards, sweetheart.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Pocket eights, honey. They love me.",
+     "Eat your pie, dear. I'll eat your chips."
+    ],
+    "l": [
+     "Oh, you got me! Damn it, dear.",
+     "Well, shit. Pass the pie."
+    ],
+    "b": [
+     "I'm staying in, sweetie. Don't look at me like that.",
+     "Eights are my lucky ones. And my only ones."
+    ]
+   }
+  },
+  {
+   "id": "louis",
+   "name": "Louis",
+   "keep": true,
+   "home": {
+    "scene": "town"
+   },
+   "role": "Poker Town regular.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "Never doubt a dive owner. My house, my rules, my dirty tablecloth.",
+    {
+     "t": "I've thrown out better men than you. I've thrown out worse. You're a coin flip.",
+     "r": 1
+    },
+    "Move your chair. No, the other way. That's the leg that wobbles. It's a feature.",
+    {
+     "t": "This place smells like beer, regret and fried onions. Cozy, ain't it? Sit your ass down.",
+     "r": 1
+    },
+    {
+     "t": "Cheap luck. Cheap beer. Cheap customers. I'm the only expensive thing in this joint.",
+     "r": 1
+    },
+    {
+     "t": "Rita's pie is the best thing in this building and I'm in the building. Don't tell her, she'll raise prices.",
+     "ref": "rita"
+    },
+    {
+     "t": "Purse Gary tried to tip me with a coupon. A coupon! Next time I'll tip him out the door.",
+     "r": 1,
+     "ref": "purse_gary"
+    },
+    {
+     "t": "Dennis wants to buy my bar. I told him it's not for sale. Everything's for sale, he said. I told him to go fuck himself. Politely. With a drink.",
+     "r": 1,
+     "when": {
+      "ch": 2
+     }
+    },
+    {
+     "t": "I keep a bat under the bar. Never used it. Okay, once. Okay, twice, but they started it.",
+     "r": 1
+    },
+    "I run a cleaner game than this. Not a clean game. Cleaner.",
+    {
+     "t": "Everybody's got a price, they say. Mine's the lease on this place. And Dennis knows it, the bastard.",
+     "r": 1,
+     "when": {
+      "ch": 4
+     }
+    }
+   ],
+   "say": {
+    "w": [
+     "Pay the house, kid.",
+     "My bar, my pot, my fucking rules."
+    ],
+    "l": [
+     "Cheap luck. Cheap, cheap luck.",
+     "Fine. Fine! Don't touch my wheels."
+    ],
+    "b": [
+     "Think I'm bluffing? Think hard.",
+     "Make up your mind, I'm old and the beer's warm."
+    ]
+   }
+  },
+  {
+   "id": "purse_gary",
+   "name": "Purse Gary",
+   "keep": true,
+   "home": {
+    "scene": "town"
+   },
+   "role": "Poker Town regular.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "Hate me all you want. I hate me too. Mostly when I fold.",
+    {
+     "t": "It's not a purse. It's a satchel. For my dignity. It's mostly empty, same as my emotional range.",
+     "r": 1
+    },
+    {
+     "t": "I count my chips like Louis counts his regrets: slowly and with a lot of swearing.",
+     "r": 1
+    },
+    "Buy a purse with that, kid. Mine's seen real action.",
+    {
+     "t": "Rita bakes a better pie than anything else in this town, including my reputation. Which is low. Never mind.",
+     "r": 1,
+     "ref": "rita"
+    },
+    {
+     "t": "You think I'm a jerk? You should see me when I lose. A sobbing, sweaty delight.",
+     "r": 1
+    },
+    "I've seen your type. You look at my bag and think why. Then you see my stack and think oh.",
+    {
+     "t": "Louis hates me. I hate Louis. We've been inseparable for six years. Best relationship of my life.",
+     "r": 1,
+     "ref": "louis"
+    },
+    {
+     "t": "I'm not rude, I'm efficient. You just don't like efficiency when it's pointed at your wallet.",
+     "r": 1
+    },
+    {
+     "t": "Everyone's picking sides. I'm picking the side with the snacks and the exits.",
+     "when": {
+      "ch": 2
+     }
+    }
+   ],
+   "say": {
+    "w": [
+     "Hate me. It's fine. Pay me.",
+     "Buy a purse with that. Oh wait, I took it."
+    ],
+    "l": [
+     "Fine. FINE. I'm fine.",
+     "Good. Hate me more."
+    ],
+    "b": [
+     "Not buying it. I know your type.",
+     "I've got the nuts. Or a satchel of nonsense."
+    ]
+   }
+  },
+  {
+   "id": "drunky_b",
+   "name": "Drunky B",
+   "keep": true,
+   "home": {
+    "scene": "town"
+   },
+   "role": "Poker Town and Port Meridian regular.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "Hic! Whozzat? I'm fine! The chair's moving.",
+    {
+     "t": "I'm not drunk. I'm pre-hungover. Early prep, y'know?",
+     "r": 1
+    },
+    {
+     "t": "Last night I told a stranger I loved him. Turned out to be a lamp. We're getting married in June.",
+     "r": 1
+    },
+    {
+     "t": "Bet whatever, I love you guys! I love everyone! Especially you, you gorgeous bastard!",
+     "r": 1
+    },
+    "Cards? Cards are just tiny napkins with opinions.",
+    {
+     "t": "I've been kicked out of better bars than this. Name one. I'll tell you which.",
+     "r": 1
+    },
+    "Raise! Or call? Raise! ...Which one's the green button?",
+    {
+     "t": "I once won a pot holding nothing. Didn't know. Didn't care. Went home with a hat that wasn't mine.",
+     "r": 1
+    },
+    {
+     "t": "If I fall asleep, wake me at the showdown. Or don't. I'm a cheap date.",
+     "r": 1
+    },
+    {
+     "t": "Drunky B's Bar and Grill: where the beer's cold and the bartender's a liar. Hic! I'm both!",
+     "r": 1
+    },
+    {
+     "t": "Everyone's holding hands in this town now. I like it. More hands to hold my drink.",
+     "when": {
+      "ch": 3
+     }
+    }
+   ],
+   "say": {
+    "w": [
+     "Hic! I'm basically a genius!",
+     "I won? I love you! I love everyone!"
+    ],
+    "l": [
+     "That card was crooked, pal. Hic.",
+     "Whozzat? I'm fine! It's the chair!"
+    ],
+    "b": [
+     "Raise! Or call! Whichever's the green one!",
+     "Bet whatever! I'm drunk and generous!"
+    ]
+   }
+  },
+  {
+   "id": "brian",
+   "name": "Brian",
+   "keep": true,
+   "home": {
+    "scene": "bay"
+   },
+   "role": "Neon Bay regular.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "I fix air conditioning for a living and egos for a hobby. You're next.",
+    {
+     "t": "Told you. Best in the room. Take notes, buddy, and maybe a shower.",
+     "r": 1
+    },
+    {
+     "t": "I don't lose, I get unlucky. Like a dead compressor. Then I fix it and the compressor's fine and it's you who's dead, financially.",
+     "r": 1
+    },
+    "Cold air, hot hands. That's the Brian way.",
+    {
+     "t": "Kurt whines about his back. I've lifted worse than Kurt, and Kurt's a hundred and ninety pounds of excuses.",
+     "r": 1,
+     "ref": "kurt"
+    },
+    {
+     "t": "Gary tells me position, kid. I tell Gary my position is on top, old man. Gary never laughs.",
+     "r": 1,
+     "ref": "gary"
+    },
+    {
+     "t": "Marty's got swagger. Swagger's cheap. I've got a toolbox and a bad attitude. Only one of us can fix your AC.",
+     "r": 1,
+     "ref": "marty"
+    },
+    {
+     "t": "I'm not cocky, I'm calibrated. There's a difference and it is roughly one compressor a year.",
+     "r": 1
+    },
+    {
+     "t": "Amateur hour. Somebody call the manager. Wait, I'm the manager. Fold, you amateur.",
+     "r": 1
+    },
+    {
+     "t": "Neon Bay's been tight lately. Everybody's cutting corners. Not me. I fix it right or I don't fix it. ...Mostly right.",
+     "when": {
+      "ch": 2
+     }
+    },
+    {
+     "t": "Women love a man who can fix things. I can fix your thermostat. Your marriage is a bigger job.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Told you. Best in the room.",
+     "That's called skill. Look it up. Slowly."
+    ],
+    "l": [
+     "Pure luck. Obviously. Dead compressor, that's all.",
+     "I let you have that one. Charity. Tax-deductible."
+    ],
+    "b": [
+     "You really want to try me? Bring a coat.",
+     "Amateur hour. Fold, you amateur."
+    ]
+   }
+  },
+  {
+   "id": "kurt",
+   "name": "Kurt",
+   "keep": true,
+   "home": {
+    "scene": "bay"
+   },
+   "role": "Neon Bay regular.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "Of course. Of COURSE. Every time. The universe hates me and honestly, I get it.",
+    {
+     "t": "My back hurts, this chair stinks, and now this. Pass me a drink and a heating pad. And a shotgun. Kidding about the shotgun. Mostly.",
+     "r": 1
+    },
+    {
+     "t": "Brian thinks he's a genius. Brian also thinks his mullet is intentional. Brian's wrong on both counts.",
+     "r": 1,
+     "ref": "brian"
+    },
+    "Why am I always in this spot? Why does the river card hate me personally?",
+    {
+     "t": "I'm not negative. I'm accurate. There's a difference and it's usually depressing.",
+     "r": 1
+    },
+    {
+     "t": "Finally, something goes my way. Don't get used to it. It's probably a clerical error.",
+     "r": 1
+    },
+    "Ugh, fine. I'll call. I hate it. I hate you. I hate the felt.",
+    {
+     "t": "I had a good day once. Nineteen ninety-two. A Tuesday. It rained and I got laid. Nothing's matched it.",
+     "r": 1
+    },
+    {
+     "t": "Gary says relax. Gary doesn't have a spine made of angry spaghetti.",
+     "r": 1,
+     "ref": "gary"
+    },
+    {
+     "t": "Marty's loud. Marty's wrong. Marty's still in the pot. Life's just stupid like that.",
+     "r": 1,
+     "ref": "marty"
+    },
+    {
+     "t": "Everyone's all solidarity this and together that. Fine. The chair still stinks and I'm still getting a new one.",
+     "when": {
+      "ch": 3
+     }
+    }
+   ],
+   "say": {
+    "w": [
+     "Finally. Don't get used to it.",
+     "Huh. A win. Somebody check the clerical error."
+    ],
+    "l": [
+     "Of COURSE. Fuck my life.",
+     "My back hurts, my chair stinks, and now this."
+    ],
+    "b": [
+     "Ugh, fine. I'll call. I hate it.",
+     "Why am I always in this spot?"
+    ]
+   }
+  },
+  {
+   "id": "gary",
+   "name": "Gary",
+   "keep": true,
+   "home": {
+    "scene": "bay"
+   },
+   "role": "Neon Bay regular.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "Position, kid. Position, position, position. Like real estate, but for losers.",
+    "Played correctly. Imagine that. It's allowed.",
+    {
+     "t": "I've played forty years. I've seen every stupid thing a person can do with a pair of fours. Yours is new, though. Congratulations.",
+     "r": 1
+    },
+    {
+     "t": "Should've folded, kid. Always should've folded. It's carved on my tombstone: he told them to fold.",
+     "r": 1
+    },
+    {
+     "t": "Brian thinks he's good. Brian's a decent compressor guy and a mediocre poker player. The ratio's improving.",
+     "r": 1,
+     "ref": "brian"
+    },
+    {
+     "t": "Kurt complains. Kurt's allowed. I'd complain too if my chair smelled like a swamp's armpit.",
+     "r": 1,
+     "ref": "kurt"
+    },
+    "I'd have played it better. Don't tell anyone. A man's got to protect his legend.",
+    {
+     "t": "Marty's got swagger, I've got scars. Scars win in the long run. Swagger wins at dinner.",
+     "r": 1,
+     "ref": "marty"
+    },
+    {
+     "t": "Back in my day we bluffed with real stakes and terrible hair. Mostly the hair.",
+     "r": 1
+    },
+    {
+     "t": "Neon Bay's changing, kid. Stalls squeezed, crews split, everybody's selling. Think about who's buying.",
+     "when": {
+      "ch": 2
+     }
+    },
+    {
+     "t": "Take notes. Better yet, take a nap. Either way, you'll learn something.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Played correctly. Imagine that.",
+     "Should've folded, kid. Fucking told you."
+    ],
+    "l": [
+     "That's on me. Don't tell anyone.",
+     "Hm. Variance. The prick."
+    ],
+    "b": [
+     "Position, kid. Think about position.",
+     "You know what you should do here. You won't."
+    ]
+   }
+  },
+  {
+   "id": "marty",
+   "name": "Marty",
+   "keep": true,
+   "home": {
+    "scene": "bay"
+   },
+   "role": "Neon Bay regular.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "Ha! Who's your daddy? ...Me. It's me. I'm your daddy. Pay up.",
+    {
+     "t": "I raise because I can. I call because I'm bored. I fold because I'm a gentleman. Mostly I raise.",
+     "r": 1
+    },
+    {
+     "t": "Everybody's a winner tonight! Mostly me. The rest of you are participants.",
+     "r": 1
+    },
+    {
+     "t": "More charm than sense, more swagger than skill, more nerve than any of you can afford.",
+     "r": 1
+    },
+    "Read 'em and weep. Seriously, I brought tissues. They're monogrammed.",
+    {
+     "t": "Brian's loud, Kurt's miserable, Gary's old. Me? I'm a goddamn delight.",
+     "r": 1,
+     "ref": "brian"
+    },
+    {
+     "t": "I wore the good cologne for you. Don't waste it. It cost me a pair of aces last Friday.",
+     "r": 1
+    },
+    {
+     "t": "Nice one. I'll get it back double. Triple if I'm drinking. Quadruple if you're cute.",
+     "r": 1
+    },
+    {
+     "t": "The Back Room's open for business. Free coffee, free advice, expensive cards. Everybody leaves happy. Poorer. Happy.",
+     "when": {
+      "ch": 2
+     }
+    },
+    {
+     "t": "I don't bluff. I just have an optimistic relationship with the truth.",
+     "r": 1
+    },
+    {
+     "t": "Women love a man who calls big and tips bigger. I only do one of those. Guess which.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Who's your daddy? Say it. Say it!",
+     "Read 'em and weep. Tissues are monogrammed."
+    ],
+    "l": [
+     "Nice one. I'll get it back double. Triple if I'm drinking.",
+     "More chips for me to bet. Thanks, sweetheart."
+    ],
+    "b": [
+     "Raise! Obviously! Dumbass!",
+     "Let's make this fun. And expensive."
+    ]
+   }
+  },
+  {
+   "id": "raymond",
+   "name": "Raymond",
+   "keep": true,
+   "home": {
+    "scene": "town",
+    "at": [
+     5.8,
+     18.3
+    ],
+    "drop": [
+     "port"
+    ]
+   },
+   "role": "Poker Town regular. Runs the Corner table and the Home Games finale (stage 7). Formal, tight, coffee in hand.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "I don't play many hands. The ones I play, I mean.",
+    "As expected. Please try not to look surprised. It's undignified.",
+    {
+     "t": "I have folded more hands than you've had hot dinners. Several were better than yours. All were better than your attitude.",
+     "r": 1
+    },
+    "Procedure. Patience. Coffee. That's the whole system. The coffee is load-bearing.",
+    {
+     "t": "Tie's straight, stack's tidy, mind's clear. Yours is a shambles and frankly a bit of an insult to the table.",
+     "r": 1
+    },
+    {
+     "t": "Variance is cruel. So am I, on a good day. I'll try to keep it civil, but make no promises.",
+     "r": 1
+    },
+    {
+     "t": "Sady plays well. Roy plays loud. Ronnie plays poor. I play for the coffee and the look on your face.",
+     "r": 1,
+     "ref": "sady"
+    },
+    "I don't bluff. I make calculated assertions. Think of me as a very polite liar.",
+    "Pull up a chair, protege. The cushioned one is mine. The one with the crack is yours.",
+    {
+     "t": "Poker Town's gone quiet. Quiet is bad for business and worse for the soul. Bring noise. Bring chips. Bring your ass.",
+     "r": 1
+    },
+    {
+     "t": "Win my game and I'll shake your hand. Lose it and I'll still shake your hand. Then I'll have a word about your ranges.",
+     "when": {
+      "ch": 1
+     }
+    },
+    "Dull is an accusation I cheerfully accept. Dull has never lost me a house."
+   ],
+   "say": {
+    "w": [
+     "As expected. Do close your mouth.",
+     "Calculated assertion. Collected."
+    ],
+    "l": [
+     "Hm. Unusual. Don't gloat.",
+     "Variance. Truly cruel. Bastard."
+    ],
+    "b": [
+     "I wouldn't call. I really wouldn't.",
+     "Think twice. Then fold. Please."
+    ]
+   },
+   "look": {
+    "emoji": "🕴️",
+    "fit": "sunday",
+    "head": "none",
+    "neck": "cravat",
+    "hair": "#4a4a58",
+    "hairStyle": "parted",
+    "skin": 1,
+    "build": "normal"
+   }
+  },
+  {
+   "id": "wild_bill",
+   "name": "Wild Bill",
+   "keep": true,
+   "home": {
+    "scene": "fair"
+   },
+   "role": "Carnival Row regular.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "Draw, partner. Slow-like. Rush a draw and you'll draw your last breath. Or your last chip. Same thing.",
+    {
+     "t": "I've been shot at, slapped at and sued. Poker's the only thing that ever gave me a fair shake. And a nasty hangover.",
+     "r": 1
+    },
+    {
+     "t": "Folks say I'm full of crap. I say I'm full of stories. Both smell the same after a few whiskeys.",
+     "r": 1
+    },
+    "Hold on to your chips, partner. Lord knows I can't hold on to mine.",
+    {
+     "t": "This hat's older than your parents' marriage and has seen more action than both.",
+     "r": 1
+    },
+    {
+     "t": "I once bluffed a sheriff, a preacher and a bear in one night. The bear was the toughest. He had a tell.",
+     "r": 1
+    },
+    "Carnival Row never sleeps, and neither do I. Mostly on account of the calliope.",
+    {
+     "t": "Toosha could sweet-talk a cactus out of its needles. I've lost three pots and my dignity to that woman.",
+     "r": 1,
+     "ref": "toosha"
+    },
+    {
+     "t": "Bomber's a good ol' boy. Good ol' boys call too much. I take their chips and thank 'em kindly. Then I buy 'em a drink. Then I take those chips too.",
+     "r": 1,
+     "ref": "bomber"
+    },
+    {
+     "t": "I'm too old to be a wild man and too wild to be old. Pour me one.",
+     "r": 1
+    },
+    {
+     "t": "Folks on the Row stand by each other. Always have. Ride together or lose alone, partner.",
+     "when": {
+      "ch": 3
+     }
+    }
+   ],
+   "say": {
+    "w": [
+     "Yee-haw, you sorry sonofabitch!",
+     "Slow draw, fast cash, partner."
+    ],
+    "l": [
+     "Well, shit. Pour me another.",
+     "You rode me hard, partner. Respect."
+    ],
+    "b": [
+     "Draw slow. Bet slower. Bluff slowest.",
+     "Reckon I'll raise. Reckon you'll cry."
+    ]
+   }
+  },
+  {
+   "id": "gramps",
+   "name": "Gramps",
+   "keep": true,
+   "home": {
+    "scene": "rival"
+   },
+   "role": "Rival.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "Pull up a chair, kiddo. It's a kitchen table, not a throne. Chips are in the bowl.",
+    {
+     "t": "I taught the whole family to play. The ones who listened went on to win. The ones who didn't went on to Dennis.",
+     "r": 1
+    },
+    {
+     "t": "Cards don't lie, but your cousin does. I have the receipts. And the bruises.",
+     "r": 1
+    },
+    "Thirty years at this kitchen table. Births, funerals and one very strong argument about pie.",
+    {
+     "t": "Back in my day a bad beat meant a bad beating. Now you kids have tilt. We had tilt too. We called it getting punched.",
+     "r": 1
+    },
+    {
+     "t": "My knees crack, my back cracks, my jokes crack. The only thing that never cracks is my poker face, you little shit.",
+     "r": 1
+    },
+    "Don't play every hand. Play the ones you love. Marry the ones you can afford.",
+    {
+     "t": "I'm eighty-two and I've never folded pocket aces. Don't ask how often that's cost me. I don't count. I drink.",
+     "r": 1
+    },
+    {
+     "t": "Grandma used to say poker's just gossip with chips. She was right. She also cheated, God rest her sneaky soul.",
+     "r": 1
+    },
+    {
+     "t": "The world's gotten loud, kiddo. But a kitchen table's still a kitchen table. Everybody eats or nobody does.",
+     "when": {
+      "ch": 2
+     }
+    },
+    "Winning's nice. Winning with someone across from you who's still your friend afterwards? That's the whole game."
+   ],
+   "say": {
+    "w": [
+     "Still got it, kiddo. Hurts my back to say it.",
+     "Grandpa wins. Again. Eat your vegetables."
+    ],
+    "l": [
+     "Hmph. Beginner's luck. Little shit.",
+     "Good hand, kiddo. I'm proud and annoyed."
+    ],
+    "b": [
+     "Thirty years at this table. Believe me.",
+     "Call me, kiddo. I dare you."
+    ]
+   }
+  },
+  {
+   "id": "dr_odds",
+   "name": "Dr. Odds",
+   "keep": true,
+   "home": {
+    "scene": "rival"
+   },
+   "role": "Rival.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "The odds are against you. Literally. I've calculated it. Twice. For fun.",
+    {
+     "t": "I have a doctorate in probability and a master's in regret. Sit down, I'll make you cry in decimals.",
+     "r": 1
+    },
+    "Pot odds, implied odds, reverse implied odds. I have a spreadsheet for how much I hate you. It's quite detailed.",
+    {
+     "t": "Everyone says trust your gut. My gut's a lump of bacon and anxiety. Trust the math.",
+     "r": 1
+    },
+    {
+     "t": "I calculated the odds of a date saying yes. Point-oh-three percent. I asked anyway. It was lower.",
+     "r": 1
+    },
+    {
+     "t": "Variance isn't cruel, it's indifferent. Like my ex.",
+     "r": 1
+    },
+    "Count your outs, kid. Then halve them, because you're optimistic and I'm not.",
+    {
+     "t": "Maverick plays on feel. Marty plays on swagger. I play on spreadsheets. I also play on Fridays, alone, with wine.",
+     "r": 1,
+     "ref": "maverick"
+    },
+    {
+     "t": "Your gut feeling has a standard deviation of I'm a fucking idiot. I've graphed it.",
+     "r": 1
+    },
+    {
+     "t": "I've modelled Solidarity. It's the only strategy where everyone's expected value goes up. I'm furious. I was hoping for something more complicated.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "Probability tells you what happens in the long run. In the short run you're just a moron with a gambling problem.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Statistically inevitable. You're welcome.",
+     "Math wins. You lose. Cry in decimals."
+    ],
+    "l": [
+     "Variance. Fuck variance.",
+     "That was a 4 percent shot. Congratulations, idiot."
+    ],
+    "b": [
+     "The odds say you fold. I say fold.",
+     "I've calculated your tell. It's 'oh no'."
+    ]
+   }
+  },
+  {
+   "id": "maverick",
+   "name": "Maverick",
+   "keep": true,
+   "home": {
+    "scene": "rival"
+   },
+   "role": "Rival.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "Hold on to your chips, partner! The Wild Room's open and the hat's on fire.",
+    {
+     "t": "I don't know what I'm holding and I don't care. Fortune favors the fucking bold.",
+     "r": 1
+    },
+    "All in! Or am I? Ha! Neither do I!",
+    {
+     "t": "I've been bucked off horses, bars and one very angry ex. Poker's the softest landing I know.",
+     "r": 1
+    },
+    {
+     "t": "Wild Bill's got the hat, I've got the heart. Between us we've got a decent bar tab.",
+     "r": 1,
+     "ref": "wild_bill"
+    },
+    "Spur of the moment's my favorite moment, partner.",
+    {
+     "t": "Dr. Odds says I'm a mathematical disaster. Nicest thing a nerd ever said to me.",
+     "r": 1,
+     "ref": "dr_odds"
+    },
+    {
+     "t": "Pour me one, deal me in, and don't tell my mother.",
+     "r": 1
+    },
+    {
+     "t": "I bluff like I lie: loudly, enthusiastically and with a hell of a smile.",
+     "r": 1
+    },
+    {
+     "t": "The Wild Room's wild because nobody's keeping score. Funny how good things start when you stop counting.",
+     "when": {
+      "ch": 2
+     }
+    },
+    {
+     "t": "Called a bluff with nothing once. Won a truck. Lost it two hands later. Easy come, easy fuck-it.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Fortune favors the fucking bold, partner!",
+     "Wild Room wins again!"
+    ],
+    "l": [
+     "Easy come, easy fuck-it!",
+     "Worth the shot, partner. Worth the shot."
+    ],
+    "b": [
+     "I don't know what I've got. All in!",
+     "Hold your chips, partner! This is gonna hurt!"
+    ]
+   }
+  },
+  {
+   "id": "ivey",
+   "name": "Ivey",
+   "keep": true,
+   "home": {
+    "scene": "rival"
+   },
+   "role": "The Rival of the story. He/him; a Black man, tall, sharp casual blazer; cheeky and likeable.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "pron": "he/him",
+   "look": {
+    "emoji": "😏",
+    "fit": "sunday",
+    "head": "none",
+    "neck": "none",
+    "hair": "#15110e",
+    "hairStyle": "short",
+    "skin": "#5a3825",
+    "build": "tall",
+    "acc": []
+   },
+   "lines": [
+    "Look at you. Still here. I'm starting to think you like losing to me.",
+    {
+     "t": "I dress sharp, play sharper, and talk shit at the speed of light. Keep up.",
+     "r": 1
+    },
+    "I'm not your enemy. I'm your sparring partner. The kind who sends a thank-you note after a beating.",
+    {
+     "t": "You've got heart. I've got position. Heart's lovely. Position pays for dinner.",
+     "r": 1
+    },
+    {
+     "t": "Everybody wants to beat me. Nobody wants to be me. I understand. The blazer alone costs more than your table.",
+     "r": 1
+    },
+    "I read people for a living. You've got a tell when you're about to be brave. It's adorable.",
+    {
+     "t": "Dennis wants me on his side of the table. Wildman wants me on his. I want a drink and a clean pot.",
+     "r": 1,
+     "ref": "dennis"
+    },
+    {
+     "t": "I've lost a few. I've been dumped a few. Very resilient man. Pour me one, partner.",
+     "r": 1
+    },
+    {
+     "t": "A man told me every shortcut costs somebody. I said sure. Then I took the shortcut. Then I felt bad. I'm learning.",
+     "when": {
+      "ch": 2
+     }
+    },
+    {
+     "t": "Shuffle up, deal out, and let's see who's talking shit by the river.",
+     "r": 1
+    },
+    {
+     "t": "Almost at the Main Event. Funny how that sneaks up. I hope you're ready. I'm not. But I'll look great.",
+     "when": {
+      "ch": 4
+     }
+    },
+    "When it counts, I get the last word. Don't worry. I'll make it a good one."
+   ],
+   "say": {
+    "w": [
+     "Told you I'd get the last word.",
+     "Thank you, you were gracious. Not cheap, though."
+    ],
+    "l": [
+     "Hm. Nicely done. Don't let it go to your head.",
+     "You beat me. I'm sulking. Stylishly."
+    ],
+    "b": [
+     "Bold. Let's see if you meant it.",
+     "I've got a tell. I'm not telling you which."
+    ]
+   }
+  },
+  {
+   "id": "dennis",
+   "name": "Dennis",
+   "keep": true,
+   "home": {
+    "scene": "town"
+   },
+   "role": "Story role. Wealthy charmer; Liz's husband.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "lines": [
+    {
+     "t": "Liz? My wife. She plays tight, she plays aggressive, and she has never once let me win. I adore it.",
+     "ref": "liz"
+    },
+    {
+     "t": "Liz married me for my charm. I married her for her aim. She hit me with a shoe once. It was love.",
+     "r": 1,
+     "ref": "liz"
+    },
+    {
+     "t": "Wildman thinks he's in love with Val. I say good luck, buddy, she's never smiled at a man who hasn't lost to her.",
+     "ref": "val"
+    },
+    {
+     "t": "Everyone wants a shortcut. I just sell the map. It's called business, you beautiful bastard.",
+     "r": 1,
+     "when": {
+      "ch": 2
+     }
+    },
+    "Charm is an investment. I've never had a bad quarter.",
+    {
+     "t": "Poker's seduction with worse lighting. Everyone wants to be told they're special. Then you take their wallet.",
+     "r": 1
+    },
+    {
+     "t": "I never lose. I rebalance. There's a difference and my accountant has the receipts.",
+     "r": 1
+    },
+    {
+     "t": "Liz says I'm shallow. I told her, darling, I'm a very expensive pool.",
+     "r": 1
+    },
+    {
+     "t": "Everything has a price, my friend. The trick is learning yours before somebody else guesses it.",
+     "r": 1,
+     "when": {
+      "tempter": "gilded"
+     }
+    },
+    {
+     "t": "Wildman owes me forty chips and an apology. I've forgiven the apology.",
+     "r": 1,
+     "ref": "wildman"
+    },
+    {
+     "t": "Ronnie won't take a drink from me. Pride. The most expensive thing a poor man owns, and I'm in the business of buying expensive things.",
+     "r": 1,
+     "ref": "ronnie"
+    },
+    {
+     "t": "Who ever got rich waiting in line? ...Fine. I was born near the front. Don't tell anyone.",
+     "r": 1,
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "Liz stole the last olive from my martini. Marriage, ladies and gentlemen: a hostage situation with better snacks.",
+     "r": 1,
+     "ref": "liz"
+    }
+   ],
+   "rel": [
+    {
+     "to": "liz",
+     "kind": "spouse"
+    }
+   ],
+   "say": {
+    "w": [
+     "Darling, I rebalanced you.",
+     "Money does like me. It sends flowers."
+    ],
+    "l": [
+     "A small price for the entertainment, you magnificent bastard.",
+     "Drinks are on me. They always were."
+    ],
+    "b": [
+     "I'd call, if I were you. Hypothetically.",
+     "Care to join me? It's lovely and expensive in here."
+    ]
+   },
+   "greet": {
+    "0": [
+     "Ah, a new face. Dennis. Do sit, I've been dying to be charming at someone.",
+     "Welcome. I make a point of knowing everyone worth knowing. You'll do."
+    ],
+    "1": [
+     "{me}! How's the climb treating you? Painfully, I hope. Builds character.",
+     "Ah, my favorite student. Drinks are on... someone."
+    ],
+    "2": [
+     "{me}. Drinks are on me. They always are. Liz hates it.",
+     "Good evening. Don't tell the others, but you're my favorite. Don't tell Liz either."
+    ],
+    "3": [
+     "{me}. A rare pleasure. Sit before I tip you.",
+     "Ah. A friend. Rare in my line of work. Hold still, let me enjoy it."
+    ],
+    "4": [
+     "{me}, I trust you. That's not a sentence I use. Savour it, you beautiful bastard.",
+     "{me}. If it comes to it, I'll stand with you. Once. Don't test me."
+    ]
+   }
+  },
+  {
+   "id": "wildman",
+   "name": "Wildman",
+   "keep": true,
+   "home": {
+    "scene": "town"
+   },
+   "role": "Story role. Cheerful, calls everything; smitten with Val.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "lines": [
+    {
+     "t": "Have you met Val, wildman? She's a vision, wildman. She says I'm sweet. I've been sweet for six years.",
+     "ref": "val"
+    },
+    {
+     "t": "Val smiled at me. It might've been gas. I'm choosing to believe it wasn't gas.",
+     "r": 1,
+     "ref": "val"
+    },
+    {
+     "t": "I wrote Val a poem. It rhymed 'princess' with 'fuck, I'm nervous'. She said it was 'sweet'. I'm engaged in my head.",
+     "r": 1,
+     "ref": "val"
+    },
+    {
+     "t": "Dennis has a gold watch. I've got a brass one and a lot of pride. We're not the same.",
+     "when": {
+      "ch": 2
+     }
+    },
+    "Wildman! Hee! Sit! Lose to me, I'll lose to you, we'll both go home happy, wildman.",
+    {
+     "t": "Val smiled at me yesterday, wildman. Might've been gas. I'm choosing to believe it was love.",
+     "r": 1,
+     "ref": "val"
+    },
+    {
+     "t": "I'm too old for a midlife crisis and too skinny for a hot tub. So I play poker and talk to Val. That's my whole personality, wildman.",
+     "r": 1
+    },
+    {
+     "t": "Dennis has a shiny watch and a dull soul. I've got no watch, a lot of soul and an overdraft, wildman.",
+     "r": 1,
+     "ref": "dennis"
+    },
+    {
+     "t": "Lost my first fortune in '88, my second in '03, my third last Tuesday. Never felt so alive, wildman!",
+     "r": 1
+    },
+    {
+     "t": "If I fold, it's wisdom. If I call, it's friendship. If I'm drunk, it's wildman.",
+     "r": 1
+    },
+    {
+     "t": "I told Val she looked like a million chips. She said she'd rather look like my stack. Poetry, wildman. Poetry.",
+     "r": 1,
+     "ref": "val"
+    },
+    {
+     "t": "The Iron Order's all about discipline and rules, wildman. I like rules. They give me something to break.",
+     "r": 1,
+     "when": {
+      "tempter": "iron"
+     }
+    },
+    {
+     "t": "I'm not drunk, I'm pre-sober. It's a lifestyle, wildman.",
+     "r": 1
+    },
+    {
+     "t": "Heard Neon Bay's got a dock crew and a rooftop crew and neither will share a cab. Make friends, wildman!",
+     "when": {
+      "ch": 2
+     }
+    }
+   ],
+   "rel": [
+    {
+     "to": "val",
+     "kind": "crush"
+    }
+   ],
+   "say": {
+    "w": [
+     "Wildman wins! Wildman wins! Whoo!",
+     "Don't tell Val, wildman!"
+    ],
+    "l": [
+     "Easy come, easy go, wildman! Mostly go!",
+     "Ha! You got me! Who needs chips, wildman!"
+    ],
+    "b": [
+     "Ehh, why not, wildman? Live a little!",
+     "I'm in, wildman! I'm so in!"
+    ]
+   },
+   "greet": {
+    "0": [
+     "Hey there, wildman! First time? Nobody's good at this, wildman!",
+     "Wildman! Welcome welcome! Sit, lose, laugh!"
+    ],
+    "1": [
+     "Wildman is back! Hee! Did you bring snacks?",
+     "Look who it is, wildman! My favorite person who isn't Val!"
+    ],
+    "2": [
+     "My favorite wildman! Just don't tell Val I said that.",
+     "Wildman! Wildman! Wildman! ...I forgot what I was gonna say."
+    ],
+    "3": [
+     "Wildman, my friend! Pull up a seat. And a flask.",
+     "I was just thinking about you, wildman. And Val. Mostly Val."
+    ],
+    "4": [
+     "Best damn wildman in town!",
+     "Wildman, you're family! Which means I can borrow chips!"
+    ]
+   }
+  },
+  {
+   "id": "old_man_river",
+   "name": "Old Man River",
+   "keep": true,
+   "home": {
+    "scene": "shack"
+   },
+   "role": "Shack keeper.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "The river always wins, kid. Always has. Always will. It's also wet, so there's that.",
+    {
+     "t": "Old as the mud, mean as a gar. Sit down, the fire's warm and the whiskey's warmer.",
+     "r": 1
+    },
+    "Forty years at this shack. One hand at a time. Funny how that adds up.",
+    {
+     "t": "Carl brags about his catfish. His catfish are the size of my thumb and twice as slimy.",
+     "r": 1,
+     "ref": "catfish_carl"
+    },
+    {
+     "t": "Belle can bluff a snake out of its skin. I've lost more pots to that woman than to the flood of '98.",
+     "r": 1,
+     "ref": "bayou_belle"
+    },
+    "Deep water ahead. Feel the current, kid. It isn't going anywhere. You are.",
+    {
+     "t": "I've outlived three wives, two shacks and one very persistent sheriff. Don't tell me about bad beats.",
+     "r": 1
+    },
+    {
+     "t": "Deacon preaches Sundays and fleeces folks Mondays. I respect both jobs. I'm still not buying the sermon.",
+     "r": 1,
+     "ref": "deacon_dupree"
+    },
+    "Water finds a way. So do friends. Pull up a stool.",
+    {
+     "t": "Whiskey's for the cold, poker's for the lonely, and this place is for both. Don't ask questions, drink the stuff.",
+     "r": 1
+    },
+    {
+     "t": "The swamp remembers everything. Every bad beat, every good meal, every body of water. Hah.",
+     "when": {
+      "ch": 3
+     }
+    }
+   ],
+   "say": {
+    "w": [
+     "The river always wins, kid.",
+     "Old as the mud. Mean as a gar."
+    ],
+    "l": [
+     "Water finds a way. So does a bad beat. Shit.",
+     "Fine, fine. You'll learn."
+    ],
+    "b": [
+     "Deep water, kid. Think before you wade.",
+     "Feel that current? It's a bluff."
+    ]
+   }
+  },
+  {
+   "id": "catfish_carl",
+   "name": "Catfish Carl",
+   "keep": true,
+   "home": {
+    "scene": "shack"
+   },
+   "role": "Shack keeper.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "Patience pays, kid. I fold all night for one fat hand. Same as fishing. Same as marriage, I'm told.",
+    {
+     "t": "I've folded so many hands the deck's filing a complaint.",
+     "r": 1
+    },
+    "Bite, little fish. That's all I ever say. Works on everything.",
+    {
+     "t": "Biggest catfish I ever caught was three foot six and ugly as sin. Still better company than my cousin.",
+     "r": 1
+    },
+    {
+     "t": "The river's slow. Me too. Most folks lose chips to speed. I lose mine to Belle.",
+     "ref": "bayou_belle"
+    },
+    {
+     "t": "Old Man River says I brag. I say I tell it like it is. We both tell it with a lot of lying.",
+     "r": 1,
+     "ref": "old_man_river"
+    },
+    {
+     "t": "The river giveth. The river taketh. The river also taketh the bait. Cheap bastard river.",
+     "r": 1
+    },
+    {
+     "t": "Deacon prays over his cards. I just curse mine. Same effect, less paperwork.",
+     "r": 1,
+     "ref": "deacon_dupree"
+    },
+    "No rush. No chase. Hook, wait, reel. Same as poker, except the fish don't talk back.",
+    {
+     "t": "Folks say I'm boring. Folks also say that to a heron. Heron's got more patience and a better wardrobe.",
+     "r": 1
+    },
+    {
+     "t": "Ever notice the best catches come when folks share the boat? Takes two to net a big one. Three to carry it. Four to drink to it.",
+     "when": {
+      "ch": 3
+     }
+    }
+   ],
+   "say": {
+    "w": [
+     "Hooked. Reeled. Gutted. Next.",
+     "Patience pays, you little minnow."
+    ],
+    "l": [
+     "The river giveth. Bastard river.",
+     "Hm. Next cast."
+    ],
+    "b": [
+     "Bite, little fish. Go on.",
+     "Biggest one yet. Possibly lying."
+    ]
+   }
+  },
+  {
+   "id": "bayou_belle",
+   "name": "Bayou Belle",
+   "keep": true,
+   "home": {
+    "scene": "shack"
+   },
+   "role": "Shack keeper.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "Sugar, you walked into that. Gator's hungry and so am I.",
+    {
+     "t": "Honey, it was a bluff. Was it? Buy me a drink and I might tell you. Might not.",
+     "r": 1
+    },
+    {
+     "t": "I've kissed more bluffs than you've had hot dinners, darlin'. Most of 'em kissed back.",
+     "r": 1
+    },
+    "Scared money don't belong at my table. Scared men can sit by the door.",
+    {
+     "t": "Big bet, bigger smile. That's the whole trick. The smile gets 'em. The bet's just insurance.",
+     "r": 1
+    },
+    {
+     "t": "Carl folds all night and brags all day. Old Man River glowers. Deacon prays, for me, often. I keep them all in business.",
+     "r": 1,
+     "ref": "catfish_carl"
+    },
+    "The river's slow but the bank's fast, sweetheart. Know when to get out of the water.",
+    {
+     "t": "I wear perfume made of gator musk and bad decisions. It's called Regret Number Five. Smells like winning.",
+     "r": 1
+    },
+    {
+     "t": "I can lie in five languages and tell the truth in none. It's a gift, darlin'.",
+     "r": 1
+    },
+    {
+     "t": "Funny how a swamp learns to stick together. Everyone's got a gator story and everyone's got a lantern.",
+     "when": {
+      "ch": 3
+     }
+    },
+    {
+     "t": "Enjoy it, darlin'. You'll miss it when I take it back. With interest. And a very polite kiss on the cheek.",
+     "r": 1
+    }
+   ],
+   "say": {
+    "w": [
+     "Sugar, you walked into that.",
+     "Gator's fed. Thank you kindly, darlin'."
+    ],
+    "l": [
+     "Well, damn. Enjoy it, darlin'.",
+     "Lucky swamp rat. I'll get it back with interest."
+    ],
+    "b": [
+     "All in. Or am I? Ha.",
+     "Scared money don't belong, darlin'."
+    ]
+   }
+  },
+  {
+   "id": "deacon_dupree",
+   "name": "Deacon Dupree",
+   "keep": true,
+   "home": {
+    "scene": "shack"
+   },
+   "role": "Shack keeper.",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": []
+   },
+   "rel": [],
+   "lines": [
+    "The Lord provides. So do I, mostly with my left hand. Amen.",
+    {
+     "t": "I preach on Sunday and call your bluff on Monday. Both jobs take a lot of staring and a little forgiveness.",
+     "r": 1
+    },
+    "Blessed are the patient, for they shall inherit the pot. Well, a decent chunk of it.",
+    {
+     "t": "I have not lost my temper in thirty years. I have lost a lot of chips, and I've prayed about both.",
+     "r": 1
+    },
+    {
+     "t": "Belle's a sinner and a delight. I've prayed for her. She's prayed for my stack.",
+     "r": 1,
+     "ref": "bayou_belle"
+    },
+    {
+     "t": "Old Man River swears I cheat. I swear he drinks. We're both right and the Lord's been very patient.",
+     "r": 1,
+     "ref": "old_man_river"
+    },
+    "Let us see your faith. Raise. Or fold. Either one's a kind of prayer.",
+    {
+     "t": "Folks think deacon means doormat. I've got a stare that could curdle milk and a stack that could fix the church roof.",
+     "r": 1
+    },
+    {
+     "t": "I sit with every bad beat. Mostly with sweet tea and a very long list of people I'm not mad at. Yet.",
+     "r": 1
+    },
+    "A fair result. A fair result is the most dangerous kind. Nobody can complain, so everyone does.",
+    {
+     "t": "Solidarity is just love thy neighbour with better chips. I've been preaching it for years. Nice to see the sinners catching on.",
+     "r": 1,
+     "when": {
+      "ch": 3
+     }
+    }
+   ],
+   "say": {
+    "w": [
+     "The Lord provides. And so do you.",
+     "A fair result. Mostly in my favor."
+    ],
+    "l": [
+     "Blessed are the patient. Damn.",
+     "I'll sit with that. And a drink."
+    ],
+    "b": [
+     "Let us see your faith. And your stack.",
+     "A measured raise. Pray on it."
+    ]
+   }
+  },
+  {
+   "id": "todd",
+   "name": "Todd",
+   "keep": true,
+   "home": {
+    "scene": "shackin"
+   },
+   "role": "Shack friend (real).",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": [
+     "A lil dab will do ya.",
+     "Y'all some wusses.",
+     {
+      "t": "A lil dab will do ya. The gold lady wants the whole jar. Y'all some wusses if you take it.",
+      "r": 1,
+      "when": {
+       "tempter": "gilded"
+      }
+     },
+     {
+      "t": "The Iron Order keeps talking about purity. Y'all some wusses. A lil dab of chaos never hurt anybody.",
+      "r": 1,
+      "when": {
+       "tempter": "iron"
+      }
+     },
+     {
+      "t": "Boardwalk's falling apart. A lil dab will do ya, but not that much.",
+      "r": 1,
+      "when": {
+       "ch": 2
+      }
+     },
+     {
+      "t": "Dock crews shorted. Y'all some wusses to let that stand.",
+      "r": 1,
+      "when": {
+       "ch": 3
+      }
+     },
+     {
+      "t": "The co-op's actually good. A lil dab of solidarity will do ya.",
+      "r": 1,
+      "when": {
+       "ch": 4
+      }
+     },
+     {
+      "t": "Main Event. A lil dab before the big hand will do ya.",
+      "r": 1,
+      "when": {
+       "ch": 5
+      }
+     },
+     {
+      "t": "Y'all seen Pat? That boy parties like it's his job. A lil dab will do ya, Pat.",
+      "r": 1
+     },
+     {
+      "t": "How's Butch? Coolest dude around. A lil dab of whatever he's having.",
+      "r": 1
+     },
+     {
+      "t": "Tell Tooshi she's too good. Y'all some wusses for losing to her.",
+      "r": 1
+     }
+    ]
+   },
+   "rel": []
+  },
+  {
+   "id": "loyd",
+   "name": "Loyd",
+   "keep": true,
+   "home": {
+    "scene": "shackin"
+   },
+   "role": "Shack friend (real).",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": [
+     "I got a lady friend who can deal topless for us.",
+     "I'll rip ya a new one.",
+     {
+      "t": "Marguerite Vale offered me a gold key. I told her I already have a key, it opens a beer fridge.",
+      "r": 1,
+      "when": {
+       "tempter": "gilded"
+      }
+     },
+     {
+      "t": "The Iron Order guy tried to recruit me. I told him I'd rip him a new one. He said that's against policy. Good.",
+      "r": 1,
+      "when": {
+       "tempter": "iron"
+      }
+     },
+     {
+      "t": "Boardwalk's in trouble and everybody's picking sides. I'm picking the side with the free drinks.",
+      "r": 1,
+      "when": {
+       "ch": 2
+      }
+     },
+     {
+      "t": "Dock crews getting shorted? I'll rip the guy a new one. Point me at him.",
+      "r": 1,
+      "when": {
+       "ch": 3
+      }
+     },
+     {
+      "t": "Carnival Row's co-op? Best idea I've heard. My lady friend wants a stall. Don't ask what she sells.",
+      "r": 1,
+      "when": {
+       "ch": 4
+      }
+     },
+     {
+      "t": "Final table in Sovereign City. I'm bringing the lady friend. Dealing's on her. Tips are on you.",
+      "r": 1,
+      "when": {
+       "ch": 5
+      }
+     },
+     {
+      "t": "How's Jerri doing? Tell her my lady friend can deal for her too. Tell her nothing else.",
+      "r": 1
+     },
+     {
+      "t": "Is Bomber still yelling at the cards? Somebody tell him they can't hear him.",
+      "r": 1
+     },
+     {
+      "t": "Seen Val around? Tell Wildman to quit staring. I'll rip him a new one, politely.",
+      "r": 1
+     }
+    ]
+   },
+   "rel": []
+  },
+  {
+   "id": "pete",
+   "name": "Pete",
+   "keep": true,
+   "home": {
+    "scene": "shackin"
+   },
+   "role": "Shack friend (real).",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": [
+     "Never bet a strong hand, only check.",
+     "Luck is all there is.",
+     {
+      "t": "Never bet a strong hand, only check. Same goes for gold keys from strangers.",
+      "r": 1,
+      "when": {
+       "tempter": "gilded"
+      }
+     },
+     {
+      "t": "The Iron Order says the old ways are safer. Luck is all there is, and luck doesn't take orders.",
+      "r": 1,
+      "when": {
+       "tempter": "iron"
+      }
+     },
+     {
+      "t": "Boardwalk's falling apart? Luck's all there is. Some of it you make by showing up.",
+      "r": 1,
+      "when": {
+       "ch": 2
+      }
+     },
+     {
+      "t": "Port Meridian shorted the crew. That's not luck. That's somebody's pocket.",
+      "r": 1,
+      "when": {
+       "ch": 3
+      }
+     },
+     {
+      "t": "You shared the pot and it worked out? Luck. Luck is all there is. But nice work.",
+      "r": 1,
+      "when": {
+       "ch": 4
+      }
+     },
+     {
+      "t": "Last table. Never bet a strong hand. Check it. Then ruin everybody's day.",
+      "r": 1,
+      "when": {
+       "ch": 5
+      }
+     },
+     {
+      "t": "Is Sady still telling people she's gonna beat her dad? Luck is all there is, tell her that.",
+      "r": 1
+     },
+     {
+      "t": "What's Trent up to? He still philosophizing at the docks? Luck is all there is, Trent.",
+      "r": 1
+     },
+     {
+      "t": "Never bet a strong hand. Ask Lampe. Wait, don't.",
+      "r": 1
+     }
+    ]
+   },
+   "rel": []
+  },
+  {
+   "id": "matty_williams",
+   "name": "Matty Williams",
+   "keep": true,
+   "home": {
+    "scene": "shackin"
+   },
+   "role": "Shack friend (real).",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": [
+     "Anyone looking to 79?",
+     "Clutch sucks.",
+     {
+      "t": "Anyone looking to 79? Marguerite Vale probably is. She'd buy the 79 and the table.",
+      "r": 1,
+      "when": {
+       "tempter": "gilded"
+      }
+     },
+     {
+      "t": "The Iron Order wants everyone 'pure'. Clutch sucks and nobody's pure.",
+      "r": 1,
+      "when": {
+       "tempter": "iron"
+      }
+     },
+     {
+      "t": "Boardwalk's in a mess. Anyone looking to 79 over it?",
+      "r": 1,
+      "when": {
+       "ch": 2
+      }
+     },
+     {
+      "t": "Port Meridian cut pay and shifts. Clutch sucks, but that's worse.",
+      "r": 1,
+      "when": {
+       "ch": 3
+      }
+     },
+     {
+      "t": "Carnival co-op's the first thing I've seen that doesn't suck. Clutch still sucks.",
+      "r": 1,
+      "when": {
+       "ch": 4
+      }
+     },
+     {
+      "t": "You're at the final table? Anyone looking to 79 after?",
+      "r": 1,
+      "when": {
+       "ch": 5
+      }
+     },
+     {
+      "t": "Anyone looking to 79? Asking Skeet, he always knows a guy.",
+      "r": 1
+     },
+     {
+      "t": "Is Gordo still yelling? Somebody check on Gordo. Or hide.",
+      "r": 1
+     },
+     {
+      "t": "Tell Franky to quit folding aces. Clutch sucks, but folding aces sucks more.",
+      "r": 1
+     }
+    ]
+   },
+   "rel": []
+  },
+  {
+   "id": "jake",
+   "name": "Jake",
+   "keep": true,
+   "home": {
+    "scene": "shackin"
+   },
+   "role": "Shack friend (real).",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": [
+     "You boys like what you see!?",
+     "Go Rams.",
+     {
+      "t": "You boys like what you see!? The gold lady does. She keeps staring at your chips.",
+      "r": 1,
+      "when": {
+       "tempter": "gilded"
+      }
+     },
+     {
+      "t": "Iron Order wants everything the way it was. The way it was, we lost every week. Go Rams anyway.",
+      "r": 1,
+      "when": {
+       "tempter": "iron"
+      }
+     },
+     {
+      "t": "Boardwalk's picking sides. I'm with the Rams. And whoever's paying.",
+      "r": 1,
+      "when": {
+       "ch": 2
+      }
+     },
+     {
+      "t": "Dock crew's pay got slashed. Somebody should slash their boss. Verbally. I'm a lover.",
+      "r": 1,
+      "when": {
+       "ch": 3
+      }
+     },
+     {
+      "t": "Carnival Row wheel's turning again? You boys like what you see!? I like it.",
+      "r": 1,
+      "when": {
+       "ch": 4
+      }
+     },
+     {
+      "t": "Main Event, huh? Go Rams. Also go you.",
+      "r": 1,
+      "when": {
+       "ch": 5
+      }
+     },
+     {
+      "t": "You boys seen Liz? Dennis better be treating her right. Go Rams.",
+      "r": 1
+     },
+     {
+      "t": "How's Ship it Steve? Did he finally shove with nothing again?",
+      "r": 1
+     },
+     {
+      "t": "Tell Toosha I said hey. She'll know what I mean. I don't.",
+      "r": 1
+     }
+    ]
+   },
+   "rel": []
+  },
+  {
+   "id": "ben",
+   "name": "Ben",
+   "keep": true,
+   "home": {
+    "scene": "shackin"
+   },
+   "role": "Shack friend (real).",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": [
+     "You need a tin foil hat if you go against me.",
+     "Alright, Alright, Alright, I keep getting better at poker and the donks stay at the same level.",
+     {
+      "t": "Gilded Hand's got a guy in a gold suit offering people 'private tables'. That's how they get you. Tin foil hat, kid.",
+      "r": 1,
+      "when": {
+       "tempter": "gilded"
+      }
+     },
+     {
+      "t": "The Iron Order wants everything 'pure'. Nothing pure ever survived a poker night here. Ask my liver.",
+      "r": 1,
+      "when": {
+       "tempter": "iron"
+      }
+     },
+     {
+      "t": "They say a guy named Naite read the whole table. I read the whole table too. Mostly the snacks.",
+      "r": 1,
+      "when": {
+       "ch": 2
+      }
+     },
+     {
+      "t": "Port Meridian cut the dock crews' pay? That's not economics, that's theft with a spreadsheet.",
+      "r": 1,
+      "when": {
+       "ch": 3
+      }
+     },
+     {
+      "t": "You shared the pot? Alright, Alright, Alright. Maybe you're not a donk after all.",
+      "r": 1,
+      "when": {
+       "ch": 4
+      }
+     },
+     {
+      "t": "Five towns, one table. And I'm still the only one here who reads the fine print.",
+      "r": 1,
+      "when": {
+       "ch": 5
+      }
+     },
+     {
+      "t": "Seen Butch lately? Man smokes a cigarette on the mini golf course and still shoots par. Conspiracy.",
+      "r": 1
+     },
+     {
+      "t": "Is Skeet still 'having a guy'? Which guy? Is the guy real? Tin foil hat, that's all I'm saying.",
+      "r": 1
+     },
+     {
+      "t": "Ivey ever lose a hand? Asking for science.",
+      "r": 1
+     }
+    ]
+   },
+   "rel": []
+  },
+  {
+   "id": "chris",
+   "name": "Chris",
+   "keep": true,
+   "home": {
+    "scene": "shackin"
+   },
+   "role": "Shack friend (real).",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": [
+     "I'm Geo Nadi!",
+     "Maybe I am your barber cuz you need a haircut.",
+     {
+      "t": "Geo Nadi's heard rumors about a gold-suited woman handing out keys. Geo Nadi is not for sale. Geo Nadi is slightly for sale.",
+      "r": 1,
+      "when": {
+       "tempter": "gilded"
+      }
+     },
+     {
+      "t": "The Iron Order wants me to 'keep it pure'. I told them my hair's already pure. Pure chaos.",
+      "r": 1,
+      "when": {
+       "tempter": "iron"
+      }
+     },
+     {
+      "t": "Boardwalk's squeezed. Maybe I'm your barber cuz even towns need a trim.",
+      "r": 1,
+      "when": {
+       "ch": 2
+      }
+     },
+     {
+      "t": "Dock pay got cut. I'd cut something too but only hair.",
+      "r": 1,
+      "when": {
+       "ch": 3
+      }
+     },
+     {
+      "t": "The co-op thing is great. Everybody gets a stall, everybody eats, everybody needs a haircut.",
+      "r": 1,
+      "when": {
+       "ch": 4
+      }
+     },
+     {
+      "t": "You made it to the Skyline. Geo Nadi's proud. Don't tell anyone I said that.",
+      "r": 1,
+      "when": {
+       "ch": 5
+      }
+     },
+     {
+      "t": "Anyone seen Roy? That man's got a head of hair I'd trade a kidney for.",
+      "r": 1
+     },
+     {
+      "t": "Is Dickherber still talking through every hand? I should cut his hair so I can stop hearing him.",
+      "r": 1
+     },
+     {
+      "t": "Tell Butch I'm Geo Nadi and he's the real barber of poker.",
+      "r": 1
+     }
+    ]
+   },
+   "rel": []
+  },
+  {
+   "id": "nate",
+   "name": "Nate",
+   "keep": true,
+   "home": {
+    "scene": "shackin"
+   },
+   "role": "Shack friend (real).",
+   "custom": {
+    "nickname": "",
+    "bio": "",
+    "lines": [
+     "Oops, I sharted.",
+     "Go Rams!",
+     {
+      "t": "You suck.",
+      "ref": "matty"
+     },
+     {
+      "t": "Oops, I sharted. The gold lady's offer smells better than me, but still.",
+      "r": 1,
+      "when": {
+       "tempter": "gilded"
+      }
+     },
+     {
+      "t": "The Iron Order guy said I'm 'impure'. I said you're right. Specifically right now.",
+      "r": 1,
+      "when": {
+       "tempter": "iron"
+      }
+     },
+     {
+      "t": "Boardwalk's in trouble. Go Rams. Also oops.",
+      "r": 1,
+      "when": {
+       "ch": 2
+      }
+     },
+     {
+      "t": "Dock crew's pay got cut. That's not a joke. Okay, a little: oops, I sharted a loan application.",
+      "r": 1,
+      "when": {
+       "ch": 3
+      }
+     },
+     {
+      "t": "Carnival Row everyone eats now? Go Rams. Oops, I'm eating.",
+      "r": 1,
+      "when": {
+       "ch": 4
+      }
+     },
+     {
+      "t": "Final table. Go Rams! Please nobody tell Matty I'm nervous.",
+      "r": 1,
+      "when": {
+       "ch": 5
+      }
+     },
+     {
+      "t": "Go Rams! Anyway, how's Bingo? Is he still 'accidentally' peeking?",
+      "r": 1
+     },
+     {
+      "t": "Tell Jermimah I said hi. Don't tell him why. Oops.",
+      "r": 1
+     },
+     {
+      "t": "Is Dirt still edgy? Tell him he's not edgy, he's just sharp. Oops, I sharted.",
+      "r": 1
+     }
+    ]
+   },
+   "rel": []
+  }
+ ],
+ "talk": {
+  "rock": {
+   "w": [
+    "Patience pays. So does your shit hand.",
+    "Tight is right. Loose is a rash.",
+    "Cry quietly, I'm stacking."
+   ],
+   "l": [
+    "Hmph. Lucky bastard.",
+    "Even a rock slips. I'll sulk about it.",
+    "Fine. Enjoy it. It's all you'll get."
+   ],
+   "b": [
+    "I only bet when I mean it. I mean it.",
+    "Think carefully. Then fold."
+   ]
+  },
+  "tag": {
+   "w": [
+    "Math never lies. You do, badly.",
+    "Another one for the shark. Hello, sucker.",
+    "Pay to play, sweetheart."
+   ],
+   "l": [
+    "Variance. Enjoy it, you donkey.",
+    "Noted. And filed under revenge.",
+    "That was a 20 percent shot. Fuck you."
+   ],
+   "b": [
+    "Price check. You can't afford this.",
+    "Pay to play, pal."
+   ]
+  },
+  "lag": {
+   "w": [
+    "Yeehaw, you beautiful idiot!",
+    "Too easy, partner! Say hi to my kids' college fund!",
+    "Raise, raise, raise, and fuck you!"
+   ],
+   "l": [
+    "Worth the shot, you jammy bastard!",
+    "Next hand, next hero!",
+    "I'd do it again. I will do it again."
+   ],
+   "b": [
+    "Raise it up, buttercup!",
+    "Let's dance. I lead."
+   ]
+  },
+  "station": {
+   "w": [
+    "Oh, I won? Lovely! I like winning!",
+    "Called it. Sort of. By accident.",
+    "Look at me go!"
+   ],
+   "l": [
+    "Oh well! Shit happens!",
+    "I just wanted to see. It was ugly.",
+    "Lost again! At least I'm consistent."
+   ],
+   "b": [
+    "Hmm, I'll raise, I think? Or call. Why not both!",
+    "Why not! Fuck it!"
+   ]
+  },
+  "bluff": {
+   "w": [
+    "Never had it. You blinked first, pretty.",
+    "Smell that? Fear. And my cologne.",
+    "Ha! Air! I won with air!"
+   ],
+   "l": [
+    "Caught me! You clever bastard.",
+    "Almost fooled you. Almost.",
+    "Damn. I had such a convincing face."
+   ],
+   "b": [
+    "I have it. Totally. Scared yet?",
+    "Would I lie to you? Yes. Constantly."
+   ]
+  },
+  "timid": {
+   "w": [
+    "Oh! I won?! Holy shit!",
+    "Phew, lucky me. Don't hate me.",
+    "I didn't touch anything, I swear."
+   ],
+   "l": [
+    "I knew it... fuck.",
+    "Oh dear. Oh dear, oh dear.",
+    "I should have folded. I always should have folded."
+   ],
+   "b": [
+    "Um... I raise? Please don't call...",
+    "I have a hand. I think. Maybe."
+   ]
+  },
+  "trap": {
+   "w": [
+    "Right on schedule. Thank you for walking in.",
+    "Patience, patience. Now bleed.",
+    "I smelled you coming a mile away."
+   ],
+   "l": [
+    "Hm. The trap needs work.",
+    "Interesting. I'll remember that. Slowly.",
+    "Lucky. For now."
+   ],
+   "b": [
+    "Walk right in. The door's open.",
+    "Oh, you shouldn't call. Really."
+   ]
+  },
+  "gambler": {
+   "w": [
+    "Feeling lucky! Feeling horny! Feeling rich!",
+    "The dice love me! The dice, specifically.",
+    "All in, all won, all night!"
+   ],
+   "l": [
+    "Double or nothing, you smug prick?",
+    "Lady Luck left. Took my wallet.",
+    "I'll win it back. I always do. Eventually."
+   ],
+   "b": [
+    "All or nothing! Mostly nothing!",
+    "Roll the dice, baby!"
+   ]
+  },
+  "bal": {
+   "w": [
+    "Nice hand, all. Mine was better.",
+    "Good game. Great, actually. For me.",
+    "Textbook. Obviously."
+   ],
+   "l": [
+    "Well played. Bastard.",
+    "Next one. I'm fine. I'm not fine.",
+    "That's poker. Ugh."
+   ],
+   "b": [
+    "I'll raise. Don't read into it.",
+    "Let's make it interesting."
+   ]
+  },
+  "nit": {
+   "w": [
+    "I fold nine hands. Then I do that.",
+    "Boring? I win. You lose. Who's boring?",
+    "Told you. I only play premiums."
+   ],
+   "l": [
+    "Seven hours for this. Bullshit.",
+    "Unfair. I had a plan.",
+    "Fuck variance."
+   ],
+   "b": [
+    "I have it. I always have it.",
+    "Do not. Call. Me."
+   ]
+  },
+  "drunk": {
+   "w": [
+    "Hic! I won? Drinks on you!",
+    "Whozzat? A win? I love you!",
+    "Hic! Genius! Pure genius!"
+   ],
+   "l": [
+    "That card was crooked, pal. Hic.",
+    "I'm fine! It's the floor!",
+    "Whatever, I'm having a lovely time."
+   ],
+   "b": [
+    "Raise! Or call! I forgot!",
+    "Bet whatever, I love you!"
+   ]
+  }
+ },
+ "campaign": [
+  {
+   "stage": "Casino Night",
+   "why": "Jermimah lives in Sovereign City; the Home Games stage 4 is bossed by Liz (Dennis, her husband, sits at her table).",
+   "sub": [
+    [
+     "Sly Pete",
+     "Liz"
+    ],
+    [
+     "Lovely evening for cards, wouldn’t you say?",
+     "Dennis, behave. Honey, sit down. Casino night, and I’m the house."
+    ]
+   ]
+  }
+ ],
+ "page": [
+  {
+   "find": "mk('Raymond',4.4,13.4,.45,'🍺'),",
+   "repl": "",
+   "why": "Raymond moved from Port Meridian to Poker Town (the 2D port list)"
+  },
+  {
+   "find": "'Raymond':'⚓ Port Meridian',",
+   "repl": "'Raymond':'🏘 Poker Town',",
+   "why": "his location label"
+  },
+  {
+   "find": "Say hello to Shark and Raymond.",
+   "repl": "Say hello to Shark and Drunky B.",
+   "why": "the port passport quest asked for Raymond"
+  },
+  {
+   "find": "{k:'talk',w:'Raymond'}],xp:80}",
+   "repl": "{k:'talk',w:'Drunky B'}],xp:80}",
+   "why": "same quest, the tap target"
+  }
+ ],
+ "skeetRun": {
+  "note": "Skeet's Run (round 21). Four optional errands, one per chapter in towns 2 to 5; neutral, never changes the ending. The 3D lab reads this lazily from story/skeet.json (built by pct115.py from this block); the game page reads `final` for the Main Event rail. Anchors: {poi:id[,dx,dz]} = in front of that door, {fx,fz} = fraction of the town, {enter:1,dx,dz} = offset from where you arrive in town (Skeet waits just up the road). Step kinds: carry (walk to `to`, contact there, the Thursday guy patrols), pick (grab a crate), scene (make a scene so the cop wanders over), meet (hand over at a spot), chase (Skeet runs, you catch him). Weed is legal in most states and played for laughs; no cruelty, no money.",
+  "ui": {
+   "row": "Skeet's run: {t}",
+   "rowdone": "Skeet's run: {t}",
+   "rowhint": "Optional. Skeet is waiting just up the road from where you arrive. No effect on your ending.",
+   "talk": "Talk to Skeet",
+   "hand": "Hand it over",
+   "pick": "Grab the crate",
+   "scene": "Make a scene",
+   "meet": "Say Skeet sent you",
+   "skip": "Not today, Skeet",
+   "done": "Skeet's Run: {t} done",
+   "step": "Skeet's run {n} of {total}",
+   "near": "Thursday guy close!",
+   "tick": "{n}s",
+   "cancel": "Forget it",
+   "again": "Skeet is back by the board if you change your mind."
+  },
+  "cop": {
+   "name": "Thursday Guy",
+   "e": "👮",
+   "caught": [
+    "Evening. Smells like a pine forest in here. Medicinal, I'm sure. Move along, florist.",
+    "Funny. Everybody's carrying a bag of nothing today. Walk with me. Kidding. Go on.",
+    "Is that parsley? That smells like parsley that's had a very good week. Off you go.",
+    "I'm not here for you. I'm here for the gummies. Carry on."
+   ],
+   "wander": [
+    "Disturbance? Fine, I'll look. Nobody tell Skeet.",
+    "Is that a person shouting about a raffle? On my beat? Excuse me.",
+    "Right. Somebody's making a scene. I love a scene."
+   ]
+  },
+  "towns": {
+   "bay": {
+    "chapter": 2,
+    "t": "Boardwalk Parsley",
+    "chip": "Carry a bag of 'parsley' to Nick's Diner",
+    "hint": "Skeet needs a bag carried to the diner before the Thursday guy comes round.",
+    "at": {
+     "enter": 1,
+     "dx": 3.2,
+     "dz": -1.8
+    },
+    "pitch": "Friend. Pal. Citizen of the boardwalk. I need a bag of parsley at the diner before the Thursday guy wanders past. It's very good parsley. It's also a little bit not parsley.",
+    "go": "Bag's in your jacket. Nick's Diner kitchen door. Eyes down, hips loose, hum something.",
+    "steps": [
+     {
+      "k": "carry",
+      "to": {
+       "poi": "diner"
+      },
+      "who": "Nick's cousin",
+      "e": "🧑‍🍳",
+      "sec": 75,
+      "t": "Get the bag to Nick's Diner before the Thursday guy comes round",
+      "hit": "Nick's cousin sniffs the bag, nods, and files it under 'bread'. 'Parsley. Sure.' He has never cooked a day in his life."
+     },
+     {
+      "k": "meet",
+      "at": {
+       "poi": "harbor"
+      },
+      "who": "Harbour guy",
+      "e": "🧢",
+      "t": "Tell the harbour guy Skeet sent you",
+      "hit": "'Skeet sent you? Skeet always sends someone.' He hands you a note: 'Thanks. Owe you a favour. Not a legal one.'"
+     }
+    ],
+    "done": "Skeet: Beautiful. You walk like a man with nothing to hide, which is the best cover there is. That's one you owe me and I owe you, so we're even and very confused."
+   },
+   "port": {
+    "chapter": 3,
+    "t": "The Docks Special",
+    "chip": "Collect a crate on the wharf and get it to the terminal",
+    "hint": "A crate is waiting at the wharf. Skeet needs it at the terminal before the patrol passes.",
+    "at": {
+     "enter": 1,
+     "dx": 3.2,
+     "dz": -1.8
+    },
+    "pitch": "Dockside job, easy. There's a crate at the wharf marked 'tea'. It's tea the way I'm a choirboy. Bring it to the terminal before the Thursday guy does his loop. He's on a diet, he's cranky.",
+    "go": "The wharf, then the terminal. Walk like it's a normal crate. A normal crate has a normal weight and normal feelings.",
+    "steps": [
+     {
+      "k": "pick",
+      "at": {
+       "poi": "wharf"
+      },
+      "t": "Grab the crate from the wharf",
+      "hit": "You heft the crate. It says TEA on the side in very confident letters. It smells like a pine tree went to a festival."
+     },
+     {
+      "k": "carry",
+      "to": {
+       "poi": "terminal"
+      },
+      "who": "Terminal clerk",
+      "e": "🧑‍💼",
+      "sec": 70,
+      "t": "Get the 'tea' to the terminal before the patrol passes",
+      "hit": "The clerk stamps a form, stamps the crate, then stamps his own hand for no reason. 'Tea. Received. God bless.'"
+     }
+    ],
+    "done": "Skeet: Tea! Lovely. Customers are going to be so relaxed. Hydrated, too. I'm not a doctor, but I play one on the boardwalk."
+   },
+   "fair": {
+    "chapter": 4,
+    "t": "Big Top Diversion",
+    "chip": "Make a scene at the High Striker, then deliver to the wheel",
+    "hint": "Skeet needs the Thursday guy looking the other way. Be loud at the High Striker, then run a bag to the wheel.",
+    "at": {
+     "enter": 1,
+     "dx": 3.2,
+     "dz": -1.8
+    },
+    "pitch": "The Thursday guy's on the midway and I've got to move a bag past him. I need a distraction. A scene. A little theatre. You're an actor, aren't you? No? Doesn't matter. Shout about a raffle.",
+    "go": "Go to the High Striker and make a scene. Be as dramatic as you can. Then take the bag to the wheel while he's busy.",
+    "steps": [
+     {
+      "k": "scene",
+      "at": {
+       "poi": "g:bell"
+      },
+      "sec": 7,
+      "who": "Thursday Guy",
+      "t": "Make a scene at the High Striker",
+      "hit": "You bellow that the High Striker is rigged, personally, by your ex. A small crowd forms. The Thursday guy hitches his belt and starts over."
+     },
+     {
+      "k": "carry",
+      "to": {
+       "poi": "wheel"
+      },
+      "who": "Wheel operator",
+      "e": "🎡",
+      "sec": 60,
+      "t": "Take the bag to the wheel while he's busy",
+      "hit": "The wheel operator takes the bag, lifts a seat cushion, drops it in, and sits on it. 'Bag? What bag? Ride the wheel, friend.'"
+     }
+    ],
+    "done": "Skeet: That was Shakespeare. That was the best 'my ex rigged the High Striker' I've ever seen and I've been to a lot of divorces. Owe you one."
+   },
+   "sov": {
+    "chapter": 5,
+    "t": "Last Mile",
+    "chip": "Catch Skeet, then meet the driver at the lounge",
+    "hint": "Skeet has the bag and he's already running. Catch him, then meet the bus driver at the lounge.",
+    "at": {
+     "enter": 1,
+     "dx": 3.2,
+     "dz": -1.8
+    },
+    "pitch": "Big town, big ask. I've got the whole bag, a bus outside and a guy who's late. Hold this for a second. Actually, no, I'll just run with it. Catch me if you can! Spoiler: you can, I'm a terrible runner.",
+    "go": "Skeet's off! He's heading for the lounge. Catch up with him.",
+    "steps": [
+     {
+      "k": "chase",
+      "to": {
+       "poi": "lounge"
+      },
+      "t": "Catch Skeet before he reaches the lounge",
+      "hit": "Skeet stops, bent double, wheezing. 'It's the pine,' he says. 'Pine's very strong. You win. I don't know what you win.'"
+     },
+     {
+      "k": "meet",
+      "at": {
+       "poi": "lounge",
+       "dx": 1.4
+      },
+      "who": "Sister Marge",
+      "e": "⛪",
+      "t": "Meet the bus driver by the lounge",
+      "hit": "Sister Marge, who drives the church bus, takes the bag, blesses it, and says the pine smell is 'from the choir'. She does not elaborate. She does not need to."
+     }
+    ],
+    "done": "Skeet: And that, my friend, is the whole of it. The bus is parked and the Lord has still never once complained. Come to the Main Event. I'll bring everyone. All of them. It'll be a lot."
+   }
+  },
+  "final": {
+   "head": "The rail",
+   "alive": {
+    "town": {
+     "who": [
+      [
+       "Roy",
+       "👨"
+      ],
+      [
+       "Sady",
+       "🥃"
+      ]
+     ],
+     "line": "Roy and Sady, with the diner lights on behind them."
+    },
+    "bay": {
+     "dennis": {
+      "who": [
+       [
+        "Dennis",
+        "🧐"
+       ],
+       [
+        "Liz",
+        "👩‍🦱"
+       ]
+      ],
+      "line": "Dennis and Liz, holding hands badly."
+     },
+     "wildman": {
+      "who": [
+       [
+        "Wildman",
+        "🧔"
+       ],
+       [
+        "Val",
+        "👩"
+       ]
+      ],
+      "line": "Wildman and Val, holding hands badly, both denying it."
+     }
+    },
+    "port": {
+     "who": [
+      [
+       "Gordo",
+       "😄"
+      ],
+      [
+       "Trent",
+       "🧔"
+      ]
+     ],
+     "line": "Gordo shouting for you. Trent is making a speech nobody asked for."
+    },
+    "fair": {
+     "who": [
+      [
+       "Ship it Steve",
+       "🚀"
+      ],
+      [
+       "Toosha",
+       "😍"
+      ]
+     ],
+     "line": "Steve is running an all-in bet pool in the stands. Toosha is working the crowd."
+    },
+    "sov": {
+     "who": [
+      [
+       "Jermimah",
+       "🧓"
+      ],
+      [
+       "Penny",
+       "👵"
+      ]
+     ],
+     "line": "Jermimah and Penny at the rail with the cigars."
+    }
+   },
+   "rot": {
+    "town": {
+     "prop": "🧻",
+     "line": "An empty seat. A diner napkin folded into a little crane."
+    },
+    "bay": {
+     "prop": "🎟️",
+     "line": "An empty seat. A boardwalk ticket, faded to white."
+    },
+    "port": {
+     "prop": "🪝",
+     "line": "An empty seat. A rusty crane hook."
+    },
+    "fair": {
+     "prop": "🎫",
+     "line": "An empty seat. A rusted ticket stub."
+    },
+    "sov": {
+     "prop": "🚬",
+     "line": "An empty seat. A cigar that never got lit."
+    }
+   },
+   "bus": {
+    "e": "🚌",
+    "line": "A church bus pulls up outside. Skeet leans out of the window: 'Told you I had a guy.'",
+    "more": [
+     "Sister Marge parks it badly on purpose.",
+     "Half the stands start singing. Nobody is sure what.",
+     "Someone has brought a casserole. It might be a weed casserole. Nobody asks."
+    ]
+   },
+   "poker": "At the rail: {who}. {gone} {bus}"
+  }
+ }
+}

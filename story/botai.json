@@ -1,0 +1,669 @@
+{
+ "version": 1,
+ "note": "Opponent personalities, difficulty ladder, tournament moments and banter for ct97. Data only: tune freely. Bots only ever act on public information (their own cards, the board, bet sizes, stacks, blinds). Nothing here changes poker rules, odds or payouts.",
+ "arch": {
+  "rock": {
+   "label": "Rock",
+   "icon": "🪨",
+   "blurb": "Tight and passive. Plays few hands and rarely raises, so when a Rock bets, believe it.",
+   "tip": "A Rock that raises usually has it. Fold your middling hands, and steal their blinds.",
+   "pop": "Rocks never bluff. That's their whole personality, and also their whole problem.",
+   "S": {
+    "t": 0.86,
+    "a": 0.38,
+    "b": 0.0,
+    "f": 1.3,
+    "c": 0,
+    "k": 0.03,
+    "z": 0.7,
+    "x": 5
+   },
+   "x": {
+    "monster": 0.8,
+    "passive": 0.7,
+    "tightFold": 0.85
+   },
+   "pre": {
+    "play": 0.835,
+    "open": 0.92,
+    "openP": 0.85,
+    "call": 0.9,
+    "threeb": 0.985,
+    "threebP": 0.5,
+    "call2": 0.95,
+    "fourb": 0.995,
+    "size": 0.9,
+    "late": 0.02
+   }
+  },
+  "maniac": {
+   "label": "Maniac",
+   "icon": "🔥",
+   "blurb": "Loose and aggressive. Plays most hands and fires bets at everything.",
+   "tip": "Let a Maniac do the betting. Call down with real hands and don't take it personally.",
+   "pop": "Everybody has a bluff in them. This one has about forty.",
+   "S": {
+    "t": 0.5,
+    "a": 0.9,
+    "b": 0.3,
+    "f": 0.62,
+    "c": 0.04,
+    "k": 0.45,
+    "z": 1.5,
+    "x": 24
+   },
+   "x": {
+    "aggr": 0.5,
+    "preAggr": 0.34,
+    "cheap": 0.55
+   },
+   "pre": {
+    "play": 0.3,
+    "open": 0.4,
+    "openP": 0.85,
+    "call": 0.38,
+    "threeb": 0.6,
+    "threebP": 0.45,
+    "call2": 0.65,
+    "fourb": 0.93,
+    "size": 1.4,
+    "late": 0.05
+   }
+  },
+  "station": {
+   "label": "Calling Station",
+   "icon": "📞",
+   "blurb": "Loose and passive. Calls nearly everything and almost never raises.",
+   "tip": "Never bluff a Station. Bet your good hands for value, again and again.",
+   "pop": "You can't bluff someone who won't fold. Believe me, I've tried.",
+   "S": {
+    "t": 0.8,
+    "a": 0.2,
+    "b": 0.0,
+    "f": 0.45,
+    "c": 0.08,
+    "k": 0.6,
+    "z": 0.7,
+    "x": 4
+   },
+   "x": {
+    "monster": 0.86,
+    "raiseMonster": 0.55,
+    "sticky": 0.78,
+    "stickyEq": 0.45,
+    "overbet": 1.1
+   },
+   "pre": {
+    "play": 0.45,
+    "open": 0.985,
+    "openP": 0.35,
+    "call": 0.5,
+    "threeb": 0.995,
+    "threebP": 0.3,
+    "call2": 0.78,
+    "fourb": 1.0,
+    "size": 1.0,
+    "late": 0.03
+   }
+  },
+  "trickster": {
+   "label": "Trickster",
+   "icon": "🎭",
+   "blurb": "Mixes it up. Slow-plays big hands, check-raises, and bluffs when the board looks scary.",
+   "tip": "A Trickster's bet can mean anything. Ask what story the whole hand tells, not just this bet.",
+   "pop": "Weak means strong, strong means weak. Or the other way. He hasn't decided either.",
+   "S": {
+    "t": 0.72,
+    "a": 0.55,
+    "b": 0.22,
+    "f": 0.95,
+    "c": 0,
+    "k": 0.1,
+    "z": 1.1,
+    "x": 10
+   },
+   "x": {
+    "slow": 0.55,
+    "checkRaise": 0.7,
+    "bluff": 0.42,
+    "float": 0.2,
+    "monster": 0.78
+   },
+   "pre": {
+    "play": 0.62,
+    "open": 0.8,
+    "openP": 0.5,
+    "call": 0.8,
+    "threeb": 0.93,
+    "threebP": 0.55,
+    "call2": 0.93,
+    "fourb": 0.985,
+    "size": 1.15,
+    "late": 0.05,
+    "bluff3": 0.07,
+    "trap": 0.35
+   }
+  },
+  "reg": {
+   "label": "Solid Reg",
+   "icon": "🎯",
+   "blurb": "Tight and aggressive. Raises when it's good, folds when it isn't, and keeps pressure on in position.",
+   "tip": "The Reg is the one to respect. Pick your spots, play position, and don't pay them off lightly.",
+   "pop": "No tells, no drama. Just correct poker. It is, frankly, exhausting.",
+   "S": {
+    "t": 0.7,
+    "a": 0.82,
+    "b": 0.07,
+    "f": 1.0,
+    "c": 0,
+    "k": 0.07,
+    "z": 1.0,
+    "x": 8
+   },
+   "x": {
+    "cbet": 0.62,
+    "posBonus": 0.04
+   },
+   "pre": {
+    "play": 0.76,
+    "open": 0.76,
+    "openP": 0.93,
+    "call": 0.88,
+    "threeb": 0.94,
+    "threebP": 0.75,
+    "call2": 0.94,
+    "fourb": 0.985,
+    "size": 1.0,
+    "late": 0.05
+   }
+  }
+ },
+ "mix": 0.65,
+ "map": {
+  "rock": "rock",
+  "nit": "rock",
+  "timid": "rock",
+  "lag": "maniac",
+  "gambler": "maniac",
+  "marty": "maniac",
+  "station": "station",
+  "wildman": "station",
+  "bluff": "trickster",
+  "trap": "trickster",
+  "tag": "reg",
+  "bal": "reg",
+  "raymond": "reg",
+  "dennis": "trickster",
+  "sady": "reg"
+ },
+ "own": [
+  "marty",
+  "wildman",
+  "nit",
+  "raymond",
+  "dennis",
+  "sady"
+ ],
+ "levels": [
+  {
+   "n": "Friendly",
+   "leak": 0.26,
+   "sims": 0.3,
+   "t": -0.03,
+   "expl": 0
+  },
+  {
+   "n": "Casual",
+   "leak": 0.15,
+   "sims": 0.6,
+   "t": -0.015,
+   "expl": 0
+  },
+  {
+   "n": "Regular",
+   "leak": 0.06,
+   "sims": 1.0,
+   "t": 0,
+   "expl": 0
+  },
+  {
+   "n": "Sharp",
+   "leak": 0.015,
+   "sims": 1.15,
+   "t": 0.005,
+   "expl": 0.5
+  },
+  {
+   "n": "Expert",
+   "leak": 0.0,
+   "sims": 1.3,
+   "t": 0.01,
+   "expl": 1
+  }
+ ],
+ "skill": {
+  "modes": [
+   "auto",
+   "easy",
+   "normal",
+   "hard"
+  ],
+  "fixed": {
+   "easy": 2,
+   "normal": 3,
+   "hard": 5
+  },
+  "start": 2,
+  "startVeteran": 3,
+  "veteranHands": 150,
+  "up": 0.9,
+  "down": -1.2,
+  "alpha": 0.08,
+  "minHands": 20,
+  "gap": 15,
+  "clampBB": 30,
+  "pip": {
+   "up": [
+    "Pip: The regulars are paying attention now. Nice work.",
+    "Pip: Word's getting round. The table's a bit sharper."
+   ],
+   "down": [
+    "Pip: Rough run. The table eased off a touch. Nobody has to know.",
+    "Pip: Easing the pace a little. Breathe, then bet."
+   ]
+  }
+ },
+ "tour": {
+  "bubble": {
+   "snd": [
+    1,
+    0.55,
+    0.25
+   ],
+   "mtt": [
+    1,
+    0.6,
+    0.3
+   ],
+   "mttSpan": 0.3
+  },
+  "icm": {
+   "tighten": 0.22,
+   "loosen": 0.05,
+   "bully": 0.1,
+   "midLo": 0.5,
+   "midHi": 1.4,
+   "shortLo": 0.5,
+   "leaderHi": 1.4,
+   "callFrac": 0.45,
+   "premium": 0.07
+  },
+  "moments": {
+   "bubble": {
+    "k": "On the bubble",
+    "t": "{n} left. {p} get paid.",
+    "pip": "Pip: Bubble time! Breathe. Everyone's squirming, and that's useful.",
+    "pop": "Pop: Short stacks gamble, medium stacks hide. Be neither if you can."
+   },
+   "burst": {
+    "k": "In the money",
+    "t": "The bubble burst. The top {p} get paid.",
+    "pip": "Pip: Ha! In the money. Now play to win, not to survive.",
+    "pop": "Pop: Pressure's off. Wallets, too, apparently."
+   },
+   "final": {
+    "k": "Final table",
+    "t": "{n} left. This is the one.",
+    "pip": "Pip: Final table! Look at us.",
+    "pop": "Pop: Nine seats, one chair at the end. Mind your stack."
+   },
+   "three": {
+    "k": "Three-handed",
+    "t": "Three left. Every chip counts.",
+    "pip": "Pip: Three left! Anything can happen.",
+    "pop": "Pop: Three-handed: widen up, and watch who's hiding."
+   },
+   "headsup": {
+    "k": "Heads-up",
+    "t": "{a} vs {b}. Winner takes the tournament.",
+    "pip": "Pip: Heads-up! Just you and them.",
+    "pop": "Pop: Now it's a conversation. Talk loud."
+   },
+   "level": {
+    "k": "Blinds up",
+    "t": "Level {l}: {sb}/{bb}. Next level in {k} hands."
+   }
+  },
+  "everyBlurb": "Blinds go up every {e} hands."
+ },
+ "say": {
+  "rock": {
+   "w": [
+    "Patience pays.",
+    "Solid as stone.",
+    "Told you. I only bet when I mean it."
+   ],
+   "l": [
+    "Hmph. Lucky.",
+    "Even a rock slips.",
+    "That one stings. Slowly."
+   ],
+   "b": [
+    "I only bet when I mean it.",
+    "Think carefully.",
+    "Mm. Yes."
+   ],
+   "bubble": [
+    "Not going anywhere. I'm patient.",
+    "Fold, fold, fold. Look at me go."
+   ],
+   "burst": [
+    "Told you waiting was a plan."
+   ],
+   "final": [
+    "I've been here the whole time."
+   ],
+   "headsup": [
+    "Well. Out of the quarry at last."
+   ],
+   "out": [
+    "I had a plan, you know.",
+    "That was a good hand. Truly."
+   ],
+   "knock": [
+    "Nothing personal. Only strong hands."
+   ],
+   "up": [
+    "The blinds. Rude."
+   ],
+   "caught": [
+    "Hm. That's never happened before."
+   ]
+  },
+  "maniac": {
+   "w": [
+    "Yeehaw!",
+    "Too easy, partner!",
+    "Did you see that?! Did you SEE that?!"
+   ],
+   "l": [
+    "Worth the shot!",
+    "Next hand, next hero!",
+    "Still the best bet of the night."
+   ],
+   "b": [
+    "Raise it up!",
+    "Let's dance!",
+    "Bigger! Obviously bigger!"
+   ],
+   "bubble": [
+    "Bubble? Great. More pressure for you.",
+    "Everybody's scared. I love it."
+   ],
+   "burst": [
+    "Money! Now let's gamble."
+   ],
+   "final": [
+    "Now we're talking!"
+   ],
+   "headsup": [
+    "Just us? Perfect. I'm all in on this."
+   ],
+   "out": [
+    "Worth it. Totally worth it.",
+    "I regret nothing."
+   ],
+   "knock": [
+    "Boom! Next!"
+   ],
+   "up": [
+    "Bigger blinds, bigger bets. Yes please."
+   ],
+   "caught": [
+    "Bluff? Me? Okay, yes."
+   ]
+  },
+  "station": {
+   "w": [
+    "Oh, I won? Lovely!",
+    "Called it. Sort of.",
+    "Well I never."
+   ],
+   "l": [
+    "Oh well!",
+    "I just wanted to see.",
+    "Curiosity. It gets me every time."
+   ],
+   "b": [
+    "Hmm, I'll raise, I think?",
+    "Why not!",
+    "Oops, was that a raise?"
+   ],
+   "bubble": [
+    "Is it bad that I called? I can't remember.",
+    "Lots of folding. I don't see why."
+   ],
+   "burst": [
+    "Oh, so I get paid? Lovely."
+   ],
+   "final": [
+    "I'm still here? Gosh."
+   ],
+   "headsup": [
+    "Oh, it's just us. Hello!"
+   ],
+   "out": [
+    "I only wanted to see the river.",
+    "Oh. That was my stack."
+   ],
+   "knock": [
+    "Oh! Sorry! Was that you?"
+   ],
+   "up": [
+    "Bigger numbers. Same me."
+   ],
+   "caught": [
+    "I just like seeing the cards."
+   ]
+  },
+  "trickster": {
+   "w": [
+    "Never had it. 😉",
+    "You blinked first.",
+    "Check. Check. Surprise."
+   ],
+   "l": [
+    "Caught me!",
+    "Almost fooled you.",
+    "Hm. Interesting."
+   ],
+   "b": [
+    "Scared yet?",
+    "I have it. Totally.",
+    "Walk right in."
+   ],
+   "bubble": [
+    "I'm either very scared or very ready. Guess which.",
+    "Funny thing about bubbles."
+   ],
+   "burst": [
+    "Congratulations to everyone I confused."
+   ],
+   "final": [
+    "Now the real show begins."
+   ],
+   "headsup": [
+    "One of us is bluffing. Possibly both."
+   ],
+   "out": [
+    "It was a good story. Almost.",
+    "Plot twist."
+   ],
+   "knock": [
+    "Didn't see that coming, did you?"
+   ],
+   "up": [
+    "Bigger blinds, bigger stories."
+   ],
+   "caught": [
+    "Okay, okay. You got me."
+   ]
+  },
+  "reg": {
+   "w": [
+    "Nice hand, all.",
+    "Good game.",
+    "Math happens."
+   ],
+   "l": [
+    "Variance. Enjoy it.",
+    "Well played.",
+    "Noted."
+   ],
+   "b": [
+    "Pay to play.",
+    "Price check.",
+    "I'll raise."
+   ],
+   "bubble": [
+    "Respect the bubble, everyone.",
+    "Stack sizes matter now. Pay attention."
+   ],
+   "burst": [
+    "Good. Now it gets interesting."
+   ],
+   "final": [
+    "Good table. Good company."
+   ],
+   "headsup": [
+    "Heads-up. May the best player win."
+   ],
+   "out": [
+    "Good game. Well played.",
+    "Fair enough. Next time."
+   ],
+   "knock": [
+    "Good game, friend."
+   ],
+   "up": [
+    "Right on schedule."
+   ],
+   "caught": [
+    "Fair. You earned that one."
+   ]
+  }
+ },
+ "named": {
+  "Marty": {
+   "bubble": [
+    "Bubble? I eat bubbles for breakfast!"
+   ],
+   "out": [
+    "Marty giveth. Marty taketh. Sigh."
+   ],
+   "knock": [
+    "Ha! Who's next?!"
+   ]
+  },
+  "Wildman": {
+   "bubble": [
+    "Is it a bubble? I thought it was soup."
+   ],
+   "out": [
+    "Well, that was a lovely time."
+   ],
+   "knock": [
+    "Oh! Sorry, friend. That was lovely."
+   ]
+  },
+  "Dan": {
+   "bubble": [
+    "...",
+    "Tick. Tick. Fold."
+   ],
+   "out": [
+    "One hand. Worth it."
+   ],
+   "headsup": [
+    "Hm."
+   ]
+  },
+  "Butch": {
+   "bubble": [
+    "Waiting is a skill."
+   ],
+   "out": [
+    "Next time."
+   ],
+   "knock": [
+    "Big hand. Nothing more."
+   ]
+  },
+  "Raymond": {
+   "bubble": [
+    "Pressure's a tool. Use it."
+   ],
+   "final": [
+    "I like these odds."
+   ],
+   "out": [
+    "A well-dressed exit."
+   ]
+  },
+  "Sady": {
+   "bubble": [
+    "Stacks, positions, payouts. Think it through."
+   ],
+   "final": [
+    "I earned this seat."
+   ],
+   "out": [
+    "Good fight. I'll learn from it."
+   ]
+  },
+  "Dennis": {
+   "bubble": [
+    "Ah, the bubble. Everyone's honesty is on sale."
+   ],
+   "final": [
+    "Do enjoy the view, friends."
+   ],
+   "out": [
+    "A small price for the entertainment."
+   ],
+   "headsup": [
+    "Just us, then. How cosy."
+   ]
+  },
+  "Ronnie": {
+   "bubble": [
+    "Reckon we're all a bit nervous, ain't we."
+   ],
+   "final": [
+    "Well butter my biscuit. Final table."
+   ],
+   "out": [
+    "Good company. That's the main thing."
+   ]
+  },
+  "Drunky B": {
+   "bubble": [
+    "Is this the bubble? Hic. Cheers."
+   ],
+   "out": [
+    "Hic. Another round?"
+   ]
+  }
+ },
+ "ticks": {
+  "first": "Pip: Notice how each regular plays their own way? Learn their style and you'll beat them.",
+  "style": "Pip: {n} is a {a}. {tip}"
+ },
+ "settings": {
+  "label": "Bot skill",
+  "auto": "Auto",
+  "easy": "Easy",
+  "normal": "Normal",
+  "hard": "Hard"
+ }
+}

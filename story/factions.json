@@ -1,0 +1,120 @@
+{
+ "version": 1,
+ "note": "Tempter encounters. Characters argue; the narrator never does. Each faction states its real best case and never lies about what it asks. Costs are shown by the world (see world rules), not by numbers.",
+ "rules": {
+  "solidarity": { "take": -2, "decline": 1, "skip": 0 },
+  "xp": { "take": 100, "decline": 25 },
+  "restoreAt": { "gilded": 3, "iron": 4 },
+  "thin": { "gilded": 0.45 },
+  "oneTime": true
+ },
+ "factions": {
+  "gilded": { "name": "The Gilded Hand", "motto": "Own it all", "color": "#e3b23c", "badge": "🧤", "tab": "Gold" },
+  "iron":   { "name": "The Iron Order", "motto": "Keep it pure", "color": "#8da2b8", "badge": "🛡️", "tab": "Iron" }
+ },
+ "candidates": ["Sady", "Wildman", "Ronnie", "Dennis"],
+ "encounters": [
+  {
+   "id": "gh_fair", "faction": "gilded", "scene": "fair", "who": { "n": "Marguerite Vale", "e": "🧐", "role": "Owns the Gold Booth" },
+   "spot": "She is leaning on the Gold Booth rail, counting nothing in particular.",
+   "pitch": [
+    "I ran a stall in the co-op for nine years. Every ride, every lamp, every new flavour went through a committee, and the committee met on Thursdays.",
+    "I am not against kindness. I am against asking permission to be good at something. Fund yourself, hire who you like, keep what you earn, and give to whoever you choose. Choosing is the whole point of giving."
+   ],
+   "deep": "I paid my dues to the hat for years. The year I stopped, I gave twice as much, to people I actually knew. Nobody checked. That is what freedom is.",
+   "offer": ["+100 XP now, and faster levelling after", "A seat at the Gold Booth private table", "A Silk Cravat for your wardrobe", "A quiet word that gets you past the Rival's queue"],
+   "terms": "No fee, no oath. You stop passing the hat in my tent, and my people stop passing it to you. Some folk drift off when the hat stops going round. People find their level. I will not dress that up.",
+   "pop": { "waver": "...She's not wrong about the Thursday committee. I sat through that committee. Eleven years.", "after_take": "Easy for me to say I'd have said no. I'm not sure I would have.", "after_decline": "Hm. Good. Don't look at me like that, I was nearly tempted myself." },
+   "pip": { "react": "But the committee fed everyone, Pop! Even the ones who were bad at stalls!", "after_take": "Oh. Okay. It's your game. I just... liked the hat.", "after_decline": "You said no! She was so persuasive too!" },
+   "take": "Marguerite smiles and shakes your hand once, firmly. \"Sensible. You'll go further without the weight.\"",
+   "decline": "\"Fair enough,\" says Marguerite, and means it. \"The offer stands, if the hat gets heavy.\"",
+   "reward": { "kind": "neck", "id": "cravat", "name": "Silk Cravat" },
+   "flags": { "take": ["rivalShortcut", "goldBooth"] }
+  },
+  {
+   "id": "gh_shack", "faction": "gilded", "scene": "shack", "who": { "n": "Dov Harrow", "e": "🧔", "role": "Lantern-boat man" },
+   "spot": "A lantern boat is moored here. The man in it has not looked up.",
+   "pitch": [
+    "Nobody in the Swamp ever owed anybody anything. Forty years, and I cannot name one person who was cheated. A debt that is demanded is a chain, even a kind one.",
+    "Your hat-in-the-hand towns are built on being watched. Who gave, who didn't. I'd rather give with nobody counting. Go further alone and nobody can call you selfish for it, because nobody was ever promised anything."
+   ],
+   "deep": "I did give once. A whole winter's catch to a family on the bank. They never spoke to me again. Too much owed. I learned what a gift costs when it cannot be repaid.",
+   "offer": ["+100 XP and a faster climb", "A lantern-boat table, quiet and private", "A Silk Cravat, wet-proofed"],
+   "terms": "You owe me nothing and I owe you nothing. That is the deal. If your neighbour is short, that is between you and them, and I would rather you did not feel you had to.",
+   "pop": { "waver": "Forty years with no one cheated. ...I can't say that about any town I loved.", "after_take": "Mm. He did say it kindly. That's the trouble with them.", "after_decline": "You know what? That's twice I wanted to say yes and didn't. Keep going." },
+   "pip": { "react": "But owing isn't a chain if you want to be owed! It's... it's a thread!", "after_take": "It's very quiet out here, isn't it.", "after_decline": "A thread, Pop! I said thread!" },
+   "take": "Dov nods, once, and pushes off from the bank. The lantern swings slowly away.",
+   "decline": "\"Hm.\" Dov goes back to his rope. \"People usually come back. Or they don't, and it is fine.\"",
+   "reward": { "kind": "neck", "id": "cravat", "name": "Silk Cravat" },
+   "flags": { "take": ["rivalShortcut"] }
+  },
+  {
+   "id": "io_port", "faction": "iron", "scene": "port", "who": { "n": "Edda Strand", "e": "🧑‍✈️", "role": "Dock Warden" },
+   "spot": "The Dock Warden stands at the gate with a ledger and a very patient expression.",
+   "pitch": [
+    "This port came through four storms, two lockouts and a fire. Every time, we knew exactly who would turn up and who would not. That knowing took three generations to build.",
+    "I have no quarrel with strangers. But a pound only works if people who draw from it have also stood a watch. We are not shutting anyone out. We are asking that the town know who it is carrying."
+   ],
+   "deep": "The last time the gate was open to everyone the pound was drawn dry in a single winter, by people who were gone by spring. I was nineteen. I did the sums on the back of a hatch cover.",
+   "offer": ["+100 XP and a clear place to belong", "A Warden's seat: a safe table of known faces", "A Newsboy Cap, the old crew's mark", "A name for who to watch for"],
+   "terms": "Wardens vouch for Wardens. Anyone not known to us waits at the gate until someone vouches. Waiting is the whole of it. I will not pretend the wait is nothing to the person waiting.",
+   "pop": { "waver": "...Safe table. Known faces. You have no idea how tired I am of unknown faces.", "after_take": "Don't look at me. You chose it. I just wanted it to be an easy choice.", "after_decline": "Good. I think. Ask me again when I've slept." },
+   "pip": { "react": "But Naite never asked anyone for a reference! He just put a hat on a barrel!", "after_take": "Did... did someone just get stopped at the gate?", "after_decline": "You walked right past! Pop, did you see?" },
+   "take": "Edda stamps the ledger and hands you the cap. \"Welcome. You will always know where you stand.\"",
+   "decline": "Edda closes the ledger without any heat. \"The gate is open to you either way. Think about what it costs to keep it that way.\"",
+   "reward": { "kind": "head", "id": "newsboy", "name": "Newsboy Cap" },
+   "flags": { "take": ["wardenSeat"] }
+  },
+  {
+   "id": "io_bay", "faction": "iron", "scene": "bay", "who": { "n": "Brannock Hale", "e": "👷", "role": "Crew foreman" },
+   "spot": "A foreman with a union badge is checking names against a clipboard.",
+   "pitch": [
+    "The strike here held because nobody crossed the line, and nobody crossed because we knew every name on it. You cannot picket with a crowd of maybes.",
+    "Solidarity is not a feeling. It is a list, and a promise, and people who turn up. Open the line to everyone and it stops being a line. That is not cruelty. That is how it gets won."
+   ],
+   "deep": "We let one stranger on the line in the third week. He was lovely. He also sold the picket schedule to the yard bosses. I do not hate him. I just can't unlearn it.",
+   "offer": ["+100 XP and a crew to stand with", "A crew table: aggressive, loyal, yours", "A Newsboy Cap, crew pattern", "A clear name for who is not with us"],
+   "terms": "Crew members vouch for each other. Anyone off the list stays off the line until they are brought in by one of ours. It slows people down and sometimes it turns good people away. That is the price, and I'll say so to anyone's face.",
+   "pop": { "waver": "I walked that line. I knew every name on it. Do you know what I'd give to know every name again?", "after_take": "...I should have said something before you signed. I'm sorry.", "after_decline": "That's harder than it looks. Thank you for making it look easy." },
+   "pip": { "react": "But who was on the list when Naite started it, Pop? Was it everyone?", "after_take": "I hope the stranger on the corner is okay.", "after_decline": "You didn't sign! I knew you wouldn't! Mostly." },
+   "take": "Brannock tears a corner off the clipboard and writes your name. \"Crew. That means something here.\"",
+   "decline": "Brannock nods, not unkindly. \"Walk the line anyway, if you like. Just know where the edges are.\"",
+   "reward": { "kind": "head", "id": "newsboy", "name": "Newsboy Cap" },
+   "flags": { "take": ["crewSeat"] }
+  },
+  {
+   "id": "gh_sov", "faction": "gilded", "scene": "sov", "final": true, "who": { "n": "Marguerite Vale", "e": "🧐", "role": "The last chair" },
+   "spot": "Marguerite is waiting on the top landing, as if she had never doubted you would arrive.",
+   "pitch": [
+    "You got here. Not the hat, not the committee, you. Say it out loud once.",
+    "There is one chair at the top table that nobody can take from you, and nobody sits beneath it. No rival, no queue. That is not cruelty. That is what finishing looks like."
+   ],
+   "deep": "I will tell you the truth because I always have. It will be quiet. You will not be needed by anyone. For some people that is exactly the prize.",
+   "offer": ["+100 XP", "The last chair at the top table", "No Rival in your way"],
+   "terms": "You keep everything. Nobody asks you for anything again. I will not claim anyone will miss you, because I don't know that they won't.",
+   "pop": { "waver": "She is very good at this. I wish she were worse.", "after_take": "Your table, your call. I'll be here.", "after_decline": "Well. That's the third time. I'm starting to believe it." },
+   "pip": { "react": "It does look so shiny up there...", "after_take": "...Can we at least leave the lights on for everyone?", "after_decline": "You said no to the top! To the TOP!" },
+   "take": "\"Then it is yours,\" Marguerite says, and steps aside from the chair.",
+   "decline": "Marguerite looks genuinely surprised. \"Interesting. I did not expect that. Good luck.\"",
+   "reward": { "kind": "neck", "id": "silk", "name": "Aviator Silk" },
+   "flags": { "take": ["lastChair"] }
+  },
+  {
+   "id": "io_sov", "faction": "iron", "scene": "sov", "final": true, "who": { "n": "Edda Strand", "e": "🧑‍✈️", "role": "Warden of the lift" },
+   "spot": "Edda stands at the lift gate. Behind her, the lights go all the way up.",
+   "pitch": [
+    "This city fell apart before. Everyone came in at once and the doors never closed. I'm not asking you to hate anyone. I am asking you to close the lift.",
+    "A top table where everyone knows everyone is not a small thing. It is the only kind of table that survives. I have kept it for twenty years."
+   ],
+   "deep": "Everyone I love is inside this gate. Do you understand? Everyone. I'm not able to be wise about the people outside it.",
+   "offer": ["+100 XP", "A place at the Warden's table", "A town that knows its own"],
+   "terms": "The lift runs to those the Wardens know. Everyone else takes the stairs, and the stairs are long. I would not pretend otherwise.",
+   "pop": { "waver": "She means every word. That's what's hard. She is afraid, same as I was.", "after_take": "Don't hate yourself. Just keep one gate unlocked. Please.", "after_decline": "Good. Then let's leave the lift running." },
+   "pip": { "react": "But the stairs are for the people who need the table most...", "after_take": "I'll go and open the stairwell door. Someone should.", "after_decline": "You've got this. We've got this." },
+   "take": "Edda salutes you, stiffly. The gate clicks shut behind the last of the crowd.",
+   "decline": "Edda looks at you for a long moment. \"I hope you are right. I really do.\"",
+   "reward": { "kind": "head", "id": "gambler", "name": "Gambler's Brim" },
+   "flags": { "take": ["liftClosed"] }
+  }
+ ]
+}
