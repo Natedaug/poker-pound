@@ -64,3 +64,6 @@ html body:not(.ps-poker):not(.u-h3) #menu #campcard:not(.tbh){display:block!impo
  html body #menu .mbox>#campcard{grid-column:1;grid-row:auto}
 }
 #campcard button,#hotdcard button{min-height:44px}
+/* r30b: tile labels never break mid-word (Tournaments) */
+html #pfgrid .pft{overflow-wrap:normal;word-break:keep-all;hyphens:none;white-space:nowrap;letter-spacing:-.01em}
+html #pfgrid .pft[data-k=Tournaments]{font-size:10.5px}
