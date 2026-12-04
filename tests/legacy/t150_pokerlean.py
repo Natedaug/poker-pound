@@ -129,7 +129,7 @@ with sync_playwright() as p:
     c.close()
     # F4: first run, choosing Full loads the world on demand
     c,pg=newpage(b)
-    pg.goto(BASE+'/index.html');pg.wait_for_timeout(3500);pg.click('#pfopt-full');pg.wait_for_function("PPL.all===true",timeout=60000);pg.wait_for_timeout(1500)
+    pg.goto(BASE+'/index.html');pg.wait_for_timeout(3500);(pg.click('#pfopt-full') if pg.query_selector('#pfopt-full') else None);pg.wait_for_function("PPL.all===true",timeout=60000);pg.wait_for_timeout(1500)
     ok('F4 first run: choosing Poker + Town works (world in, full mode)',pg.evaluate("localStorage.pp_style==='full'&&typeof ST==='object'")and not pg.errs,pg.errs[:3]);c.close()
     b.close()
 print('FAILS',fails);sys.exit(1 if fails else 0)

@@ -705,6 +705,7 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Table: more room above the action pills; Leave asks first ("Leave table?", Stay is the default; Esc and Back = Stay); the settings gear moved to the right of the header; tap your own seat to open your profile (flat table; the 3D table is not wired yet).
 - Menu: Play now + Friends/private tables are one card at the top, Campaign right under it, then the rest; Lilly is gone from the menu (cameo, card, tile, toast; she stays in Town; Settings row says "Town animals"); Mini Games and Arcade are one Arcade card.
 - Campaign sync: the menu Campaign card shows the story chapter, next goal, the five towns (alive/rotting) and Skeet's Run, with Continue in Town; the Town tab lists the campaign stage and links back to it.
+- ONE mode: 'Poker only' / 'Poker + Town' and the first-run door chooser are gone. Everyone (old poker-only profiles too) gets the one menu: Play now + Friends/private tables, Campaign (playable from the menu; Town is optional), Arcade, Coach and the rest. Flat table is the default. No first-run welcome sheet in front of the menu. The loader no longer has a poker-only 'lean' subset.
 - Known: not tested on a real iPhone; the 3D table's own-seat tap is not done; Continue in Town opens Town (at the next objective's town when known), not a specific spot.
 - Rebuilt after an environment reset: late_split.js, late_match.js, cast_lib.py, h.py were recreated (output byte-identical to pp-v114); cast_sync.py is still missing.
 

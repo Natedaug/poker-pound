@@ -61,7 +61,7 @@ with sync_playwright() as p:
     c.close()
     c,pg=newpage(b)
     pg.goto(BASE+'/index.html');pg.wait_for_selector('#pfchoose.on',timeout=60000);pg.wait_for_timeout(1500)
-    pg.click('#pfopt-full');pg.wait_for_function("PPL.all===true",timeout=90000);pg.wait_for_timeout(1500)
+    (pg.click('#pfopt-full') if pg.query_selector('#pfopt-full') else None);pg.wait_for_function("PPL.all===true",timeout=90000);pg.wait_for_timeout(1500)
     ok('1i Poker + Town loads the world set then, no reload',loads(pg)==1 and pg.evaluate("typeof ST!=='undefined'&&!document.body.classList.contains('ps-poker')&&localStorage.getItem('pp_style')==='full'"),loads(pg))
     ok('1j no page errors after loading the world',not pg.errs,pg.errs[:3]);c.close()
     # ---------- 2. cloud-only style

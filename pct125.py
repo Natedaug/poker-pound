@@ -66,4 +66,8 @@ function ccSync(){const c=$('campcard');if(!c)return;let d=$('ccsync');
 function drawCamp(){const lb=$('learnb')""")
 sub("tl.innerHTML='';const h=document.createElement('div');h.className='sec';h.textContent='TOWNS';tl.append(h);","""tl.innerHTML='';{const T=CAMP.length,n=Math.min(PROG.camp|0,T),r=document.createElement('div');r.className='twl-r';r.innerHTML='<span class="e">🏕️</span><div><b>Campaign · stage '+Math.min(n+1,T)+' of '+T+'</b><small>'+(n>=T?'All stages cleared':'Next: '+esc(CAMP[n].n))+'</small></div>';const b=document.createElement('button');b.textContent='Open';b.onclick=()=>{menuTab('play');setTimeout(()=>{const c=$('campcard');c&&c.scrollIntoView&&c.scrollIntoView({block:'start'})},60)};r.append(b);tl.append(r)}
  const h=document.createElement('div');h.className='sec';h.textContent='TOWNS';tl.append(h);""")
+sub("function showWelcome(){if(SEEN.welcome||MP)return;$('welcome').style.display='flex'}","function showWelcome(){return;if(SEEN.welcome||MP)return;$('welcome').style.display='flex'}")  # one mode: no first-run sheet in front of the menu (the menu has Quick Seat and a 'New to poker?' row)
+# 6. ONE mode. 'Poker only' and 'Poker + Town' are gone: the menu you play from is the one menu; Town is a place you can visit.
+sub("const mode=()=>{const l=J('pp_style','');if(l==='poker'||l==='full')return l;try{const s=PF().style;if(s==='poker'||s==='full')return s}catch(e){}return ''};","const mode=()=>'full';")
+t,n=re.subn(r"g===null\?localStorage\.getItem\('pp_style'\)!=='poker':g!=='0'","g===null?false:g!=='0'",t);assert n>=1,('gl3 default',n)
 open(F,'w',encoding='utf-8').write(t);print('pct125 ok')

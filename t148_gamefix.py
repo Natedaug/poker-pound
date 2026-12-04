@@ -16,7 +16,7 @@ with sync_playwright() as p:
         ctx=b.new_context(viewport={'width':W,'height':H},has_touch=True,is_mobile=True);pg=ctx.new_page()
         errs=[];pg.on('pageerror',lambda e:errs.append(str(e)[:200]))
         pg.goto(BASE+'/index.html');pg.wait_for_timeout(4000)
-        pg.click('#pfopt-full');pg.wait_for_timeout(3500)
+        (pg.click('#pfopt-full') if pg.query_selector('#pfopt-full') else None);pg.wait_for_timeout(3500)
         t='[%d] '%W
         ok(t+'no second onboarding sheet after the chooser',pg.evaluate("getComputedStyle(document.getElementById('welcome')).display==='none'&&!document.querySelector('#welcome.on')&&!document.querySelector('.pfov')"))
         ok(t+'day one shows Profile, Quick Seat, Town, one Next up row',all(shown(pg,s) for s in['#progcard','#hero','#heroplay','#d1town','#nextup']))

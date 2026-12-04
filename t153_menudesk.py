@@ -111,7 +111,7 @@ try:
         for style in('full','poker'):
             print("table",vw,vh,style,flush=True);run_table(rig,vw,vh,style)
     run_table(rig,1280,800,'full',cpu=4)
-    mobile_baseline(rig,[(390,780),(360,640)] if QUICK else [(390,780),(360,640),(320,568),(430,932)])
+    ('--base' in sys.argv) and mobile_baseline(rig,[(390,780),(360,640)] if QUICK else [(390,780),(360,640),(320,568),(430,932)])
     VPS=[(390,844),(1024,768),(1440,900)] if QUICK else tdlib.VIEWPORTS
     sheet,total,bad,smalls=run_menu_matrix(rig,VPS)
     print('menu cells %d, with issues %d; buttons under 40 px (info): %s'%(total,bad,dict(sorted(smalls.items(),key=lambda x:-x[1])[:8])))

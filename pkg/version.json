@@ -1,7 +1,7 @@
 {
  "build": "pp-v115",
- "date": "2026-12-03",
- "hash": "210f431def7d885f",
+ "date": "2026-12-04",
+ "hash": "5f6e4c281f3a3a84",
  "story": [
   "story/castx.json",
   "story/fragments.json",
