@@ -1,5 +1,5 @@
 // Poker Pound service worker: installable, fast repeat loads, offline solo play.
-const C='pp-v118',STATIC=['./','index.html','favicon.svg','icon-192.png','icon-512.png','site.webmanifest','app.js'];
+const C='pp-v119',STATIC=['./','index.html','favicon.svg','icon-192.png','icon-512.png','site.webmanifest','app.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(STATIC)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 const put=(r,q)=>{try{const cp=r.clone();caches.open(C).then(c=>c.put(q,cp))}catch(e){}return r};

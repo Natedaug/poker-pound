@@ -54,7 +54,7 @@ R=pg.evaluate("(()=>{const o={};for(const i of ['nextup','hero','frcard','campca
 ok(R['nextup'][1]<R['hero'][1] and R['nextup'][1]<R['campcard'][1],'H desktop: Next up is above the Play card and the Campaign')
 ok(R['hero'][0]>R['campcard'][0] and abs(R['hero'][1]-R['campcard'][1])<4,'H desktop: Play your first hand sits beside the Campaign')
 ok(abs(R['frcard'][1]-R['hero'][3])<=1 and R['frcard'][0]==R['hero'][0],'H desktop: Friends and private tables stay joined under the Play card')
-ok(R['learn'][1]<R['townlist'][1],'H desktop: New to poker comes before the Town list')
+ok(R['learn'][1]>=R['townlist'][3]-1,'H desktop: New to poker sits below the Town list')
 pg.ctx.close()
 # I. the Play card says Play now once you have played
 pg=menu(3);ok(pg.evaluate("document.querySelector('#hero b').textContent")=='Play now','I returning player: the Play card says "Play now"')

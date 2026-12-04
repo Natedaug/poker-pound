@@ -702,7 +702,7 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
 ## pp-v118 (round 31c, desktop menu order)
-- Desktop only (900px and wider): Next up takes the top of the menu; the Play card with Friends and private tables sits beside the Campaign; New to poker takes the old Town slot; the Town list goes lower and runs in two columns. Phones are unchanged.
+- Desktop only (900px and wider): Next up takes the top of the menu; the Play card with Friends and private tables sits beside the Campaign; the Town list runs in two columns with New to poker below it. Phones are unchanged.
 - The Play card says "Play your first hand" until you have played a hand, then "Play now".
 - Known: not tested on a real iPhone or a real desktop browser other than Chromium.
 

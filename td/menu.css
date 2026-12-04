@@ -112,7 +112,7 @@ html body #menu #townlist .twl-r:not(.lk) b{color:#fff}
  html body:not(.ps-poker) #menu .mbox>#campcard{order:5;grid-column:1;grid-row:span 2}
  html body:not(.ps-poker) #menu .mbox>#hero{order:5;grid-column:2;grid-row:auto}
  html body:not(.ps-poker) #menu .mbox>#frcard{order:6;grid-column:2;grid-row:auto}
- html body:not(.ps-poker) #menu .mbox>.trow.learn{order:7;grid-column:1;grid-row:auto}
+ html body:not(.ps-poker) #menu .mbox>.trow.learn{order:13;grid-column:1/-1;grid-row:auto}
  html body:not(.ps-poker) #menu .mbox>#mgames{order:8;grid-column:auto}
  html body:not(.ps-poker) #menu .mbox>#townlist{order:12;grid-column:1/-1}
  html body:not(.ps-poker) #menu .mbox>#ccmenu{order:10}
