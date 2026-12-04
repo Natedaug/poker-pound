@@ -55,6 +55,12 @@ ok(R['nextup'][1]<R['hero'][1] and R['nextup'][1]<R['campcard'][1],'H desktop: N
 ok(R['hero'][0]>R['campcard'][0] and abs(R['hero'][1]-R['campcard'][1])<4,'H desktop: Play your first hand sits beside the Campaign')
 ok(abs(R['frcard'][1]-R['hero'][3])<=1 and R['frcard'][0]==R['hero'][0],'H desktop: Friends and private tables stay joined under the Play card')
 ok(R['learn'][1]>=R['townlist'][3]-1,'H desktop: New to poker sits below the Town list')
+# J. desktop top band with the Guest card showing: Guest row full width, nickname + Player card share the next row, Play card still beside the Campaign
+pg.evaluate("const a=document.getElementById('acct');a.style.display='flex';a.innerHTML='<div class=ai><b>Guest</b></div><button>Quick start</button>'");pg.wait_for_timeout(300)
+T=pg.evaluate("(()=>{const o={};for(const i of ['acct','namerow','progcard','nextup','hero','campcard']){const b=document.getElementById(i).getBoundingClientRect();o[i]=[b.left,b.top,b.width,b.bottom]}return o})()")
+ok(T['acct'][2]>1000 and T['acct'][3]<=T['namerow'][1],'J Guest card is its own full-width row')
+ok(abs(T['namerow'][1]-T['progcard'][1])<3,'J nickname and Player card share a row')
+ok(T['nextup'][1]>=T['progcard'][3] and abs(T['hero'][1]-T['campcard'][1])<4,'J Next up under the top band; Play card still beside the Campaign')
 pg.ctx.close()
 # I. the Play card says Play now once you have played
 pg=menu(3);ok(pg.evaluate("document.querySelector('#hero b').textContent")=='Play now','I returning player: the Play card says "Play now"')

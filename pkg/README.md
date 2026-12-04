@@ -701,6 +701,9 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Desktop (>=900 px): two-column menu, side nav rail, fluid Town/Compete/Collection/Profile; mobile pixel-identical to pp-v112.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
+## pp-v119/120 (round 31d, desktop top band)
+- Desktop: the Guest/account card is its own full-width row; the nickname box and the Player card share the next row (no more hole that pulled the Play card up out of order). New to poker sits below the Town list.
+
 ## pp-v118 (round 31c, desktop menu order)
 - Desktop only (900px and wider): Next up takes the top of the menu; the Play card with Friends and private tables sits beside the Campaign; the Town list runs in two columns with New to poker below it. Phones are unchanged.
 - The Play card says "Play your first hand" until you have played a hand, then "Play now".
