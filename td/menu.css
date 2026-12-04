@@ -77,3 +77,9 @@ html body.ps-poker #menu .mbox>:is(#learn,.trow){order:9}
 html body.ps-poker #menu .mbox>#hotdcard{order:10}
 /* r30d: one mode - the old 'Poker only / Poker + Town' switch and door chooser no longer exist */
 #pfstyle,#pfchoose{display:none!important}
+/* r30e: the Friends / private drop-down: no clipped seat picker, no overlapping headings */
+#menu .mbox>.row2{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:8px;align-items:stretch}
+#menu .mbox>.row2>*{min-width:0;width:100%;box-sizing:border-box}
+#menu .mbox>.sec.d1fr{margin:12px 0 4px;position:relative}
+#menu .mbox>#more{margin:4px 0}
+#menu .mbox>.d1fr:not(.sec):not(.row2):not(#more):not(#create):not(#live){margin:6px 0;line-height:1.4}
