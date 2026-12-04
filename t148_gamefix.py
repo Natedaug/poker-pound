@@ -19,7 +19,7 @@ with sync_playwright() as p:
         (pg.click('#pfopt-full') if pg.query_selector('#pfopt-full') else None);pg.wait_for_timeout(3500)
         t='[%d] '%W
         ok(t+'no second onboarding sheet after the chooser',pg.evaluate("getComputedStyle(document.getElementById('welcome')).display==='none'&&!document.querySelector('#welcome.on')&&!document.querySelector('.pfov')"))
-        ok(t+'day one shows Profile, Quick Seat, Town, one Next up row',all(shown(pg,s) for s in['#progcard','#hero','#heroplay','#d1town','#nextup']))
+        ok(t+'day one shows Profile, Quick Seat, Town, one Next up row',all(shown(pg,s) for s in['#progcard','#hero','#heroplay','#townlist','#nextup']))
         ok(t+'one primary Next up row (rest hidden)',pg.evaluate("document.querySelectorAll('#nextup .nr:not(.nx2)').length===1"))
         ok(t+'day one hides Hand Coach, Pound, Lilly (never in the menu), Arcade, Tournaments, story card, Discover (r30: the Campaign card is on day one)',all(not shown(pg,s) for s in['#ccmenu','#poundcard','#lillycard','#mgames','#tourhub','#storycard','#disco','#arcrow','#hotdcard'])and shown(pg,'#campcard'))
         ok(t+'Quick Seat wording',pg.evaluate("document.getElementById('heroplay').textContent.indexOf('Quick Seat')>=0"))
@@ -28,7 +28,7 @@ with sync_playwright() as p:
         txt=pg.evaluate("document.body.innerText")
         ok(t+'menu copy: no bankroll / bank your winnings / $50,000',not re.search(r'bankroll|bank your winnings|\$50,000',txt,re.I))
         ok(t+'no horizontal overflow',pg.evaluate("document.documentElement.scrollWidth<=innerWidth+1"))
-        ok(t+'tap targets >=44px',pg.evaluate("[...document.querySelectorAll('#heroplay,#d1town,#nxp,#d1frb,#tabbar button')].every(e=>e.getBoundingClientRect().height>=44)"))
+        ok(t+'tap targets >=44px',pg.evaluate("[...document.querySelectorAll('#heroplay,#townlist .twl-r button,#nxp,#d1frb,#tabbar button')].every(e=>e.getBoundingClientRect().height>=44)"))
         pg.evaluate("document.getElementById('duo').classList.remove('on')");pg.screenshot(path='/tmp/claude-0/sp/t148_day1_%d.png'%W)
         pg.click('#tabbar [data-t=weekly]');pg.wait_for_timeout(600)
         ok(t+'Compete tab holds Tournaments + Weekly Showdown, Menu tab does not',shown(pg,'#tourhub')and shown(pg,'#wkrow'))

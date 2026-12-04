@@ -24,9 +24,9 @@ def menu(mode,w=390,h=2800,prog=UNL):
     pg.wait_for_timeout(1200);return pg
 top=lambda pg,i:pg.evaluate("(()=>{const e=document.getElementById(%r);if(!e||getComputedStyle(e).display==='none')return null;return e.getBoundingClientRect().top})()"%i)
 pg=menu('full')
-t={i:top(pg,i) for i in ('hero','d1frb','campcard','d1town','mgames','hotdcard')}
+t={i:top(pg,i) for i in ('hero','d1frb','campcard','townlist','mgames','hotdcard')}
 ok(all(v is not None for v in t.values()),'A all menu cards visible %s'%t)
-ok(t['hero']<t['d1frb']<t['campcard']<t['d1town'] and t['campcard']<t['mgames'],'A order Play now < Friends < Campaign < Town/rest %s'%t)
+ok(t['hero']<t['d1frb']<t['campcard']<t['townlist'] and t['campcard']<t['mgames'],'A order Play now < Friends < Campaign < Town/rest %s'%t)
 gap=pg.evaluate("(()=>{const a=document.getElementById('hero').getBoundingClientRect(),b=document.getElementById('d1frb').getBoundingClientRect();return Math.round(b.top-a.bottom)})()")
 ok(abs(gap)<=1,'A Friends row is joined to the Play card (gap %d px)'%gap)
 ok(pg.evaluate("!document.getElementById('lillycard')||getComputedStyle(document.getElementById('lillycard')).display==='none'")and pg.evaluate("!document.getElementById('lilly')||!document.getElementById('lilly').classList.contains('on')"),'B no Lilly card or cameo in the Full menu')
@@ -37,10 +37,6 @@ cs=pg.evaluate("(()=>{const d=document.getElementById('ccsync');return d?[d.quer
 ok(cs and cs[0]>=5 and cs[1],'D Campaign card shows five town chips + Continue in Town %s'%(cs and cs[2][:60]))
 pg.evaluate("PROG.story.world.bay='rot';PROG.story.skeet={done:['bay'],n:2};drawCamp()");pg.wait_for_timeout(200)
 ok(pg.evaluate("(()=>{const t=document.getElementById('ccsync').innerText;return /Neon Bay rotting/.test(t)&&/Skeet/.test(t)&&/2\\/4/.test(t)})()"),'D town + Skeet state change reaches the Campaign card')
-pg.evaluate("menuTab('town')");pg.wait_for_timeout(300)
-ok(pg.evaluate("/Campaign · stage 4 of/.test(document.getElementById('townlist').innerText)"),'D Town tab lists the campaign stage')
-pg.evaluate("document.querySelector('#townlist .twl-r button').click()");pg.wait_for_timeout(400)
-ok(pg.evaluate("getComputedStyle(document.getElementById('campcard')).display!=='none'"),'D Town tab Campaign row returns to the menu Campaign')
 pg.ctx.close()
 pg=menu('poker',prog=UNL)   # an old saved "poker only" profile must land in the same single menu
 ok(pg.evaluate("!document.body.classList.contains('ps-poker')&&getComputedStyle(document.getElementById('pfstyle')||document.body).display!==''&&!document.getElementById('pfmenu')||getComputedStyle(document.getElementById('pfmenu')).display==='none'"),'F one mode: an old poker-only profile gets the one menu (no Poker-only class, no tile menu)')

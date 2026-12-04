@@ -85,3 +85,10 @@ html body #menu #frcard>#d1frb{margin:0 -14px;width:calc(100% + 28px);border:0;b
 #frcard>.row2>*{min-width:0;width:100%;box-sizing:border-box}
 #frcard>.dim,#frcard small,#frcard>div:not(.row2):not(.sec):not(.trow):not(#live){line-height:1.4}
 #frcard #live>*:first-child{margin-top:0}
+/* r31: the Town list is the Town card (replaces the single Town button); locked towns are grayed */
+html body #menu .mbox>#d1town{display:none!important}
+html body:not(.ps-poker) #menu .mbox>#townlist{order:7;display:flex}
+#menu #townlist .sec{font-size:12px;font-weight:800;letter-spacing:.08em;opacity:.8;padding:2px 4px}
+#menu #townlist .twl-r.lk{opacity:.5;filter:grayscale(1)}
+#menu #townlist .twl-r button{min-height:44px}
+@media(min-width:900px){html body #menu .mbox>#townlist{grid-column:1}}
