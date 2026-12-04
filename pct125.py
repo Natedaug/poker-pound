@@ -74,6 +74,7 @@ sub("""{const b=document.createElement('button');b.id='d1frb';b.type='button';
   for(let e=live;e;e=e.nextElementSibling){e.classList.add('d1fr');if(e===err)break}}""","""{const card=document.createElement('section');card.id='frcard';const b=document.createElement('div');b.id='d1frb';b.textContent='👥 Friends and private tables';
   live.before(card);card.append(b);
   for(let e=live,n;e;e=n){n=e.nextElementSibling;card.append(e);if(e===err)break}}""")   # one open card, not a drop-down
+sub("function fmt(e){try{return String(e&&(e.stack||e.message||e.reason||e)).slice(0,500)}catch(x){return '?'}}","function fmt(e){try{return String(e&&((e.name&&e.message?e.name+': '+e.message+'\\n':'')+(e.stack||e.message||e.reason||e))).slice(0,600)}catch(x){return '?'}}")   # Safari stacks carry no message: put it in the report
 # 6. ONE mode. 'Poker only' and 'Poker + Town' are gone: the menu you play from is the one menu; Town is a place you can visit.
 sub("const mode=()=>{const l=J('pp_style','');if(l==='poker'||l==='full')return l;try{const s=PF().style;if(s==='poker'||s==='full')return s}catch(e){}return ''};","const mode=()=>'full';")
 t,n=re.subn(r"g===null\?localStorage\.getItem\('pp_style'\)!=='poker':g!=='0'","g===null?false:g!=='0'",t);assert n>=1,('gl3 default',n)
