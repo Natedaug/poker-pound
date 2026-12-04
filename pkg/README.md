@@ -701,6 +701,12 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Desktop (>=900 px): two-column menu, side nav rail, fluid Town/Compete/Collection/Profile; mobile pixel-identical to pp-v112.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
+## pp-v117 (round 31b, menu polish)
+- Friends and private tables header uses the Campaign header's font, size and colour.
+- More options is always open and laid out for a phone: Stakes label above its picker, switches with readable text, password box fits (long placeholder ends in an ellipsis).
+- Unlocked towns have the pink outline and pink button; locked ones stay gray.
+- Known: not tested on a real iPhone.
+
 ## pp-v116 (round 31, townlist)
 - The menu's Town card is now the list of towns: Poker Town, Neon Bay, Port Meridian, Carnival Row, The Shack, Sovereign City, Your Home. Locked ones are grayed with a lock and what unlocks them. Any unlocked town (visited, or its campaign gate cleared) has a Go button that starts you there. The list redraws when a campaign stage is cleared. The single Town button is gone.
 - Left-handed layout starts Off for everyone (new setting key pp_left2; an old saved On is ignored once, the toggle still works and is remembered).

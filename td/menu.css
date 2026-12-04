@@ -92,3 +92,17 @@ html body:not(.ps-poker) #menu .mbox>#townlist{order:7;display:flex}
 #menu #townlist .twl-r.lk{opacity:.5;filter:grayscale(1)}
 #menu #townlist .twl-r button{min-height:44px}
 @media(min-width:900px){html body #menu .mbox>#townlist{grid-column:1}}
+/* r31b: Friends header matches the Campaign header; More options stays open and reads cleanly; unlocked towns are pink */
+html body #menu #frcard>#d1frb{font-family:var(--disp,Poppins),Poppins,system-ui,sans-serif;font-size:17px;font-weight:800;color:#ffd666;letter-spacing:0}
+#frcard #more{background:#ffffff0a;border:1px solid #ffffff1c;border-radius:14px;padding:0 14px 2px;overflow:hidden;min-width:0;box-sizing:border-box}
+#frcard #more>summary{list-style:none;display:flex;align-items:center;min-height:44px;padding:10px 0;font-size:14px;font-weight:700;opacity:1;cursor:default;pointer-events:none;text-align:left}
+#frcard #more>summary::-webkit-details-marker{display:none}
+#frcard #more>*:not(summary){margin:0 0 12px;min-width:0}
+#frcard #more .row2{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+#frcard #more .lbl{flex:none;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.75;align-self:auto}
+#frcard #more select,#frcard #more #pwin{width:100%;box-sizing:border-box;min-height:48px;min-width:0;text-overflow:ellipsis}
+#frcard #more .chk{display:flex;align-items:center;gap:12px;font-size:13.5px;line-height:1.35;min-height:48px;text-align:left}
+#frcard #more .chk input[type=checkbox]{flex:0 0 46px}
+html body #menu #townlist .twl-r:not(.lk){border:2px solid #e8135f!important;background:#2a0716!important}
+html body #menu #townlist .twl-r:not(.lk) button{background:#e8135f!important;color:#fff!important;box-shadow:0 3px 0 #8a0a3a,inset 0 1px 0 #ffffff44!important}
+html body #menu #townlist .twl-r:not(.lk) b{color:#fff}

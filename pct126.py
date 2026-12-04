@@ -15,7 +15,7 @@ m=re.search(r"tl\.innerHTML='';\{const T=CAMP\.length.*?r\.append\(b\);tl\.appen
 assert m and t.count(m.group(0))==1
 t=t.replace(m.group(0),"tl.innerHTML='';")
 sub("const ok=T.ok(),d=document.createElement('div');","const ok=T.ok()||(T.id!=='shack'&&typeof GATES!=='undefined'&&!!GATES[T.id]&&zLegit(T.id)),d=document.createElement('div');")
-sub("\n drawTowns();apply();\n","\n drawTowns();apply();\n {const _dc=drawCamp;drawCamp=function(){const r=_dc.apply(this,arguments);try{drawTowns()}catch(e){}return r}}   /* r31: the list is on the main menu now, so it redraws with the Campaign card (a cleared stage unlocks the next town) */\n")
+sub("\n drawTowns();apply();\n","\n drawTowns();apply();\n {const _dc=drawCamp;drawCamp=function(){const r=_dc.apply(this,arguments);try{drawTowns()}catch(e){}return r}}{const m=$('more');if(m){m.open=true;m.addEventListener('toggle',()=>{if(!m.open)m.open=true})}}   /* r31b: More options stays open */   /* r31: the list is on the main menu now, so it redraws with the Campaign card (a cleared stage unlocks the next town) */\n")
 n=len(re.findall(r"pp_left(?=['\"])",t));assert n>=3,n
 t=re.sub(r"pp_left(?=['\"])","pp_left2",t)
 open(F,'w',encoding='utf-8').write(t)
