@@ -41,7 +41,7 @@ html body #menu #mset{z-index:3}html body #menu .logo{pointer-events:none}
 
 /* ===== r30 menuorg: PLAY card (Play now + Friends/private) -> Campaign -> the rest; one Arcade card; no Lilly in the menu ===== */
 html body:not(.ps-poker) #menu .mbox>#hero{order:4}
-html body:not(.ps-poker) #menu .mbox>:is(#d1frb,.d1fr){order:5}
+html body:not(.ps-poker) #menu .mbox>#frcard{order:5}
 html body:not(.ps-poker) #menu .mbox>#campcard{order:6}
 html body:not(.ps-poker) #menu .mbox>#d1town{order:7}
 html body:not(.ps-poker) #menu .mbox>#nextup{order:8}
@@ -50,7 +50,6 @@ html body:not(.ps-poker) #menu .mbox>#ccmenu{order:10}
 html body:not(.ps-poker) #menu .mbox>#hotdcard{order:11}
 #menu #lillycard,#menu #arcrow{display:none!important}
 html body:not(.ps-poker) #menu #hero{border-bottom-left-radius:0;border-bottom-right-radius:0;margin-bottom:-12px}
-html body:not(.ps-poker) #menu #d1frb{border-radius:0 0 16px 16px;border-top:1px solid #ffffff1c;background:#ffffff10;min-height:48px;margin-top:0}
 html body:not(.ps-poker):not(.u-h3) #menu #campcard:not(.tbh){display:block!important}
 #ccsync{display:flex;flex-direction:column;gap:6px;margin:8px 0}
 #ccsync .cs-l{font-size:13px;color:var(--cream);opacity:.9}
@@ -60,7 +59,7 @@ html body:not(.ps-poker):not(.u-h3) #menu #campcard:not(.tbh){display:block!impo
 #ccsync .cs-c i.a{border-color:#4aa57866}
 #ccsync button{align-self:flex-start;min-height:44px;padding:0 14px;border-radius:12px;font-weight:700}
 @media(min-width:900px){
- html body:not(.ps-poker) #menu .mbox>:is(#hero,#d1frb){grid-column:1/-1;grid-row:auto}
+ html body:not(.ps-poker) #menu .mbox>:is(#hero,#frcard){grid-column:1/-1;grid-row:auto}
  html body:not(.ps-poker) #menu .mbox>#campcard{grid-column:1;grid-row:auto}
 }
 #campcard button,#hotdcard button{min-height:44px}
@@ -77,9 +76,12 @@ html body.ps-poker #menu .mbox>:is(#learn,.trow){order:9}
 html body.ps-poker #menu .mbox>#hotdcard{order:10}
 /* r30d: one mode - the old 'Poker only / Poker + Town' switch and door chooser no longer exist */
 #pfstyle,#pfchoose{display:none!important}
-/* r30e: the Friends / private drop-down: no clipped seat picker, no overlapping headings */
-#menu .mbox>.row2{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:8px;align-items:stretch}
-#menu .mbox>.row2>*{min-width:0;width:100%;box-sizing:border-box}
-#menu .mbox>.sec.d1fr{margin:12px 0 4px;position:relative}
-#menu .mbox>#more{margin:4px 0}
-#menu .mbox>.d1fr:not(.sec):not(.row2):not(#more):not(#create):not(#live){margin:6px 0;line-height:1.4}
+/* r30e: Friends and private tables = a plain open card under Play now (no drop-down): join code, live tables, start a table */
+#frcard{display:flex;flex-direction:column;gap:12px;padding:0 14px 14px;background:#ffffff0d;border:1px solid #ffffff22;border-top:0;border-radius:0 0 16px 16px;box-sizing:border-box;min-width:0}
+html body #menu #frcard>#d1frb{margin:0 -14px;width:calc(100% + 28px);border:0;border-top:1px solid #ffffff1c;border-radius:0;background:transparent;padding:14px;min-height:48px;font-size:15px;font-weight:800;color:var(--cream);text-align:left;pointer-events:none}
+#frcard>*{margin:0;min-width:0}
+#frcard>.sec{margin-top:4px;position:relative}
+#frcard>.row2{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:8px}
+#frcard>.row2>*{min-width:0;width:100%;box-sizing:border-box}
+#frcard>.dim,#frcard small,#frcard>div:not(.row2):not(.sec):not(.trow):not(#live){line-height:1.4}
+#frcard #live>*:first-child{margin-top:0}

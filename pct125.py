@@ -68,6 +68,12 @@ sub("tl.innerHTML='';const h=document.createElement('div');h.className='sec';h.t
  const h=document.createElement('div');h.className='sec';h.textContent='TOWNS';tl.append(h);""")
 sub("function showWelcome(){if(SEEN.welcome||MP)return;$('welcome').style.display='flex'}","function showWelcome(){return;if(SEEN.welcome||MP)return;$('welcome').style.display='flex'}")  # one mode: no first-run sheet in front of the menu (the menu has Quick Seat and a 'New to poker?' row)
 sub(" row('Quick table',\"Texas Hold'em · 6 seats · empty\",'Start',()=>createTable('holdem',6,0),'dflt');\n","")   # Quick Seat on the Play card is the one quick button; the Friends list only lists other people's tables
+sub("""{const b=document.createElement('button');b.id='d1frb';b.type='button';
+  const paint=()=>{b.textContent=(document.body.classList.contains('d1fr-open')?'▾ ':'▸ ')+'Friends and private tables'};paint();
+  b.onclick=()=>{document.body.classList.toggle('d1fr-open');paint()};live.before(b);
+  for(let e=live;e;e=e.nextElementSibling){e.classList.add('d1fr');if(e===err)break}}""","""{const card=document.createElement('section');card.id='frcard';const b=document.createElement('div');b.id='d1frb';b.textContent='👥 Friends and private tables';
+  live.before(card);card.append(b);
+  for(let e=live,n;e;e=n){n=e.nextElementSibling;card.append(e);if(e===err)break}}""")   # one open card, not a drop-down
 # 6. ONE mode. 'Poker only' and 'Poker + Town' are gone: the menu you play from is the one menu; Town is a place you can visit.
 sub("const mode=()=>{const l=J('pp_style','');if(l==='poker'||l==='full')return l;try{const s=PF().style;if(s==='poker'||s==='full')return s}catch(e){}return ''};","const mode=()=>'full';")
 t,n=re.subn(r"g===null\?localStorage\.getItem\('pp_style'\)!=='poker':g!=='0'","g===null?false:g!=='0'",t);assert n>=1,('gl3 default',n)
