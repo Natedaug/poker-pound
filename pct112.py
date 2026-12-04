@@ -46,16 +46,16 @@ window.PPL=(()=>{const F=%s,Wf=%s,lean=false,/* r30: one mode. Nobody loads a 'p
  E=F.map((u,i)=>i).filter(i=>!lean||!Wf[i]),Wi=F.map((u,i)=>i).filter(i=>Wf[i]&&lean),
  L={done:false,all:false,lean,i:0,n:E.length,got:0,failed:[],cbs:[],pcbs:[],ready(f){L.all?f():L.cbs.push(f)},pready(f){L.done?f():L.pcbs.push(f)}},X=[];let armed=false,on=0,wp=null;if(lean)try{document.documentElement.classList.add('pp-lean')}catch(e){}
  const fetchU=(u,pri)=>{let q;try{q=fetch(u,pri?{priority:pri}:undefined)}catch(e){q=Promise.reject(e)}return q.then(r=>r.ok?r.text():null).catch(()=>null)};
- const warm=()=>{try{if(!('serviceWorker' in navigator))return;const go=()=>{const u0=[...document.scripts].map(s=>s.src).find(u=>/\/app\.js\?v=/.test(u));(u0?[u0]:[]).concat(E.map(i=>F[i])).concat(lean?[]:['story/castx.json']).forEach(u=>fetch(u).catch(()=>{}))};if(navigator.serviceWorker.controller)go();else navigator.serviceWorker.addEventListener('controllerchange',go,{once:true})}catch(e){}};
+ const warm=()=>{try{if(!('serviceWorker' in navigator))return;const go=()=>{const u0=[...document.scripts].map(s=>s.src).find(u=>/\/app\.js\?v=/.test(u));(u0?[u0]:[]).concat([...document.querySelectorAll('link[href^="td.css"]')].map(l=>l.href)).concat(E.map(i=>F[i])).concat(lean?[]:['story/castx.json']).forEach(u=>fetch(u).catch(()=>{}))};if(navigator.serviceWorker.controller)go();else navigator.serviceWorker.addEventListener('controllerchange',go,{once:true})}catch(e){}};
  /* r26: after the first Town visit (the world set is in), fetch the rest of what the 3D town needs (lab scripts, scene json, story json, the town pages) at idle so Town works offline. The service worker caches whatever is fetched. Skipped on Data Saver; once per build (pp_ww = version hash). */
- const warmW=()=>{try{if(L.ww||!('serviceWorker' in navigator)||(navigator.connection&&navigator.connection.saveData))return;L.ww=1;
+ const warmW=()=>{try{const nc=navigator.connection;/* r32: only on a fast unmetered connection (never on cellular, Data Saver, or where the connection type is unknown such as iPhone Safari/Brave), and only after the first Town visit */if(L.ww||!('serviceWorker' in navigator)||!nc||nc.saveData||nc.type==='cellular'||!/4g/.test(nc.effectiveType||''))return;L.ww=1;
   const go=()=>{(window.requestIdleCallback||(f=>setTimeout(f,4000)))(()=>{fetch('version.json',{cache:'no-store'}).then(r=>r.json()).then(v=>{let seen='';try{seen=localStorage.getItem('pp_ww')||''}catch(e){}if(seen===v.hash)return;const l=(v.world||[]).slice();
    try{['town','bay','port','fair','sov','shack','shackin'].forEach(s=>{const u=window.tw3Url&&tw3Url(s);if(u&&l.indexOf(u)<0)l.unshift(u)})}catch(e){}
    const nx=()=>{const u=l.shift();if(!u){L.wwDone=true;try{localStorage.setItem('pp_ww',v.hash)}catch(e){}return}fetch(u,{priority:'low'}).catch(()=>{}).then(()=>setTimeout(nx,40))};nx()}).catch(()=>{})},{timeout:10000})};
   if(navigator.serviceWorker.controller)go();else navigator.serviceWorker.addEventListener('controllerchange',go,{once:true})}catch(e){}};
  const run1=i=>{const tx=X[i];if(tx==null)L.failed.push(F[i]);else{const s=document.createElement('script');s.textContent=tx+'\n//# sourceURL='+F[i].split('?')[0];document.head.appendChild(s);s.remove()}};
  const fin=()=>{L.done=true;if(!lean)L.all=true;try{dispatchEvent(new Event('pp:late'))}catch(e){}L.pcbs.splice(0).forEach(f=>{try{f()}catch(e){console.error(e)}});if(L.all)finAll();warm()};
- const finAll=()=>{L.all=true;try{document.documentElement.classList.remove('pp-lean')}catch(e){}try{dispatchEvent(new Event('pp:world'))}catch(e){}L.cbs.splice(0).forEach(f=>{try{f()}catch(e){console.error(e)}});warmW()};
+ const finAll=()=>{L.all=true;try{document.documentElement.classList.remove('pp-lean')}catch(e){}try{dispatchEvent(new Event('pp:world'))}catch(e){}L.cbs.splice(0).forEach(f=>{try{f()}catch(e){console.error(e)}});L.warmW=warmW};/* r32: the offline Town prefetch (3 MB) no longer starts on its own: Town open calls PPL.warmW() */
  const go=sync=>{if(on||!armed||L.got<E.length)return;on=1;if(sync){E.forEach(run1);L.i=E.length;fin()}else{const nx=()=>{if(L.i>=E.length)return fin();run1(E[L.i++]);setTimeout(nx,0)};nx()}};
  L.arm=()=>{armed=true;go(true)};
  L.world=()=>{if(L.all)return Promise.resolve();if(!lean)return new Promise(r=>L.ready(r));if(wp)return wp;L.wloading=true;try{dispatchEvent(new Event('pp:worldload'))}catch(e){}
@@ -68,5 +68,6 @@ open(src,'w',encoding='utf-8').write(core2)
 ck=subprocess.run(['node','--check',src],capture_output=True,text=True)
 if ck.returncode:raise SystemExit('ct112: core does not parse: '+ck.stderr[:400])
 t=t[:m.start(1)]+core2+t[m.end(1):]
+# r32 note: preloading the late chunks from the HTML was tried and made the first paint slower (they share bandwidth with app.js), so it was removed
 open(F,'w',encoding='utf-8').write(t);shutil.rmtree(tmp,ignore_errors=True)
 print('ct112 SYNTAX_OK core %d -> %d chars; %d late chunks, %d bytes minified'%(len(js),len(core2),len(files),tot))

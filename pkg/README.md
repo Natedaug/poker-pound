@@ -701,6 +701,13 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Desktop (>=900 px): two-column menu, side nav rail, fluid Town/Compete/Collection/Profile; mobile pixel-identical to pp-v112.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
+## pp-v124 (round 32, lean load)
+Measured on a throttled phone profile (1.6 Mbps, 150 ms latency, 4x slower CPU), local server with gzip:
+- First visit: the first 25 seconds used to make 149 requests and pull about 3 MB more in the background (the offline copy of the 3D Town: 122 files). Now 19 requests; the Town copy is fetched only after you open Town for the first time, and only on a fast unmetered connection (never cellular, Data Saver, or a browser that does not say, such as iPhone Safari/Brave; Town still works, it just downloads its pieces as you go). Menu visible 1.7 s, taps live 3.8 s (unchanged: 605 KB gzip before taps work).
+- Repeat visits: the app, the stylesheet and the six late chunks have a content hash in their URL, so the service worker now serves them from its cache without asking the network (it used to ask the network first and wait up to 2.5 s on a slow connection before using its copy). Repeat visit server requests: 111 -> 6. Those files live in their own cache that survives updates, so an update only downloads the chunks that changed.
+- Tried and dropped: preloading the late chunks from the HTML (it made the menu appear 1.9 s later because they share bandwidth with app.js); renaming local variables in the minifier (the gzip size got bigger).
+- Known: not measured on a real phone; the first visit is still 605 KB gzip (Vercel sends brotli, which is smaller); the next real saving is splitting the story/arcade code so it loads when opened.
+
 ## pp-v122 (round 31f, desktop Play card)
 - Desktop keeps the pp-v119 layout (Next up across the top, Play card and Friends beside the Campaign, New to poker under the Town list).
 - Fix for the dead space under the Player card: the Play your first hand card is slimmer (padding, title and button sizes trimmed, no min-height) and the Player card stretches to the same height, so the two cards line up. Friends and private tables gets full rounded corners (it no longer joins the Play card).
