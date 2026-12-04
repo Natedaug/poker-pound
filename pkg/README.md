@@ -701,9 +701,9 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Desktop (>=900 px): two-column menu, side nav rail, fluid Town/Compete/Collection/Profile; mobile pixel-identical to pp-v112.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
-## pp-v121 (round 31e, desktop back to how it was)
-- Desktop order is back to the pp-v117 layout (Play card and Friends full width on top, Campaign left, Next up right). The pp-v118 swaps are undone.
-- Fixed the dead space beside the Player card: the Guest/account card is its own full-width row, so the nickname box and Player card stay paired and nothing is left to leave a gap.
+## pp-v122 (round 31f, desktop Play card)
+- Desktop keeps the pp-v119 layout (Next up across the top, Play card and Friends beside the Campaign, New to poker under the Town list).
+- Fix for the dead space under the Player card: the Play your first hand card is slimmer (padding, title and button sizes trimmed, no min-height) and the Player card stretches to the same height, so the two cards line up. Friends and private tables gets full rounded corners (it no longer joins the Play card).
 
 ## pp-v117 (round 31b, menu polish)
 - Friends and private tables header uses the Campaign header's font, size and colour.
