@@ -106,3 +106,19 @@ html body #menu #frcard>#d1frb{font-family:var(--disp,Poppins),Poppins,system-ui
 html body #menu #townlist .twl-r:not(.lk){border:2px solid #e8135f!important;background:#2a0716!important}
 html body #menu #townlist .twl-r:not(.lk) button{background:#e8135f!important;color:#fff!important;box-shadow:0 3px 0 #8a0a3a,inset 0 1px 0 #ffffff44!important}
 html body #menu #townlist .twl-r:not(.lk) b{color:#fff}
+/* r31c desktop: Next up takes the top (the old Play slot); Play + Friends move beside the Campaign; New to poker takes the Town slot and the Town list goes down where it was */
+@media(min-width:900px){
+ html body:not(.ps-poker) #menu .mbox>#nextup{order:4;grid-column:1/-1;grid-row:auto}
+ html body:not(.ps-poker) #menu .mbox>#campcard{order:5;grid-column:1;grid-row:span 2}
+ html body:not(.ps-poker) #menu .mbox>#hero{order:5;grid-column:2;grid-row:auto}
+ html body:not(.ps-poker) #menu .mbox>#frcard{order:6;grid-column:2;grid-row:auto}
+ html body:not(.ps-poker) #menu .mbox>.trow.learn{order:7;grid-column:1;grid-row:auto}
+ html body:not(.ps-poker) #menu .mbox>#mgames{order:8;grid-column:auto}
+ html body:not(.ps-poker) #menu .mbox>#townlist{order:12;grid-column:1/-1}
+ html body:not(.ps-poker) #menu .mbox>#ccmenu{order:10}
+ html body:not(.ps-poker) #menu .mbox>#hotdcard{order:11}
+}
+@media(min-width:900px){
+ html body:not(.ps-poker) #menu .mbox>#townlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}
+ html body:not(.ps-poker) #menu .mbox>#townlist .sec{grid-column:1/-1}
+}
