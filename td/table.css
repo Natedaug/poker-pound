@@ -143,8 +143,7 @@ html body #app>header #tbback svg{display:block;width:14px;height:14px}
 html body #app>header #tbback i{font-style:normal;font-size:9px;line-height:10px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
 html body.tdt #app>header #tbtown{display:none!important}
 html body.pp-leaving #app{opacity:.35;pointer-events:none;transition:opacity .12s}
-/* ghost seats ('+ Bot') are not part of the table: bots are added from Settings */
-html body.tdt #app #table .seat.empty{display:none!important}
+/* r33: every seat the table was created with is on the table; an empty one is a tappable '+ 🤖' (host) or 'Open' (guest) */
 /* 2. text roles */
 html body #app #table .seat .info .nm{font-weight:700;color:var(--c-name);letter-spacing:0}
 html body #app #table .seat .info .ch{font-weight:600;color:var(--c-stack);font-variant-numeric:tabular-nums;letter-spacing:.01em}
@@ -264,3 +263,14 @@ html body #app>#pre,html body #app>#ctl,html body #app>#drawb,html body #app>#sh
 html body #app>header{grid-template-columns:auto minmax(0,1fr) auto}
 html body #app>header .ht{justify-self:center}
 @media(min-width:430px){html body #app>header{grid-template-columns:minmax(132px,1fr) auto minmax(132px,1fr)}}
+/* r33: an empty seat is a compact '+ 🤖' chip so ten seats never touch (44px+ tap target, 84px wide) */
+html body #app #table .seat.empty{min-width:0;width:auto}
+html body #app #table .seat.empty .info{min-width:0;width:84px;min-height:46px;padding:0 6px;box-sizing:border-box;justify-content:center}
+html body #app #table .seat.empty .info .nm{font-size:16px;letter-spacing:0}
+html body #app #table .seat.addable:active .info{background:#ffffff1c;border-style:solid}
+html body #app #table #seats:has(.seat:nth-child(8)) .seat.empty .info{width:54px;padding:0 2px}
+html body #app #table #seats:has(.seat:nth-child(8)) .seat.empty .info .nm{font-size:14px}
+html body #app #table #seats:has(.seat:nth-child(10)) .seat.empty .info{width:44px;padding:0}
+html body #app #table #seats:has(.seat:nth-child(10)) .seat.empty .info .nm{font-size:13px}
+@media(max-height:620px){html body #app #table .seat.empty .info{min-height:40px;height:40px}}
+@media(max-width:340px){html body #app #table #seats:not(:has(.seat:nth-child(8))) .seat.empty .info{width:70px}}

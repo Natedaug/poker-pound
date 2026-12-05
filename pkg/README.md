@@ -701,6 +701,11 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Desktop (>=900 px): two-column menu, side nav rail, fluid Town/Compete/Collection/Profile; mobile pixel-identical to pp-v112.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
+## pp-v125 (round 33, empty seats are back)
+- A new table shows every seat you picked (2 to 10), not just you and one opponent. Each empty seat says "+ 🤖" (host) or "Empty" (guests); tap one to seat a bot in that exact seat. During a hand a tap queues the bot for the next hand ("Bot joining…"). Works on the flat and 3D tables; seats are compact so ten never touch (checked 320x568 to 1280x720).
+- Why it had gone: the table-design round (pp-v109-ish, "no ghost + Bot seats") hid empty seats to keep the table tidy and moved bot adding to Settings and the single "Add a bot" button (one bot per tap, easy to read as heads-up only). That was the wrong trade; the button stays as a shortcut.
+- Known: not tried on a real phone.
+
 ## pp-v124 (round 32, lean load)
 Measured on a throttled phone profile (1.6 Mbps, 150 ms latency, 4x slower CPU), local server with gzip:
 - First visit: the first 25 seconds used to make 149 requests and pull about 3 MB more in the background (the offline copy of the 3D Town: 122 files). Now 19 requests; the Town copy is fetched only after you open Town for the first time, and only on a fast unmetered connection (never cellular, Data Saver, or a browser that does not say, such as iPhone Safari/Brave; Town still works, it just downloads its pieces as you go). Menu visible 1.7 s, taps live 3.8 s (unchanged: 605 KB gzip before taps work).
