@@ -704,7 +704,7 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 ## pp-v129 (round 36)
 - Font sizes snapped to a 12-step scale (40 -> 12 distinct); CSS colours snapped to a 96-colour palette (tools/snap.py, tools/palette.json); SVG icon sprite (ppIcon) on tabs, Town list, Friends, Random game.
 - Town camera is closer (GTA-style follow view: fov 38, dist 10.5/11.5, pitch .66/.78).
-- 9-handed is the table limit (seat picker, create clamp, layout engine slots). Table polish: stacks in big blinds (tap your own stack number), short names + hidden emoji badge on 8-9 seat tables, opponents' last action above the seat, folded seats dimmed harder, thicker gold ring on the seat to act.
+- 9-handed is the table limit (seat picker, create clamp, layout engine slots). Chopped pots: gold SPLIT tag + "N each" in the pot-row banner and a toast naming the winners (WIN.sp). Table polish: stacks in big blinds (tap your own stack number), short names + hidden emoji badge on 8-9 seat tables, opponents' last action above the seat, folded seats dimmed harder, thicker gold ring on the seat to act.
 
 ## pp-v127 (round 35, style guide)
 - STYLE_GUIDE.md plus a living page at /styleguide/ (colour, type, buttons, cards, sheets, forms, spacing/radius).

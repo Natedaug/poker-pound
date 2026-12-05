@@ -27,4 +27,10 @@ sub(".ic{width:1em;height:1em;flex:none;",
  "html body #app #table .seat.turn .info{box-shadow:0 0 0 3px var(--gold),0 0 18px #e3b23c99!important}"
  "html body #app #table .seat.turn .info .nm{color:var(--gold)}"
  ".ic{width:1em;height:1em;flex:none;")
+
+# 5 chopped pots: say so (flag on WIN, banner naming every winner + share, toast, gold tag)
+sub("sc:sco?P.indexOf([...HW][0]):-1};","sc:sco?P.indexOf([...HW][0]):-1,sp:(HW.size>1||LW.size>1)?1:0};")
+sub("b._k=k;b.innerHTML=WIN.w.slice(0,1).map(","b._k=k;b.innerHTML=WIN.sp?'<div class=\"sc sp\">🤝 SPLIT</div><div class=\"w\">'+WIN.w[0].a+' each</div>':WIN.w.slice(0,1).map(")
+sub("shownWin=G;sfx(","shownWin=G;if(WIN.sp)toast('🤝 Split pot: '+WIN.w.map(x=>x.i===ME?'You':(P[x.i]||{n:'?'}).n).join(' & ')+' chop it');sfx(")
+sub(".ic{width:1em;height:1em;flex:none;",".sc.sp{background:var(--gold);color:#1a1405;letter-spacing:.06em;padding:1px 8px}.ic{width:1em;height:1em;flex:none;")
 open(F,'w',encoding='utf-8').write(t);print('pct132 ok')
