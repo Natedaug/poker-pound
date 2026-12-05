@@ -701,6 +701,13 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Desktop (>=900 px): two-column menu, side nav rail, fluid Town/Compete/Collection/Profile; mobile pixel-identical to pp-v112.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
+## pp-v126 (round 34, Town loads only when asked)
+- The whole Town/world code set (about 350 KB gzipped) no longer loads with the menu. It loads when you tap Town, Go on a town, or the Story/Arcade row. First load drops to about 250 KB on the wire (menu visible about 1.6 s on the slow-phone profile).
+- The menu keeps its Town list (7 towns, same wording and unlock rules, locked ones grayed, Go on unlocked ones) and a Next up row (the real next campaign match from ppGoal) through small stand-ins (pct128.py). The real Next up, Story and Arcade cards replace the stub once the world is in.
+- Loading Town shows Pip and Pop: a comedy bit plus a useful tip, rotating, only if the load takes longer than a blink (about 0.35 s); it stays at least 1.1 s once shown so it never flashes.
+- Pip and Pop no longer jump out over the menu by themselves: no help-button nudge on menu screens, no idle/Collection/level/unlock cameos on the menu, no first-visit menu/Collection guides. They still appear at tables, in Town and from the help button.
+- Tests: t158_lean.py (new). The test rig now loads the world set after each page load unless TD_LEAN=1; t148 and the self-test page wait for the world set.
+
 ## pp-v124 (round 32, lean load)
 Measured on a throttled phone profile (1.6 Mbps, 150 ms latency, 4x slower CPU), local server with gzip:
 - First visit: the first 25 seconds used to make 149 requests and pull about 3 MB more in the background (the offline copy of the 3D Town: 122 files). Now 19 requests; the Town copy is fetched only after you open Town for the first time, and only on a fast unmetered connection (never cellular, Data Saver, or a browser that does not say, such as iPhone Safari/Brave; Town still works, it just downloads its pieces as you go). Menu visible 1.7 s, taps live 3.8 s (unchanged: 605 KB gzip before taps work).

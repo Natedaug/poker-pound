@@ -42,7 +42,7 @@ pre=r"""/* ---------- late chunks (ct112, round 25 pokerlean). The blocks cut ou
    Two sets: the POKER set (coach, bot AI, tells, epic moments, social, perf, lessons: needed by the poker door) and the WORLD set (towns, story, cast, Pip & Pop, arcade, dialogue, endings, ...).
    Full mode loads both. Poker only ("lean": pp_style=poker, or a brand-new visit that has not chosen yet) loads the poker set only; the world set loads on demand: PPL.world() -> promise.
    PPL.done = the set this mode needs is in; PPL.all = the world set is in as well (always true in Full mode); PPL.ready(fn) waits for ALL (world code), PPL.pready(fn) for the mode's own set. ---------- */
-window.PPL=(()=>{const F=%s,Wf=%s,lean=false,/* r30: one mode. Nobody loads a 'poker only' subset any more; the world set loads with everything else */
+window.PPL=(()=>{const F=%s,Wf=%s,lean=true,/* r30: one mode. Nobody loads a 'poker only' subset any more; the world set loads with everything else */
  E=F.map((u,i)=>i).filter(i=>!lean||!Wf[i]),Wi=F.map((u,i)=>i).filter(i=>Wf[i]&&lean),
  L={done:false,all:false,lean,i:0,n:E.length,got:0,failed:[],cbs:[],pcbs:[],ready(f){L.all?f():L.cbs.push(f)},pready(f){L.done?f():L.pcbs.push(f)}},X=[];let armed=false,on=0,wp=null;if(lean)try{document.documentElement.classList.add('pp-lean')}catch(e){}
  const fetchU=(u,pri)=>{let q;try{q=fetch(u,pri?{priority:pri}:undefined)}catch(e){q=Promise.reject(e)}return q.then(r=>r.ok?r.text():null).catch(()=>null)};

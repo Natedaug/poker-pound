@@ -117,7 +117,7 @@ function tGame(){
   else if(errs.length)set('game','FAIL',errs.length+' script error(s): '+errs.slice(0,2).join(' | '));
   else set('game','PASS','Menu visible in '+(r.ms/1000).toFixed(1)+'s, no script errors');
   return new Promise(function(res){var t1=Date.now();(function w(){try{if(cw&&cw.PPL&&!cw.PPL.done&&Date.now()-t1<20000)return setTimeout(w,100)}catch(e){}setTimeout(res,1200)})()}).then(function(){if(!errs.length||r.vis)return;});
- }).then(function(){return cw}).then(function(w){
+ }).then(function(){return cw}).then(function(w){return(w.PPL&&w.PPL.world?w.PPL.world():Promise.resolve()).then(function(){return w})}).then(function(w){
   tProg(w);tHand(w);
   /* late errors seen while the checks ran */
   return new Promise(function(res){setTimeout(function(){var g=R.filter(function(x){return x.id==='game'})[0];if(g&&g.st==='PASS'&&errs.length)set('game','FAIL',errs.length+' script error(s) after load: '+errs.slice(0,2).join(' | '));try{ifr.remove()}catch(e){}res()},300)})

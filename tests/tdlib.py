@@ -87,6 +87,14 @@ class Rig:
         pg=c.new_page();pg.errs=[];pg.on('pageerror',lambda e:pg.errs.append(str(e)[:200]))
         pg.add_init_script("try{localStorage.setItem('pp_style','%s');localStorage.setItem('pp_gl3','%d');%s}catch(e){}"%(mode,gl,SEEN))
         pg.ctx=c
+        if os.environ.get('TD_LEAN')!='1':
+            _g=pg.goto
+            def _goto(url,**kw):
+                r=_g(url,**kw)
+                try:pg.wait_for_function("window.PPL&&(PPL.all||(PPL.done&&(PPL.world(),false)))",timeout=60000)
+                except Exception:pass
+                return r
+            pg.goto=_goto
         return pg
     def table(self,pg,seats=6,game='holdem',full=False):
         pg.goto(self.base+'/index.html');pg.wait_for_function("typeof PPL!=='undefined'&&PPL.done&&typeof createTable==='function'",timeout=60000);pg.wait_for_timeout(600)
