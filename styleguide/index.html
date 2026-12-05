@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Poker Pound style guide</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="../td.css">
+<style>
+:root{--bg:#0A1F1A;--red:#C8202D;--gold:#E3B23C;--cream:#F5EBD0;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--cream);font:var(--fw-reg) var(--fs-md)/var(--lh) var(--font)}
+main{max-width:720px;margin:0 auto;padding:var(--sp-4) var(--sp-4) calc(var(--sp-8) + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:var(--sp-6)}
+section{display:flex;flex-direction:column;gap:var(--sp-3)}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:var(--sp-2)}
+.sw>div{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;font-size:var(--fs-xs)}
+.sw i{display:block;height:44px}.sw span{padding:var(--sp-1) var(--sp-2)}
+.demo{display:flex;flex-direction:column;gap:var(--sp-3);padding:var(--sp-3);border:1px dashed var(--line);border-radius:var(--r-lg)}
+code{font:var(--fs-xs) ui-monospace,Menlo,monospace;color:var(--gold)}
+.sheetbox{position:relative;height:300px;overflow:hidden;border-radius:var(--r-lg);background:#000a}
+.sheetbox .pp-scrim{position:absolute;opacity:1;pointer-events:none}
+</style></head><body><main>
+<header class="pp-stack"><h1 class="pp-h1">Poker Pound style guide</h1><p class="pp-small">Living page. Everything here is drawn from <code>td/ui.css</code> and the tokens in <code>td/table.css</code>. Rules: <code>STYLE_GUIDE.md</code>.</p></header>
+
+<section><h2 class="pp-eyebrow">Colour tokens</h2><div class="sw" id="sw"></div></section>
+<section><h2 class="pp-eyebrow">Type</h2><div class="demo">
+<div class="pp-h1">Heading 1 · 26 / 800</div><div class="pp-h2">Heading 2 · 20 / 800</div><div class="pp-h3">Heading 3 · 16 / 700</div>
+<p class="pp-eyebrow">Eyebrow · section label</p><p class="pp-body">Body · 14 / 500. Tap a town to travel there.</p><p class="pp-small">Small · 12, dim. Helper and hint text.</p></div></section>
+<section><h2 class="pp-eyebrow">Buttons</h2><div class="demo">
+<button class="pp-btn pp-btn--primary pp-btn--block">Primary · one per screen</button>
+<button class="pp-btn pp-btn--gold pp-btn--block">Gold · rewards and cash-ins</button>
+<div class="pp-btnrow"><button class="pp-btn">Default</button><button class="pp-btn pp-btn--ghost">Ghost</button><button class="pp-btn pp-btn--danger">Danger</button></div>
+<div class="pp-cluster"><button class="pp-btn pp-btn--sm">Small</button><button class="pp-btn pp-btn--lg">Large</button><button class="pp-btn" disabled>Disabled</button><button class="pp-iconbtn" aria-label="Close">✕</button></div></div></section>
+<section><h2 class="pp-eyebrow">Cards and rows</h2><div class="demo">
+<div class="pp-card"><div class="pp-card__hd"><h3 class="pp-h3">Plain card</h3><span class="pp-chip">NEW</span></div><p class="pp-small">Glass surface, 16 radius, 16 padding, 12 gap.</p></div>
+<div class="pp-card pp-card--raised pp-card--accent"><h3 class="pp-h3">Raised + accent</h3><p class="pp-small">For the one card that matters on a screen.</p></div>
+<div class="pp-stack" style="--gap:8px">
+<div class="pp-row" data-on><span>🏘️</span><div class="pp-row__t">Poker Town<small>Open from the start</small></div><button class="pp-btn pp-btn--primary pp-btn--sm">Go</button></div>
+<div class="pp-row" data-locked><span>⚓</span><div class="pp-row__t">Port Meridian<small>Clear stage 14 first</small></div><span class="pp-chip">🔒</span></div></div></div></section>
+<section><h2 class="pp-eyebrow">Chips and tabs</h2><div class="demo"><div class="pp-cluster"><span class="pp-chip">Default</span><span class="pp-chip pp-chip--gold">Gold</span><span class="pp-chip pp-chip--ok">+120</span><span class="pp-chip pp-chip--bad">-40</span></div>
+<div class="pp-tabs" role="tablist"><button role="tab" aria-selected="true">Play</button><button role="tab">Town</button><button role="tab">Friends</button></div></div></section>
+<section><h2 class="pp-eyebrow">Sheet (bottom) and dialog</h2><div class="sheetbox"><div class="pp-scrim"><div class="pp-sheet"><div class="pp-sheet__hd"><h3 class="pp-h2">Buy in</h3><button class="pp-iconbtn" aria-label="Close">✕</button></div><p class="pp-small">Sheets slide from the bottom on phones. Dialogs (<code>.pp-scrim--center</code>) are for yes/no only.</p><div class="pp-sheet__ft"><button class="pp-btn pp-btn--ghost">Cancel</button><button class="pp-btn pp-btn--primary">Sit down</button></div></div></div></div></section>
+<section><h2 class="pp-eyebrow">Forms</h2><div class="demo">
+<div class="pp-field"><label for="a">Table name</label><input id="a" class="pp-input" placeholder="Friday night"><small>Shown to friends who join.</small></div>
+<div class="pp-field" data-bad><label for="b">Code</label><input id="b" class="pp-input" value="AB"><small>Codes are 4 characters.</small></div>
+<div class="pp-field"><label for="c">Blinds</label><select id="c" class="pp-select"><option>5 / 10</option><option>10 / 20</option></select></div>
+<label class="pp-check">Sound effects<input type="checkbox" checked></label>
+<div class="pp-field"><label for="d">Buy-in</label><input id="d" class="pp-range" type="range"></div></div></section>
+<section><h2 class="pp-eyebrow">Spacing, radius, elevation</h2><div class="demo"><div class="pp-cluster" id="sp"></div><div class="pp-cluster" id="rd"></div></div></section>
+</main><script>
+const cs=getComputedStyle(document.documentElement),sw=document.getElementById('sw');
+['--bg','--cream','--gold','--red','--pink','--ink','--wood','--surf-1','--surf-2','--ok','--bad','--info','--neon'].forEach(k=>{const v=cs.getPropertyValue(k).trim(),d=document.createElement('div');d.innerHTML='<i style="background:var('+k+')"></i><span><code>'+k+'</code><br>'+v+'</span>';sw.append(d)});
+const sp=document.getElementById('sp');['--sp-1','--sp-2','--sp-3','--sp-4','--sp-5','--sp-6','--sp-8'].forEach(k=>{const e=document.createElement('div');e.style.cssText='display:grid;gap:4px;justify-items:center;font-size:10px';e.innerHTML='<i style="display:block;background:var(--gold);width:var('+k+');height:var('+k+')"></i>'+k.slice(2);sp.append(e)});
+const rd=document.getElementById('rd');['--r-xs','--r-sm','--r-md','--r-lg','--r-xl','--r-pill'].forEach(k=>{const e=document.createElement('div');e.style.cssText='display:grid;gap:4px;justify-items:center;font-size:10px';e.innerHTML='<i style="display:block;background:var(--glass-3);border:1px solid var(--line);width:56px;height:40px;border-radius:var('+k+')"></i>'+k.slice(2);rd.append(e)});
+</script></body></html>

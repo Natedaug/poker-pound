@@ -701,6 +701,12 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Desktop (>=900 px): two-column menu, side nav rail, fluid Town/Compete/Collection/Profile; mobile pixel-identical to pp-v112.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
+## pp-v127 (round 35, style guide)
+- STYLE_GUIDE.md plus a living page at /styleguide/ (colour, type, buttons, cards, sheets, forms, spacing/radius).
+- td/ui.css (shipped inside td.css): new tokens (--pink, surfaces, glass, state colours, type weights, motion, app z-layers) and opt-in pp- components (text, stack/cluster/split/grid, buttons, cards, rows, chips, tabs, sheet/dialog, forms). Nothing existing is restyled.
+- ppEl (element builder) and ppSheet (modal) in core JS, for new code; the lean menu stub now uses ppEl.
+- tools/style_audit.py with style_baseline.json: counts literals, off-scale sizes, duplicate rules; build warns when a number gets worse.
+
 ## pp-v126 (round 34, Town loads only when asked)
 - The whole Town/world code set (about 350 KB gzipped) no longer loads with the menu. It loads when you tap Town, Go on a town, or the Story/Arcade row. First load drops to about 250 KB on the wire (menu visible about 1.6 s on the slow-phone profile).
 - The menu keeps its Town list (7 towns, same wording and unlock rules, locked ones grayed, Go on unlocked ones) and a Next up row (the real next campaign match from ppGoal) through small stand-ins (pct128.py). The real Next up, Story and Arcade cards replace the stub once the world is in.

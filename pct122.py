@@ -13,7 +13,7 @@ def sub(a,b,n=1):
     global t
     assert t.count(a)==n,('anchor count',t.count(a),a[:110])
     t=t.replace(a,b)
-css=open(os.path.join(R,'td','table.css'),encoding='utf-8').read()
+css=open(os.path.join(R,'td','ui.css'),encoding='utf-8').read()+'\n'+open(os.path.join(R,'td','table.css'),encoding='utf-8').read()
 eng=open(os.path.join(R,'td','engine.js'),encoding='utf-8').read()
 # ---- 1. CSS last in head
 import hashlib

@@ -1,0 +1,13 @@
+{
+ "hex_literals": 3685,
+ "hex_distinct": 1312,
+ "font_sizes_off_scale": 405,
+ "font_sizes_distinct": 40,
+ "radii_off_scale": 200,
+ "radii_distinct": 23,
+ "z_index_distinct": 55,
+ "token_uses": 857,
+ "duplicate_rule_bodies": 33,
+ "js_style_writes": 635,
+ "inline_style_attrs": 128
+}

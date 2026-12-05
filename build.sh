@@ -131,3 +131,4 @@ python3 pct112.py
 python3 pct100.py
 python3 mkversion.py
 python3 check_budget.py || echo "WEIGHT BUDGET EXCEEDED: trim before shipping"
+python3 tools/style_audit.py --check || echo "WARN: style audit got worse (STYLE_GUIDE.md). Not blocking the build."

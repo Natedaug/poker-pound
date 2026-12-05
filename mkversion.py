@@ -20,7 +20,8 @@ t3=[u+('?v='+h3 if (u.endswith('/main.js') and u=='lab3d/t3/main.js') or u=='lab
 sc=[f'lab3d/{n}.json' for n in ('town','bay','port','fair','sov','shack','shackin','cast','outfits') if os.path.exists(os.path.join(P,'lab3d',n+'.json'))]
 v['world']=t3+sc+rel('story','*.json')
 json.dump(v,open(os.path.join(P,'version.json'),'w'),indent=1)
-S=os.path.join(R,'selftest')
-if os.path.isdir(S):
-    D=os.path.join(P,'selftest');shutil.rmtree(D,ignore_errors=True);shutil.copytree(S,D)
+for nm in ('selftest','styleguide'):
+    S=os.path.join(R,nm)
+    if os.path.isdir(S):
+        D=os.path.join(P,nm);shutil.rmtree(D,ignore_errors=True);shutil.copytree(S,D)
 print('version',v['build'],v['date'],v['hash'])
