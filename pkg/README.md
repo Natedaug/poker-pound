@@ -701,6 +701,11 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Desktop (>=900 px): two-column menu, side nav rail, fluid Town/Compete/Collection/Profile; mobile pixel-identical to pp-v112.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
+## pp-v129 (round 36)
+- Font sizes snapped to a 12-step scale (40 -> 12 distinct); CSS colours snapped to a 96-colour palette (tools/snap.py, tools/palette.json); SVG icon sprite (ppIcon) on tabs, Town list, Friends, Random game.
+- Town camera is closer (GTA-style follow view: fov 38, dist 10.5/11.5, pitch .66/.78).
+- 9-handed is the table limit (seat picker, create clamp, layout engine slots). Table polish: stacks in big blinds (tap your own stack number), short names + hidden emoji badge on 8-9 seat tables, opponents' last action above the seat, folded seats dimmed harder, thicker gold ring on the seat to act.
+
 ## pp-v127 (round 35, style guide)
 - STYLE_GUIDE.md plus a living page at /styleguide/ (colour, type, buttons, cards, sheets, forms, spacing/radius).
 - td/ui.css (shipped inside td.css): new tokens (--pink, surfaces, glass, state colours, type weights, motion, app z-layers) and opt-in pp- components (text, stack/cluster/split/grid, buttons, cards, rows, chips, tabs, sheet/dialog, forms). Nothing existing is restyled.

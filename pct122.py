@@ -1,3 +1,4 @@
+import sys
 """pct122 (round 27, tabledesign): design system + overlap-free table screen + calm table.
 Runs after pct120 and before the late split (pct112); every anchor must occur exactly once. Script-relative paths only.
  1. CSS: td/table.css (tokens, page grid, seats, pot/board/bet rows, banner) appended last in <head>.
@@ -19,7 +20,7 @@ eng=open(os.path.join(R,'td','engine.js'),encoding='utf-8').read()
 import hashlib
 def mini(c):
     c=re.sub(r'/\*.*?\*/','',c,flags=re.S);c=re.sub(r'\s+',' ',c);c=re.sub(r'\s*([{};,>])\s*',r'\1',c);return c.replace(';}','}')
-mc=mini(css);hv=hashlib.sha256(mc.encode()).hexdigest()[:8]
+sys.path.insert(0,os.path.join(R,'tools'));import snap;css,_n=snap.snap_text(css);mc=mini(css);hv=hashlib.sha256(mc.encode()).hexdigest()[:8]
 open(os.path.join(R,'pkg','td.css'),'w',encoding='utf-8').write(mc)
 # loaded without blocking the first paint (the table screen is not on screen until a table opens); cached by the service worker at runtime
 sub('</style></head>','</style><link rel="preload" href="td.css?v='+hv+'" as="style" onload="this.onload=null;this.rel=\'stylesheet\'"><noscript><link rel="stylesheet" href="td.css?v='+hv+'"></noscript></head>')

@@ -4,8 +4,10 @@ import { clamp } from '../core/util.js';
 import { world } from '../world/data.js';
 
 export function createCamera() {
-  const cam = new THREE.PerspectiveCamera(30, 1, .3, 120);
-  const r = { cam, yaw: 0, pitch: innerWidth / innerHeight < .7 ? 1.0 : .88, dist: Math.min(42, Math.max(20, 14.5 / (Math.max(.4, innerWidth / innerHeight) * .69))), cx: 0, cz: 0, panX: 0, panZ: 0, boost: 0, alt: 0 };
+  /* round 36: GTA-style follow view. The character is about a quarter of the screen height (was about 8%): lens 38 deg, pitch about 40 deg, 10 to 12 units back. */
+  const tall = innerWidth / innerHeight < .7;
+  const cam = new THREE.PerspectiveCamera(38, 1, .3, 120);
+  const r = { cam, yaw: 0, pitch: tall ? .78 : .66, dist: tall ? 11.5 : 10.5, cx: 0, cz: 0, panX: 0, panZ: 0, boost: 0, alt: 0 };
   r.snap = (x, z) => { r.cx = x; r.cz = z; r.panX = r.panZ = 0; };
   r.panBy = (dx, dy, px, pz) => {
     const s = r.dist * 1.15 / Math.max(300, innerHeight), fx = -Math.sin(r.yaw), fz = -Math.cos(r.yaw), rx = Math.cos(r.yaw), rz = -Math.sin(r.yaw);
@@ -21,7 +23,7 @@ export function createCamera() {
     r.cx += (px + r.panX - r.cx) * k; r.cz += (pz + r.panZ - r.cz) * k;
     const cp = Math.cos(r.pitch), sp = Math.sin(r.pitch);
     const D = r.dist * (1 + r.boost * .9);
-    cam.position.set(r.cx + Math.sin(r.yaw) * cp * D, sp * D + .4 + r.alt * .6, r.cz + Math.cos(r.yaw) * cp * D); cam.lookAt(r.cx, .45 + r.alt * .6, r.cz);
+    cam.position.set(r.cx + Math.sin(r.yaw) * cp * D, sp * D + .4 + r.alt * .6, r.cz + Math.cos(r.yaw) * cp * D); cam.lookAt(r.cx, 1.05 + r.alt * .6, r.cz);
   };
   return r;
 }

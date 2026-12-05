@@ -9,7 +9,7 @@ R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));P=os.path.join(R,'
 def rd(f):return open(f,encoding='utf-8').read()
 src=[rd(os.path.join(P,'index.html')),rd(os.path.join(P,'app.js')),rd(os.path.join(P,'td.css'))]+[rd(f) for f in sorted(glob.glob(os.path.join(P,'late','*.js')))]
 txt='\n'.join(src)
-SCALE_FS={10,11,12,14,16,20,26,34};SCALE_R={0,4,6,12,16,22,50,999}
+SCALE_FS={10,11,12,13,14,16,18,20,24,28,36,48};SCALE_R={0,4,6,12,16,22,50,999}
 # drop :root blocks (tokens are allowed to hold literals)
 body=re.sub(r':root[^{]*\{[^}]*\}','',txt)
 hexes=re.findall(r'#[0-9a-fA-F]{8}\b|#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3,4}\b',body)
