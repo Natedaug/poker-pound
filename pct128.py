@@ -50,7 +50,7 @@ function ppLoadUI(){const o=document.createElement('div');o.id='pplw';o.setAttri
  return{done(f){clearTimeout(tm);const go=()=>{clearInterval(iv);o.classList.remove('on');setTimeout(()=>o.remove(),220);f&&f()};if(!shown){clearInterval(iv);o.remove();f&&f();return}const w=Math.max(0,1100-(Date.now()-shown));setTimeout(go,w)}}}
 window.ppWorld=(then,fail)=>{if(!window.PPL||PPL.all){then&&then();return}if(PPL.wl)return;PPL.wl=1;try{if(poker())setMode('full',1)}catch(x){}
  const ui=ppLoadUI();PPL.world().then(()=>{PPL.wl=0;ui.done(()=>{if(PPL.all){try{typeof apply==='function'&&apply()}catch(x){}try{then&&then()}catch(x){console.error(x)}}else{PPL.goSc=null;try{toast("Couldn't load Town. Check your connection and try again.")}catch(x){}fail&&fail()}})})};
-window.ppTownDoor=sc=>{if(typeof sc==='string')PPL.goSc=sc;if(PPL.wl)return;ppWorld(()=>{try{menuTab('town')}catch(x){}const g=PPL.goSc;PPL.goSc=null;if(g&&g!=='town')setTimeout(()=>{try{twFade(()=>twScene(g))}catch(x){}},150)})};
+window.ppTownDoor=sc=>{if(typeof sc==='string')PPL.goSc=sc;if(PPL.wl)return;ppWorld(()=>{const g=PPL.goSc;PPL.goSc=null;if(g){try{openTown()}catch(x){}try{const tp=$('twpanel');if(tp)tp.style.display='none'}catch(x){}if(g!=='town')try{twFade(()=>twScene(g))}catch(x){}}else{try{menuTab('town')}catch(x){}}})};
 """
 sub(old,new)
 sub("if(!b||!poker())return;e.stopImmediatePropagation()","if(!b||!(window.PPL&&!PPL.all))return;e.stopImmediatePropagation()")
