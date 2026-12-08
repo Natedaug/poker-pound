@@ -229,7 +229,7 @@ const RKT=['2','3','4','5','6','7','8','9','10','J','Q','K','A'];
 const cardTxt=i=>RKT[i>>2]+SUY[i&3];
 const STREET=['Pre-flop','Flop','Turn','River'];
 const isHE=g=>!g.st&&!g.dr;
-const coachable=g=>isHE(g)&&g.hc===2&&!g.om&&!g.pa&&!g.ir&&!g.cv;
+const coachable=g=>isHE(g)&&g.hc===2&&!g.om&&!g.pa&&!g.ir&&!g.pb;
 const hash=s=>{let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0};
 
 /* ================= storage: capped hand history ================= */

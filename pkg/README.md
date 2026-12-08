@@ -701,6 +701,9 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Desktop (>=900 px): two-column menu, side nav rail, fluid Town/Compete/Collection/Profile; mobile pixel-identical to pp-v112.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
+## pp-v131 (round 37, atomizing the games, step 2)
+- Evaluators are a table (`EVALS`: hold/omaha/stud/razz, chosen by `evalKind`); `hiLo`/`studEval` are lookups; one `lowKey` replaces the copy-pasted 8-or-better qualifier. Courchevel's quirks are game data (`pb`, `fl`) instead of the `cv` flag.
+
 ## pp-v130 (round 37, atomizing the games, step 1)
 - Street scripts are data: `streets(g)` returns each game's streets (board games flop/turn/river with a discard hook for pineapple/Irish, draw round, stud 4th-7th). `advance()` walks it; `advStud()` is gone (its body is `studStreet`); shared helpers `nextToAct`/`resume`. No st/dr/cv/pa/ir branching left in `advance()`.
 

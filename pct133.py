@@ -15,7 +15,7 @@ const DEALSTR=['Flop','Turn','River'],STUDSTR=['4th street','5th street','6th st
 function streets(g){
  if(g.st)return STUDSTR.map(n=>({n,run:studStreet}));
  if(g.dr)return[{n:'Draw round',run:drawStreet}];
- return DEALSTR.map((n,k)=>({n,add:k?1:(g.cv?2:3),hook:k===0&&(g.pa||g.ir)?startDisc:0}))}
+ return DEALSTR.map((n,k)=>({n,add:k?1:(g.fl||3),hook:k===0&&(g.pa||g.ir)?startDisc:0}))}
 function nextToAct(){cur=dealer;do{cur=(cur+1)%P.length}while(!canAct(P[cur])&&P.some(canAct))}
 function resume(){const g=G;setTimeout(()=>{if(g===G)loop()},(live().filter(canAct).length<2?1300:520)*SPD)}
 function drawStreet(s){nextToAct();log(s.n,false);hv(s.n);render();startDraw()}
