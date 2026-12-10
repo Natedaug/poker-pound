@@ -10,8 +10,7 @@ Real game page + lab iframe, fresh profile, "Poker + Town and story", Poker Town
   No page errors anywhere."""
 import sys,os,json
 from playwright.sync_api import sync_playwright
-PORT=int(sys.argv[1]) if len(sys.argv)>1 else 8391
-BASE=f'http://localhost:{PORT}'
+BASE=(sys.argv[1] if len(sys.argv)>1 else 'http://localhost:8391')
 SHOT=os.environ.get('SHOTS')
 ARGS=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']
 fails=[]
@@ -48,6 +47,7 @@ def enter_town(b,W,H):
     try:pg.get_by_text('Skip, I’ll figure it out').first.click(timeout=2000)
     except Exception as e:pass
     pg.evaluate("PROG.hands=12;PROG.camp=0;saveProg&&saveProg(true)")
+    pg.evaluate("window.PPL&&PPL.world()");pg.wait_for_function("!window.PPL||PPL.all",timeout=60000)
     pg.evaluate("TW.sc='town';openTown()")
     ok=until(lambda:pg.evaluate("!!(TW3&&TW3.fr&&TW3.fr.contentWindow&&TW3.fr.contentWindow.__T3&&TW3.ready)"),90000)
     return pg,ok

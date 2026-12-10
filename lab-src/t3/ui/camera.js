@@ -7,7 +7,7 @@ export function createCamera() {
   /* round 36: GTA-style follow view. The character is about a quarter of the screen height (was about 8%): lens 38 deg, pitch about 40 deg, 10 to 12 units back. */
   const tall = innerWidth / innerHeight < .7;
   const cam = new THREE.PerspectiveCamera(38, 1, .3, 120);
-  const r = { cam, yaw: 0, pitch: tall ? .78 : .66, dist: tall ? 11.5 : 10.5, cx: 0, cz: 0, panX: 0, panZ: 0, boost: 0, alt: 0 };
+  const r = { cam, yaw: 0, pitch: tall ? .82 : .7, dist: tall ? 9.2 : 8.6, cx: 0, cz: 0, panX: 0, panZ: 0, boost: 0, alt: 0 };
   r.snap = (x, z) => { r.cx = x; r.cz = z; r.panX = r.panZ = 0; };
   r.panBy = (dx, dy, px, pz) => {
     const s = r.dist * 1.15 / Math.max(300, innerHeight), fx = -Math.sin(r.yaw), fz = -Math.cos(r.yaw), rx = Math.cos(r.yaw), rz = -Math.sin(r.yaw);

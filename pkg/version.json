@@ -1,7 +1,7 @@
 {
- "build": "pp-v131",
- "date": "2026-12-09",
- "hash": "18371a1b07accdcd",
+ "build": "pp-v132",
+ "date": "2026-12-10",
+ "hash": "b4c365dc951678d4",
  "story": [
   "story/castx.json",
   "story/fragments.json",
@@ -64,8 +64,8 @@
   "lab3d/t3/game/story/story.js",
   "lab3d/t3/game/storytasks.js",
   "lab3d/t3/game/weekly.js",
-  "lab3d/t3/main.js?v=8617b855",
-  "lab3d/t3/town3.css?v=8617b855",
+  "lab3d/t3/main.js?v=64519613",
+  "lab3d/t3/town3.css?v=64519613",
   "lab3d/t3/ui/camera.js",
   "lab3d/t3/ui/goal.js",
   "lab3d/t3/ui/guide.js",

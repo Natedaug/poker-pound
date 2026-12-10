@@ -701,6 +701,9 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Desktop (>=900 px): two-column menu, side nav rail, fluid Town/Compete/Collection/Profile; mobile pixel-identical to pp-v112.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
+## pp-v133 (round 37, Town camera)
+- Town camera tightened again (dist 8.6 wide / 9.2 tall, pitch .70/.82): the player is ~14% of screen height in the open, ~17% at doors; building occlusion still clears the awning at the casino. t115_town3d and t145_townhud now wait for the lazy world chunk (they predated it) and pass.
+
 ## pp-v132 (round 37, atomizing the games, step 3)
 - Betting structure is one object: `BETS` {nl, pl, lim} with `cap(p)`, `fixed`, `maxRaises`; `BET()`/`betCapped()` replace the scattered `g.lim`/`RC>=4` checks in `plCap`, `act`, the raise button and the "Capped" label.
 
@@ -712,7 +715,7 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 
 ## pp-v129 (round 36)
 - Font sizes snapped to a 12-step scale (40 -> 12 distinct); CSS colours snapped to a 96-colour palette (tools/snap.py, tools/palette.json); SVG icon sprite (ppIcon) on tabs, Town list, Friends, Random game.
-- Town camera is closer (GTA-style follow view: fov 38, dist 10.5/11.5, pitch .66/.78).
+- Town camera is closer (GTA-style follow view: fov 38, dist 8.6/9.2, pitch .70/.82).
 - 9-handed is the table limit (seat picker, create clamp, layout engine slots). Chopped pots: gold SPLIT tag + "N each" in the pot-row banner and a toast naming the winners (WIN.sp). Table polish: stacks in big blinds (tap your own stack number), short names + hidden emoji badge on 8-9 seat tables, opponents' last action above the seat, folded seats dimmed harder, thicker gold ring on the seat to act.
 
 ## pp-v127 (round 35, style guide)

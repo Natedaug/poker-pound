@@ -20,6 +20,7 @@ with sync_playwright() as p:
     try:pg.get_by_text('Skip, I’ll figure it out').first.click(timeout=2500)
     except Exception as e:pass
     pg.evaluate("PROG.hands=40;saveProg&&saveProg(true)")
+    pg.evaluate("window.PPL&&PPL.world()");pg.wait_for_function("!window.PPL||PPL.all",timeout=60000)
     pg.evaluate("TW.sc='town';openTown()")
     for i in range(60):
         if pg.evaluate("!!(TW3&&TW3.fr&&TW3.fr.contentWindow&&TW3.fr.contentWindow.__T3&&TW3.ready)"):break
