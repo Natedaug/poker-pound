@@ -701,6 +701,14 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Desktop (>=900 px): two-column menu, side nav rail, fluid Town/Compete/Collection/Profile; mobile pixel-identical to pp-v112.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
+## pp-v125 (round 33, phone fixes, preview branch phone-fixes)
+- Table: the action log ("New hand", "Louis raises to 90") no longer sits under the bottom rail (12 px gap under the felt, not in landscape).
+- Table: a top seat's bet chip has 4 px more room above the Pot; a seat's action tag (Raise 90) is 15 px tall on short tables (was 13) so it is no longer tucked under the name plate.
+- Header: table info line 12 px (was 10), Leave label 10 px (was 9).
+- Menu, phones under 720 px tall: the Play card (Quick Seat + friends) comes right after the account card, so Quick Seat shows without scrolling; name and level follow it.
+- Menu, phones: the Pip and Pop helper sits bottom-left (the cards' buttons are on the right). A spot the player dragged it to still wins.
+- Known: checked in a 500 px wide browser only, not on an iPhone; the fast gate was not run here (no browser), and CI stops at tools/setup_paths.sh. Load weight unchanged (app.js 167 KB gzip); the town/story split is still the next real saving.
+
 ## pp-v124 (round 32, lean load)
 Measured on a throttled phone profile (1.6 Mbps, 150 ms latency, 4x slower CPU), local server with gzip:
 - First visit: the first 25 seconds used to make 149 requests and pull about 3 MB more in the background (the offline copy of the 3D Town: 122 files). Now 19 requests; the Town copy is fetched only after you open Town for the first time, and only on a fast unmetered connection (never cellular, Data Saver, or a browser that does not say, such as iPhone Safari/Brave; Town still works, it just downloads its pieces as you go). Menu visible 1.7 s, taps live 3.8 s (unchanged: 605 KB gzip before taps work).

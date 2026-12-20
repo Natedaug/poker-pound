@@ -21,7 +21,7 @@ const TDL=(()=>{
   // seat width
   const cols=k<=2?3.4:k<=3?4.2:k<=5?4.6:k<=6?4.9:5.4;
   const sw=ev(Math.max(56,Math.min(R(112*K),(W-2*m)/cols)));
-  const ch=ev(cw*1.4),sb=H<460?13:16,sth=R(sb*K),hsth=R(sb*K),hgap=R(6*K),up=disc?R(14*K):0,hsr=hs?R((H<460?17:20)*K):0;
+  const ch=ev(cw*1.4),sb=H<460?15:16,sth=R(sb*K),hsth=R(sb*K),hgap=R(6*K),up=disc?R(14*K):0,hsr=hs?R((H<460?17:20)*K):0;
   const hgp=hc>=6?-Math.round(cw*.35):2,hcw=hc*cw+(hc-1)*hgp,hw=ev(Math.max(hcw,120)),hh=up+ch+hgap+ih+hsth+hsr;
   const hero=[ev((W-hw)/2),H-m-hh,hw,hh];
   // opponent cards: peek out behind the info pill
@@ -53,7 +53,7 @@ const TDL=(()=>{
    bh=ev(bw*1.4);boardW=5*bw+4*bg;coreW=Math.max(boardW,potW);
    const cx0=(W-coreW)/2,cx1=cx0+coreW;topBottom=m;
    seats.forEach(s=>{if(s.y<H*.4&&s.x+sw+gp>cx0&&s.x<cx1+gp)topBottom=Math.max(topBottom,s.y+sh)});
-   const coreTop=topBottom+(topBottom>m?gp+bth:0)+gp,coreH=potH+(nb?0:gp+bh),bottomMax=hero[1]-gp-bth-gp,slack=bottomMax-(coreTop+coreH);
+   const coreTop=topBottom+(topBottom>m?gp+bth+gp:0)+gp,coreH=potH+(nb?0:gp+bh),bottomMax=hero[1]-gp-bth-gp,slack=bottomMax-(coreTop+coreH);
    py=coreTop+(slack>0?fl2(slack/2):0);by=py+potH+gp;
    potR=[ev((W-potW)/2),py,potW,potH];boardR=nb?[0,0,0,0]:[ev((W-boardW)/2),by,boardW,bh];
    const clear=slack>=0&&!rects.some(r=>hit(r,potR,gp)||(!nb&&hit(r,boardR,gp)));

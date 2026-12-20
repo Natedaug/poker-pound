@@ -134,3 +134,12 @@ html body #menu #townlist .twl-r:not(.lk) b{color:#fff}
 @media(min-width:900px){
  html body:not(.ps-poker) #menu .mbox>#frcard{border-radius:var(--r-card,18px)}
 }
+/* r33 phonefix: on short phone screens the Play card (Quick Seat + friends) comes straight after the account card, so Quick Seat shows without scrolling */
+@media(max-width:899px) and (max-height:720px){
+ html body:not(.ps-poker) #menu .mbox>#hero{order:2}
+ html body:not(.ps-poker) #menu .mbox>#frcard{order:3}
+ html body:not(.ps-poker) #menu .mbox>#namerow{order:4}
+ html body:not(.ps-poker) #menu .mbox>#progcard{order:5}
+}
+/* r33 phonefix: on the phone menu the Pip and Pop helper sits bottom-left: the cards' buttons (Play, Go, Join code) are on the right. A spot the player dragged it to still wins */
+@media(max-width:899px){html body:not(.tdt):not(.twon) #pphb{right:auto;left:8px}}

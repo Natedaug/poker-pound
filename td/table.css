@@ -264,3 +264,7 @@ html body #app>#pre,html body #app>#ctl,html body #app>#drawb,html body #app>#sh
 html body #app>header{grid-template-columns:auto minmax(0,1fr) auto}
 html body #app>header .ht{justify-self:center}
 @media(min-width:430px){html body #app>header{grid-template-columns:minmax(132px,1fr) auto minmax(132px,1fr)}}
+/* r33 phonefix: the action log never sits under the rail's wood (the rail is drawn up to 12px below the felt); the table info line and the Leave label are readable on a phone */
+@media not all and (max-height:480px) and (min-aspect-ratio:3/2){html body #app>#table{margin:var(--sp-1) 0 12px!important}}
+html body #app>#sub{font-size:var(--fs-sm)!important;letter-spacing:.04em}
+html body #app>header #tbback i{font-size:10px;letter-spacing:.02em}
