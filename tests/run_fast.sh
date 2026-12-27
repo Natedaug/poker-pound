@@ -7,7 +7,7 @@ pgrep -f "http.server $PORT" >/dev/null || (setsid nohup python3 -m http.server 
 sleep 1
 BASE=http://localhost:$PORT
 FAIL=0
-for t in t104_pokeronly t150_pokerlean t152_calm; do
+for t in t152_calm t157_a11y; do
   echo "-- $t"
   out=$(timeout 280 python3 $t.py $BASE 2>&1 | tail -3)
   echo "$out" | grep -qE "FAILS: ?\[\]|ALL PASSED|PASSED" || { echo "$out"; FAIL=1; }

@@ -701,6 +701,15 @@ Test: `python3 t143_cast.py http://localhost:<port>`.
 - Desktop (>=900 px): two-column menu, side nav rail, fluid Town/Compete/Collection/Profile; mobile pixel-identical to pp-v112.
 - Known: first load after this update shows the skeleton once; helper bubble can still overlap cards on phones; "Promoted to Side Hustle" toast can overlay the account card; t149_flash 3D check flaky; not tested on real devices or real Supabase latency.
 
+## pp-v125 (round 33, accessibility)
+- Screen readers now hear the hand: your cards, every action, the board, 'Your turn' with the choices and the pot, and who won. Only cards this player can already see are spoken.
+- Every settings button, card color choice and new-table picker has a real name; the raise slider moves with the arrow keys.
+- 'Sign in' on the table header is a real button. The menu has headings, the tab bar marks the current tab, and the table behind the menu cannot be reached.
+- Settings takes keyboard focus, keeps it, and gives it back. After other players act, keyboard focus returns to your buttons.
+- Looks the same as pp-v124. Weight: app.js +2.2 KB gzip, inside the budget.
+- Tests: new t157_a11y (keyboard-only hands) in the fast gate; the two Poker-only tests retired in pp-v115 were still listed there and are gone.
+- Known: not tested with VoiceOver or on a real iPhone; the 3D Town and small text sizes are not covered yet.
+
 ## pp-v124 (round 32, lean load)
 Measured on a throttled phone profile (1.6 Mbps, 150 ms latency, 4x slower CPU), local server with gzip:
 - First visit: the first 25 seconds used to make 149 requests and pull about 3 MB more in the background (the offline copy of the 3D Town: 122 files). Now 19 requests; the Town copy is fetched only after you open Town for the first time, and only on a fast unmetered connection (never cellular, Data Saver, or a browser that does not say, such as iPhone Safari/Brave; Town still works, it just downloads its pieces as you go). Menu visible 1.7 s, taps live 3.8 s (unchanged: 605 KB gzip before taps work).

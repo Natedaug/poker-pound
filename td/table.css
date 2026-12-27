@@ -18,6 +18,7 @@ html body #app>header button{min-width:44px;min-height:44px;width:44px;height:44
 html body #app>header #tbtn.gear,html body #app>header #tbtn{font-size:26px!important}
 html body #app>header #tbtown{width:auto;min-width:44px!important;min-height:44px!important;height:44px!important;margin:0}
 html body #app>header .ht{min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1;font-size:var(--fs-md);letter-spacing:.1em;display:flex;align-items:center;justify-content:center}
+html body #app>header .ht button.hb{width:auto;max-width:none;overflow:visible;flex:0 1 auto;padding:var(--sp-1) var(--sp-3)!important;font-family:inherit;white-space:nowrap}
 html body #app>header .ht .hb{max-height:36px;box-sizing:border-box;padding:var(--sp-1) var(--sp-3);font-size:var(--fs-lg)}
 html body #app>#sub{grid-row:2;grid-column:1;height:16px;line-height:16px;margin:0!important;padding:0 var(--sp-2);font-size:var(--fs-2xs)!important;letter-spacing:.08em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:center;box-sizing:border-box}
 html body #app>#camp{display:none!important}
